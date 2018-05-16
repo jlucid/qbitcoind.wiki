@@ -16,21 +16,32 @@
    hdmasterkeyid          | "2b4a84ebe2016b1b2651968e2c849fb8cdf54ad2"
 ```
 
+# Create a new account
+
+```C++
+   q).bitcoind.getnewaddress["MyAccountOne"]
+   result| "3EZU1Mw5cQ1LdiLrWkaRpCTfGsu5qZ2roM"
+   error | 0n
+   id    | 0f
+```
+
+
 # Import a private key
 
 ```C++
-  q).bitcoind.importprivkey["KzFmgZFdq1ZumR5au77CC4XSGNPhg9HKWQRkGY4chnNvXYz3Wf2D";"";0b]
-  result|
-  error |
-  id    | 0
+   q).bitcoind.importprivkey["KzFmgZFdq1ZumR5au77CC4XSGNPhg9HKWQRkGY4chnNvXYz3Wf2D";"";0b]
+   result|
+   error |
+   id    | 0
 ```
 
 # List all addresses associated with an account
 
 ```C++
-  q)return:.bitcoind.getaddressesbyaccount[""]
-  q)return[`result]
-  "15WSQ9RUxAtbmTqmyJ5VMudzSyzPLQmevw"
+   q).bitcoind.getaddressesbyaccount["MyAccountOne"]
+   result| ,"3EZU1Mw5cQ1LdiLrWkaRpCTfGsu5qZ2roM"
+   error | 0n
+   id    | 0f
 ```
 
 # Get the account name for given bitcoin address
