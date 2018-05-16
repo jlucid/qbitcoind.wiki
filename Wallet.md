@@ -1,3 +1,21 @@
+
+# Get wallet info
+
+```C++
+   q).bitcoind.getwalletinfo[][`result]
+   walletname             | "wallet.dat"
+   walletversion          | 159900f
+   balance                | 0f
+   unconfirmed_balance    | 0f
+   immature_balance       | 0f
+   txcount                | 0f
+   keypoololdest          | 1.523656e+09
+   keypoolsize            | 999f
+   keypoolsize_hd_internal| 1000f
+   paytxfee               | 0f
+   hdmasterkeyid          | "2b4a84ebe2016b1b2651968e2c849fb8cdf54ad2"
+```
+
 # Import a private key
 
 ```C++
