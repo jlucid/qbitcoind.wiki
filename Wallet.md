@@ -14,3 +14,11 @@
   q)return[`result]
   "15WSQ9RUxAtbmTqmyJ5VMudzSyzPLQmevw"
 ```
+
+# Get the account name for given bitcoin address
+```C++
+   q).bitcoind.getaccount["15WSQ9RUxAtbmTqmyJ5VMudzSyzPLQmevw"]
+   result| ""
+   error | 0n
+   id    | 0f
+```
