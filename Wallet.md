@@ -23,6 +23,11 @@ Example:
 
 ## Get wallet info
 
+Spec: [getwalletinfo](https://bitcoin.org/en/developer-reference#getwalletinfo)
+
+Args: None
+
+Example:
 ```C++
    q).bitcoind.getwalletinfo[][`result]
    walletname             | "wallet.dat"
