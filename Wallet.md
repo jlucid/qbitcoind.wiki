@@ -4,6 +4,7 @@
 * [addwitneddaddress](https://github.com/jlucid/qbitcoind/wiki/Wallet#add-a-witness-address-deprecated-as-shown-below)
 * [addmultisigaddress - To Do]
 * [backupwallet](https://github.com/jlucid/qbitcoind/wiki/Wallet#backup-wallet)
+* [bumpfee]
 * [getaccount](https://github.com/jlucid/qbitcoind/wiki/Wallet#list-all-addresses-associated-with-an-account)
 * [getaddressesbyaccount](https://github.com/jlucid/qbitcoind/wiki/Wallet#list-all-addresses-associated-with-an-account)
 * [getbalance](https://github.com/jlucid/qbitcoind/wiki/Wallet#get-account-balance)
@@ -56,6 +57,21 @@ Example:
   error |
   id    | 0
 ```
+
+## Bump Fee
+
+Spec: [bumpfee](https://bitcoin.org/en/developer-reference#bumpfee)
+
+Args: Transaction ID (String)
+
+Example:
+```C++
+  q).bitcoind.bumpfee["txid waiting in the mempool" ]
+  result| 0n
+  error | `code`message!(-5f;"Invalid or non-wallet transaction id")
+  id    | 0f
+```
+
 
 ## Get the account name for given bitcoin address
 
