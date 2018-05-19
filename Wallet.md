@@ -61,9 +61,7 @@
   "46.4.101.162/32"                          1.526504e+09 1.526417e+09 "node misbehaving"
 ```
 
-# (Backup wallet)[ https://bitcoin.org/en/developer-reference#backupwallet]
-
-
+# Backup wallet  [Spec](https://bitcoin.org/en/developer-reference#backupwallet)
 
 q).bitcoind.backupwallet["/home/btc/mybackup/backupDir/"]
 result|
