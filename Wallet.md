@@ -1,11 +1,27 @@
 # Supported Functions
 
+* [abandontransaction]
 * [backupwallet](https://github.com/jlucid/qbitcoind/wiki/Wallet#backup-wallet)
 * [getaccount](https://github.com/jlucid/qbitcoind/wiki/Wallet#list-all-addresses-associated-with-an-account)
 * [getaddressesbyaccount](https://github.com/jlucid/qbitcoind/wiki/Wallet#list-all-addresses-associated-with-an-account)
 * [getnewaddress](https://github.com/jlucid/qbitcoind/wiki/Wallet#create-a-new-bitcoin-address)
 * [getwalletinfo](https://github.com/jlucid/qbitcoind/wiki/Wallet#get-wallet-info)
 * [importprivatekey](https://github.com/jlucid/qbitcoind/wiki/Wallet#import-a-private-key)
+
+
+## Abandon transaction
+
+Spec: [abandontransaction](https://bitcoin.org/en/developer-reference#abandontransaction)
+
+Args: transaction ID (String)
+
+Example:
+```C++
+  q).bitcoind.abandontransaction["yourtxid"]
+  result| 0n
+  error | `code`message!(-5f;"Invalid or non-wallet transaction id")
+  id    | 0f
+```
 
 ## Backup wallet  
 
