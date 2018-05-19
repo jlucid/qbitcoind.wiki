@@ -1,10 +1,10 @@
-## Supported Functions
+# Supported Functions
 
 * [getwalletinfo](https://github.com/jlucid/qbitcoind/wiki/Wallet#getwalletinfo)
 * [backupwallet](https://github.com/jlucid/qbitcoind/wiki/Wallet#backup-wallet)
 
 
-# Get wallet info
+## Get wallet info
 
 ```C++
    q).bitcoind.getwalletinfo[][`result]
@@ -21,7 +21,7 @@
    hdmasterkeyid          | "2b4a84ebe2016b1b2651968e2c849fb8cdf54ad2"
 ```
 
-# Create a new account
+## Create a new account
 
 ```C++
    q).bitcoind.getnewaddress["MyAccountOne"]
@@ -31,7 +31,7 @@
 ```
 
 
-# Import a private key
+## Import a private key
 
 ```C++
    q).bitcoind.importprivkey["KzFmgZFdq1ZumR5au77CC4XSGNPhg9HKWQRkGY4chnNvXYz3Wf2D";"";0b]
@@ -40,7 +40,7 @@
    id    | 0
 ```
 
-# List all addresses associated with an account
+## List all addresses associated with an account
 
 ```C++
    q).bitcoind.getaddressesbyaccount["MyAccountOne"]
@@ -49,7 +49,7 @@
    id    | 0f
 ```
 
-# Get the account name for given bitcoin address
+## Get the account name for given bitcoin address
 ```C++
    q).bitcoind.getaccount["15WSQ9RUxAtbmTqmyJ5VMudzSyzPLQmevw"]
    result| ""
@@ -57,7 +57,7 @@
    id    | 0f
 ```
 
-# List banned nodes
+## List banned nodes
 
 ```C++
   q).bitcoind.listbanned[][`result]
@@ -66,7 +66,7 @@
   "46.4.101.162/32"                          1.526504e+09 1.526417e+09 "node misbehaving"
 ```
 
-# Backup wallet  
+## Backup wallet  
 
 Doc: [backupwallet](https://bitcoin.org/en/developer-reference#backupwallet)
 
