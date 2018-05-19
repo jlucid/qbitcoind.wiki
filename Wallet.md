@@ -63,7 +63,8 @@
 
 # Backup wallet  
 
-[Spec](https://bitcoin.org/en/developer-reference#backupwallet)
+Doc: [backupwallet](https://bitcoin.org/en/developer-reference#backupwallet)
+
 Args: destination - Folder or filename where wallet.dat file will be written to
 
 ```C++
