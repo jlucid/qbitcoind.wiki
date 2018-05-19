@@ -2,6 +2,7 @@
 
 * [abandontransaction](https://github.com/jlucid/qbitcoind/wiki/Wallet#abandon-transaction)
 * [addwitneddaddress](https://github.com/jlucid/qbitcoind/wiki/Wallet#add-a-witness-address-deprecated-as-shown-below)
+* [addmultisigaddress - To Do]
 * [backupwallet](https://github.com/jlucid/qbitcoind/wiki/Wallet#backup-wallet)
 * [getaccount](https://github.com/jlucid/qbitcoind/wiki/Wallet#list-all-addresses-associated-with-an-account)
 * [getaddressesbyaccount](https://github.com/jlucid/qbitcoind/wiki/Wallet#list-all-addresses-associated-with-an-account)
@@ -39,6 +40,7 @@ Example:
   id    | 0f
 ```
 
+## Add a Multi Signature Wallet address
 
 ## Backup wallet  
 
