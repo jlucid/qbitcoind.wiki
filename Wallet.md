@@ -4,7 +4,7 @@
 * [addwitneddaddress](https://github.com/jlucid/qbitcoind/wiki/Wallet#add-a-witness-address-deprecated-as-shown-below)
 * [addmultisigaddress - To Do]
 * [backupwallet](https://github.com/jlucid/qbitcoind/wiki/Wallet#backup-wallet)
-* [bumpfee]
+* [bumpfee](https://github.com/jlucid/qbitcoind/wiki/Wallet#bump-fee)
 * [getaccount](https://github.com/jlucid/qbitcoind/wiki/Wallet#list-all-addresses-associated-with-an-account)
 * [getaddressesbyaccount](https://github.com/jlucid/qbitcoind/wiki/Wallet#list-all-addresses-associated-with-an-account)
 * [getbalance](https://github.com/jlucid/qbitcoind/wiki/Wallet#get-account-balance)
