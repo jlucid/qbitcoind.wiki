@@ -60,6 +60,13 @@ Example:
 
 ## Import a private key
 
+Spec: [importprivatekey](https://bitcoin.org/en/developer-reference#importprivkey)
+
+Args: Private Key (String)
+      Account Name (String)
+      Re-scan (Boolean)
+
+Example:
 ```C++
    q).bitcoind.importprivkey["KzFmgZFdq1ZumR5au77CC4XSGNPhg9HKWQRkGY4chnNvXYz3Wf2D";"";0b]
    result|
