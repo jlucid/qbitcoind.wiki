@@ -45,6 +45,11 @@ Example:
 
 ## Create a new account
 
+Spec: (getnewaddress)[https://bitcoin.org/en/developer-reference#getnewaddress]
+
+Args: Account Name (String)
+
+Example:
 ```C++
    q).bitcoind.getnewaddress["MyAccountOne"]
    result| "3EZU1Mw5cQ1LdiLrWkaRpCTfGsu5qZ2roM"
