@@ -1,4 +1,13 @@
 
+## List banned nodes
+
+```C++
+  q).bitcoind.listbanned[][`result]
+  address                                    banned_until ban_created  ban_reason
+  ---------------------------------------------------------------------------------------
+  "46.4.101.162/32"                          1.526504e+09 1.526417e+09 "node misbehaving"
+```
+
 # getnetworkinfo
 
 ```C++
