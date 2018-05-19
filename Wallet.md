@@ -92,8 +92,7 @@ Example:
 
 Spec: [importprivatekey](https://bitcoin.org/en/developer-reference#importprivkey)
 
-Args: 
-1. Private Key (String)<br/>2. Account Name (String)<br/>3. Re-scan (Boolean)
+Args: <br/>1. Private Key (String)<br/>2. Account Name (String)<br/>3. Re-scan (Boolean)
 
 Example:
 ```C++
