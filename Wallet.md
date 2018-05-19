@@ -6,6 +6,7 @@
 * [backupwallet](https://github.com/jlucid/qbitcoind/wiki/Wallet#backup-wallet)
 * [getaccount](https://github.com/jlucid/qbitcoind/wiki/Wallet#list-all-addresses-associated-with-an-account)
 * [getaddressesbyaccount](https://github.com/jlucid/qbitcoind/wiki/Wallet#list-all-addresses-associated-with-an-account)
+* [getbalance]
 * [getnewaddress](https://github.com/jlucid/qbitcoind/wiki/Wallet#create-a-new-bitcoin-address)
 * [getwalletinfo](https://github.com/jlucid/qbitcoind/wiki/Wallet#get-wallet-info)
 * [importprivatekey](https://github.com/jlucid/qbitcoind/wiki/Wallet#import-a-private-key)
@@ -83,6 +84,20 @@ Example:
    result| ,"3EZU1Mw5cQ1LdiLrWkaRpCTfGsu5qZ2roM"
    error | 0n
    id    | 0f
+```
+
+## Get Account Balance
+
+Spec: [getbalance](https://bitcoin.org/en/developer-reference#getbalance)
+
+Args: Account name (String)
+
+Example:
+```C++
+  q).bitcoind.getbalance["MyAccountOne"] 
+  result| 0
+  error |
+  id    | 0
 ```
 
 ## Create a new bitcoin address
