@@ -1,10 +1,24 @@
 # Supported Functions
 
-* [getwalletinfo](https://github.com/jlucid/qbitcoind/wiki/Wallet#get-wallet-info)
 * [backupwallet](https://github.com/jlucid/qbitcoind/wiki/Wallet#backup-wallet)
 * [importprivatekey](https://github.com/jlucid/qbitcoind/wiki/Wallet#import-a-private-key)
 * [getaccount](https://github.com/jlucid/qbitcoind/wiki/Wallet#list-all-addresses-associated-with-an-account)
 * [getaddressesbyaccount](https://github.com/jlucid/qbitcoind/wiki/Wallet#list-all-addresses-associated-with-an-account)
+* [getwalletinfo](https://github.com/jlucid/qbitcoind/wiki/Wallet#get-wallet-info)
+* [importprivatekey](https://github.com/jlucid/qbitcoind/wiki/Wallet#import-a-private-key)
+
+## Backup wallet  
+
+Doc: [backupwallet](https://bitcoin.org/en/developer-reference#backupwallet)
+
+Args: destination (String) - Folder or filename where wallet.dat file will be written to.
+
+```C++
+  q).bitcoind.backupwallet["/home/btc/mybackup/backupDir/"]
+  result|
+  error |
+  id    | 0
+```
 
 ## Get wallet info
 
@@ -57,17 +71,4 @@
    result| ""
    error | 0n
    id    | 0f
-```
-
-## Backup wallet  
-
-Doc: [backupwallet](https://bitcoin.org/en/developer-reference#backupwallet)
-
-Args: destination - Folder or filename where wallet.dat file will be written to
-
-```C++
-  q).bitcoind.backupwallet["/home/btc/mybackup/backupDir/"]
-  result|
-  error |
-  id    | 0
 ```
