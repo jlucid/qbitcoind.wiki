@@ -3,7 +3,7 @@
 * [backupwallet](https://github.com/jlucid/qbitcoind/wiki/Wallet#backup-wallet)
 * [getaccount](https://github.com/jlucid/qbitcoind/wiki/Wallet#list-all-addresses-associated-with-an-account)
 * [getaddressesbyaccount](https://github.com/jlucid/qbitcoind/wiki/Wallet#list-all-addresses-associated-with-an-account)
-* [getnewaddress](https://github.com/jlucid/qbitcoind/wiki/Wallet#getnewaddress)
+* [getnewaddress](https://github.com/jlucid/qbitcoind/wiki/Wallet#create-a-new-bitcoin-address)
 * [getwalletinfo](https://github.com/jlucid/qbitcoind/wiki/Wallet#get-wallet-info)
 * [importprivatekey](https://github.com/jlucid/qbitcoind/wiki/Wallet#import-a-private-key)
 
