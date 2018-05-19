@@ -22,7 +22,7 @@ Example:
 
 ## Get the account name for given bitcoin address
 
-Spec: 
+Spec: [getaccount](https://bitcoin.org/en/developer-reference#getaccount)
 
 Args: Bitcoin Adddress (String)
 
@@ -37,7 +37,7 @@ Example:
 
 ## List all addresses associated with an account
 
-Spec: 
+Spec: [getaddressesbyaccount](https://bitcoin.org/en/developer-reference#getaddressesbyaccount)
 
 Args: Account (String)
 
