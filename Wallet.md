@@ -23,6 +23,22 @@ Example:
   id    | 0f
 ```
 
+## Add a witness address [Deprecated as shown below]
+
+Spec: [addwitnessaddress](https://bitcoin.org/en/developer-reference#addwitnessaddress)
+
+Args: Witness Address (String)
+Example:
+```C++
+  q).bitcoind.addwitnessaddress["3FGzp7ZSZohJa4isqPvV4K28n8hwS6Wn1S"] 
+  result| 0n
+  error | `code`message!(-32f;"addwitnessaddress is deprecated and will be fully removed in v0.17. To use 
+  addwitnessaddress in v0.16, restart bitcoind with -deprecatedrpc=addwitnessaddress.\nProjects should transition to using 
+  the address_type argument of getnewaddress, or option -addresstype=[bech32|p2sh-segwit] instead.\n")
+  id    | 0f
+```
+
+
 ## Backup wallet  
 
 Spec: [backupwallet](https://bitcoin.org/en/developer-reference#backupwallet)
