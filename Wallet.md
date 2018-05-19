@@ -10,7 +10,9 @@
 ## Backup wallet  
 
 Spec: [backupwallet](https://bitcoin.org/en/developer-reference#backupwallet)
+
 Args: destination (String) - Folder or filename where wallet.dat file will be written to.
+
 Example:
 ```C++
   q).bitcoind.backupwallet["/home/btc/mybackup/backupDir/"]
