@@ -45,7 +45,7 @@ Example:
 
 ## Create a new account
 
-Spec: (getnewaddress)[https://bitcoin.org/en/developer-reference#getnewaddress]
+Spec: [getnewaddress](https://bitcoin.org/en/developer-reference#getnewaddress)
 
 Args: Account Name (String)
 
