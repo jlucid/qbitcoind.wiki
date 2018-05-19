@@ -2,7 +2,7 @@
 
 * [getwalletinfo](https://github.com/jlucid/qbitcoind/wiki/Wallet#get-wallet-info)
 * [backupwallet](https://github.com/jlucid/qbitcoind/wiki/Wallet#backup-wallet)
-
+* [importprivatekey](https://github.com/jlucid/qbitcoind/wiki/Wallet#import-a-private-key)
 
 ## Get wallet info
 
