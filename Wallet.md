@@ -20,6 +20,36 @@ Example:
   id    | 0
 ```
 
+## Get the account name for given bitcoin address
+
+Spec: 
+
+Args: Bitcoin Adddress (String)
+
+Example:
+```C++
+   q).bitcoind.getaccount["15WSQ9RUxAtbmTqmyJ5VMudzSyzPLQmevw"]
+   result| ""
+   error | 0n
+   id    | 0f
+```
+
+
+## List all addresses associated with an account
+
+Spec: 
+
+Args: Account (String)
+
+Example:
+```C++
+   q).bitcoind.getaddressesbyaccount["MyAccountOne"]
+   result| ,"3EZU1Mw5cQ1LdiLrWkaRpCTfGsu5qZ2roM"
+   error | 0n
+   id    | 0f
+```
+
+
 ## Get wallet info
 
 Spec: [getwalletinfo](https://bitcoin.org/en/developer-reference#getwalletinfo)
@@ -73,19 +103,4 @@ Example:
    id    | 0
 ```
 
-## List all addresses associated with an account
 
-```C++
-   q).bitcoind.getaddressesbyaccount["MyAccountOne"]
-   result| ,"3EZU1Mw5cQ1LdiLrWkaRpCTfGsu5qZ2roM"
-   error | 0n
-   id    | 0f
-```
-
-## Get the account name for given bitcoin address
-```C++
-   q).bitcoind.getaccount["15WSQ9RUxAtbmTqmyJ5VMudzSyzPLQmevw"]
-   result| ""
-   error | 0n
-   id    | 0f
-```
