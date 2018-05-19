@@ -1,6 +1,6 @@
 # Supported Functions
 
-* [getwalletinfo](https://github.com/jlucid/qbitcoind/wiki/Wallet#getwalletinfo)
+* [getwalletinfo](https://github.com/jlucid/qbitcoind/wiki/Wallet#get-wallet-info)
 * [backupwallet](https://github.com/jlucid/qbitcoind/wiki/Wallet#backup-wallet)
 
 
