@@ -1,4 +1,6 @@
 
+* [getwalletinfo](https://github.com/jlucid/qbitcoind/wiki/Wallet#getwalletinfo)
+* [backupwallet](https://github.com/jlucid/qbitcoind/wiki/Wallet#backup-wallet)
 
 
 # Get wallet info
