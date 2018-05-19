@@ -1,7 +1,6 @@
 # Supported Functions
 
 * [backupwallet](https://github.com/jlucid/qbitcoind/wiki/Wallet#backup-wallet)
-* [importprivatekey](https://github.com/jlucid/qbitcoind/wiki/Wallet#import-a-private-key)
 * [getaccount](https://github.com/jlucid/qbitcoind/wiki/Wallet#list-all-addresses-associated-with-an-account)
 * [getaddressesbyaccount](https://github.com/jlucid/qbitcoind/wiki/Wallet#list-all-addresses-associated-with-an-account)
 * [getwalletinfo](https://github.com/jlucid/qbitcoind/wiki/Wallet#get-wallet-info)
