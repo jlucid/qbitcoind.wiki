@@ -50,6 +50,19 @@ Example:
    id    | 0f
 ```
 
+## Create a new bitcoin address
+
+Spec: [getnewaddress](https://bitcoin.org/en/developer-reference#getnewaddress)
+
+Args: Account Name (String)
+
+Example:
+```C++
+   q).bitcoind.getnewaddress["MyAccountOne"]
+   result| "3EZU1Mw5cQ1LdiLrWkaRpCTfGsu5qZ2roM"
+   error | 0n
+   id    | 0f
+```
 
 ## Get wallet info
 
@@ -73,19 +86,6 @@ Example:
    hdmasterkeyid          | "2b4a84ebe2016b1b2651968e2c849fb8cdf54ad2"
 ```
 
-## Create a new account
-
-Spec: [getnewaddress](https://bitcoin.org/en/developer-reference#getnewaddress)
-
-Args: Account Name (String)
-
-Example:
-```C++
-   q).bitcoind.getnewaddress["MyAccountOne"]
-   result| "3EZU1Mw5cQ1LdiLrWkaRpCTfGsu5qZ2roM"
-   error | 0n
-   id    | 0f
-```
 
 
 ## Import a private key
