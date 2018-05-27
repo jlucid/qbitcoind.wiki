@@ -6,6 +6,7 @@
 * [getblockcount](https://github.com/jlucid/qbitcoind/wiki/Block-chain-RPCs#get-block-count)
 * [getblockhash](https://github.com/jlucid/qbitcoind/wiki/Block-chain-RPCs#get-block-hash)
 * [getblockheader](https://github.com/jlucid/qbitcoind/wiki/Block-chain-RPCs#get-block-header)
+* [getchaintips](
 
 ## Get Best Block Hash
 
@@ -122,3 +123,16 @@ Example:
   id    | 0f
 ```
 
+## Get Chain Tips
+
+Spec: [getchaintips](https://bitcoin.org/en/developer-reference#getchaintips)
+
+Args: None
+
+Example:
+```C++
+  q).bitcoind.getchaintips[]
+  result| +`height`hash`branchlen`status!(,524653f;,"00000000000000000025b07b0a366388764daccd29a4331810401b2a7ee0ab0e";,0f;,"active")
+  error | 0n
+  id    | 0f
+```
