@@ -47,7 +47,7 @@ Example:
   previousblockhash| "000000000000000000221dc1f5ec6906f8b4fd0491926a52a2bfeb852..
 ```
 
-* Get Block Chain info
+## Get Block Chain info
 
 Spec: [getblockchaininfo](https://bitcoin.org/en/developer-reference#getblockchaininfo)
 
