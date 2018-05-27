@@ -44,6 +44,17 @@ Example:
 
 ## Add a Multi Signature Wallet address
 
+
+```C++
+    
+  
+ q)A:.bitcoind.addmultisigaddress[2("3BBsELU7zA8sUZfkz7Fs33uLZQH5FKTWFM";"3JtpCVqn8cXseSCXLEYdYwvxziSYQSabGd");"MyAccountOne"]
+q)A[`result]
+address     | "3MZeBC1WwQKTQnVSWm8oqGP2JAfmpNjCFB"
+redeemScript| "522103d355105777aa9f41bcf37dc31e99a8010965b7074f650b3f541f1325e2f400c221022f87cf950a6606a7267dedff57dff34cfe0f6727db96ecb4d32de524f15ba83052ae"
+```
+
+
 ## Backup wallet  
 
 Spec: [backupwallet](https://bitcoin.org/en/developer-reference#backupwallet)
