@@ -5,7 +5,7 @@
 * [getblockchaininfo](https://github.com/jlucid/qbitcoind/wiki/Block-chain-RPCs#get-block-chain-info)
 * [getblockcount](https://github.com/jlucid/qbitcoind/wiki/Block-chain-RPCs#get-block-count)
 * [getblockhash](https://github.com/jlucid/qbitcoind/wiki/Block-chain-RPCs#get-block-hash)
-* [getblockheader](
+* [getblockheader](https://github.com/jlucid/qbitcoind/wiki/Block-chain-RPCs#get-block-header)
 
 ## Get Best Block Hash
 
@@ -106,7 +106,7 @@ Example:
 
 ## Get Block Header
 
-Spec: [getblockheader]
+Spec: [getblockheader](https://bitcoin.org/en/developer-reference#getblockheader)
 
 Args: <br/>1. Hash (String) <br/>2. Verbose (Boolean)
 
