@@ -15,7 +15,7 @@
 * [getrawmempool](https://github.com/jlucid/qbitcoind/wiki/Block-chain-RPCs#get-raw-memory-pool-info)
 * [gettxout](https://github.com/jlucid/qbitcoind/wiki/Block-chain-RPCs#get-transaction-output-information)
 * [gettxoutproof](https://github.com/jlucid/qbitcoind/wiki/Block-chain-RPCs#get-transaction-output-proof)
-* [gettxoutsetinfo]()
+* [gettxoutsetinfo](https://github.com/jlucid/qbitcoind/wiki/Block-chain-RPCs#get-statistics-about-unspent-transactions-utxos)
 
 
 
