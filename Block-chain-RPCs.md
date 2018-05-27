@@ -14,7 +14,7 @@
 * [getmempoolinfo](https://github.com/jlucid/qbitcoind/wiki/Block-chain-RPCs#get-memory-pool-information)
 * [getrawmempool](https://github.com/jlucid/qbitcoind/wiki/Block-chain-RPCs#get-raw-memory-pool-info)
 * [gettxout](https://github.com/jlucid/qbitcoind/wiki/Block-chain-RPCs#get-transaction-output-information)
-* [gettxoutproof]
+* [gettxoutproof](https://github.com/jlucid/qbitcoind/wiki/Block-chain-RPCs#get-transaction-output-proof)
 
 
 ## Get Best Block Hash
