@@ -5,6 +5,7 @@
 * [getblockchaininfo](https://github.com/jlucid/qbitcoind/wiki/Block-chain-RPCs#get-block-chain-info)
 * [getblockcount](https://github.com/jlucid/qbitcoind/wiki/Block-chain-RPCs#get-block-count)
 * [getblockhash](https://github.com/jlucid/qbitcoind/wiki/Block-chain-RPCs#get-block-hash)
+* [getblockheader](
 
 ## Get Best Block Hash
 
@@ -102,3 +103,22 @@ Example:
   error | 0n
   id    | 0f
 ```
+
+## Get Block Header
+
+Spec: [getblockheader]
+
+Args: <br/>1. Hash (String) <br/>2. Verbose (Boolean)
+
+Example:
+```C++
+  q).bitcoind.getblockheader["0000000000000000001fab587ab4749b57769cd8c4904e120ba4e56948d48db2";0b]
+  result| "000000202b8d582f85ebbfa2526a929104fdb4f80669ecf5c11d220000000000000000002e168b5e58a06c866a24b8f8182792cdb311e45cfa83c968c84d4189b5729a1582ab0a5b495a4117c49d7ebf"
+  error | 0n
+  id    | 0f
+  q).bitcoind.getblockheader["0000000000000000001fab587ab4749b57769cd8c4904e120ba4e56948d48db2";1b]
+  result| `hash`confirmations`height`version`versionHex`merkleroot`time`mediantime`nonce`bits`difficulty`chainwork`previousblockhash`nextblockhash!("0000000000000000001fab587ab4749b57769cd8c4904e120ba4e56948d48db2";3f;524651f;5.368709e+08;"20000000";"159a72b589414dc868c983fa5ce411b3cd922718f8b8246a866ca0585e8b162e";1.527426e+09;1.527422e+09;3.212746e+09;"17415a49";4.30695e+12;"000000000000000000000000000000000000000001dc6f2f8140340b3c7a06b0";"000000000000000000221dc1f5ec6906f8b4fd0491926a52a2bfeb852f588d2b";"000000000000000000043d770b5ddce8a3648be3019a0d1764fd53546d29fd63")
+  error | 0n
+  id    | 0f
+```
+
