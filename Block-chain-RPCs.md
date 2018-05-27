@@ -3,6 +3,7 @@
 * [getbestblockhash](https://github.com/jlucid/qbitcoind/wiki/Block-chain-RPCs#get-best-block-hash)
 * [getblock](https://github.com/jlucid/qbitcoind/wiki/Block-chain-RPCs#get-block)
 * [getblockchaininfo](https://github.com/jlucid/qbitcoind/wiki/Block-chain-RPCs#get-block-chain-info)
+* [getblockcount]
 
 ## Get Best Block Hash
 
@@ -71,6 +72,20 @@ Example:
   bip9_softforks      | `csv`segwit!+`status`startTime`timeout`since!(("active";"active");1.462061e+09 
   1.479168e+09;1.493597e+09 1.510704e+09;419328 481824f)
   warnings            | ""
-
 ```
+
+## Get Block Count
+
+Spec: [getblockcount](https://bitcoin.org/en/developer-reference#getblockcount)
+
+Args: None
+
+Example:
+```C++
+  q).bitcoind.getblockcount[] 
+  result| 524651
+  error |
+  id    | 0
+```
+
 
