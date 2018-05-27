@@ -18,6 +18,7 @@
 * [gettxoutsetinfo](https://github.com/jlucid/qbitcoind/wiki/Block-chain-RPCs#get-statistics-about-unspent-transactions-utxos)
 * [preciousblock](https://github.com/jlucid/qbitcoind/wiki/Block-chain-RPCs#precious-block)
 * [pruneblockchain](https://github.com/jlucid/qbitcoind/wiki/Block-chain-RPCs#prune-blockchain)
+* [verifychain]()
 
 ## Get Best Block Hash
 
@@ -327,5 +328,19 @@ Example:
   q).bitcoind.pruneblockchain[10]
   result| 0n
   error | `code`message!(-1f;"Cannot prune blocks because node is not in prune mode.")
+  id    | 0f
+```
+
+## Verify local block chain
+
+Spec: [verifychain](https://bitcoin.org/en/developer-reference#verifychain)
+
+Args: <br/>1. Check Level (Int)  <br/>2. Number of Blocks (Int)
+
+Example:
+```C++
+  q).bitcoind.verifychain[3;4]
+  result| 1b
+  error | 0n
   id    | 0f
 ```
