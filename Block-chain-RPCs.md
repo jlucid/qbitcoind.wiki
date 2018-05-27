@@ -272,7 +272,7 @@ coinbase     | 0b
 
 ## Get Transaction Output Proof
 
-Spec: [gettxoutproof]
+Spec: [gettxoutproof](https://bitcoin.org/en/developer-reference#gettxoutproof)
 
 Args: <br/>1. Transaction IDs (List of Strings)<br/>2. Header Hash of Block (String)
 
