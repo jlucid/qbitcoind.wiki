@@ -4,6 +4,7 @@
 * [getblock](https://github.com/jlucid/qbitcoind/wiki/Block-chain-RPCs#get-block)
 * [getblockchaininfo](https://github.com/jlucid/qbitcoind/wiki/Block-chain-RPCs#get-block-chain-info)
 * [getblockcount](https://github.com/jlucid/qbitcoind/wiki/Block-chain-RPCs#get-block-count)
+* [getblockhash](
 
 ## Get Best Block Hash
 
@@ -88,4 +89,16 @@ Example:
   id    | 0
 ```
 
+## Get Block hash
 
+Spec: [getblockhash](https://bitcoin.org/en/developer-reference#getblockhash)
+
+Args: Height (Int)
+
+Example:
+```C++
+  q).bitcoind.getblockhash[524651]
+  result| "0000000000000000001fab587ab4749b57769cd8c4904e120ba4e56948d48db2"
+  error | 0n
+  id    | 0f
+```
