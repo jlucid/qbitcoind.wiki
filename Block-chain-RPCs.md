@@ -8,6 +8,7 @@
 * [getblockheader](https://github.com/jlucid/qbitcoind/wiki/Block-chain-RPCs#get-block-header)
 * [getchaintips](https://github.com/jlucid/qbitcoind/wiki/Block-chain-RPCs#get-chain-tips)
 * [getdifficulty](https://github.com/jlucid/qbitcoind/wiki/Block-chain-RPCs#get-difficulty)
+* [getmempoolancestors]()
 
 ## Get Best Block Hash
 
@@ -151,3 +152,22 @@ Example:
   error |
   id    | 0
 ```
+
+## Get Memory Pool Ancestors
+
+Spec: [getmempoolancestors](https://bitcoin.org/en/developer-reference#getmempoolancestors)
+
+Args: <br/>1. Transaction ID (String) 2. Verbose (Boolean)
+
+Example:
+```C++
+  q).bitcoind.getmempoolancestors["43885bc8d47937d4dcaf6c50ce55e34cdee75a8048153d8442a754fe03a26111";0b]
+  result| ,"7083d43c5947c177b24ecf547c4e711203a4920b067e2d20df0fe6113bcd4c28"
+  error | 0n
+  id    | 0f
+  q).bitcoind.getmempoolancestors["43885bc8d47937d4dcaf6c50ce55e34cdee75a8048153d8442a754fe03a26111";1b][`result]
+                                                                | size fee      modifiedfee time         height descendantcount descendantsize descendantfees ancestorcount ancestorsize ancestorfees wtxid                                                              depends
+----------------------------------------------------------------| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+7083d43c5947c177b24ecf547c4e711203a4920b067e2d20df0fe6113bcd4c28| 5570 0.005582 0.005582    1.527428e+09 524654 2               5759           560460         1             5570         558200       "7083d43c5947c177b24ecf547c4e711203a4920b067e2d20df0fe6113bcd4c28"
+```
+
