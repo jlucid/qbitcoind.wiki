@@ -21,7 +21,7 @@ Example:
 
 Spec: [getblock](https://bitcoin.org/en/developer-reference#getblock)
 
-Args: <br/>1. Block hash (String)<br/2>2. Verbose (Int) 1,2 or 3
+Args: <br/>1. Block hash (String)<br/>2. Verbose (Int) 1,2 or 3
 
 Example:
 ```C++
