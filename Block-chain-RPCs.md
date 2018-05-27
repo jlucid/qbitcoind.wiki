@@ -19,6 +19,7 @@
 * [preciousblock](https://github.com/jlucid/qbitcoind/wiki/Block-chain-RPCs#precious-block)
 * [pruneblockchain](https://github.com/jlucid/qbitcoind/wiki/Block-chain-RPCs#prune-blockchain)
 * [verifychain](https://github.com/jlucid/qbitcoind/wiki/Block-chain-RPCs#verify-local-block-chain)
+* [verifytxoutproof](https://github.com/jlucid/qbitcoind/wiki/Block-chain-RPCs#verify-proof-corresponds-to-transaction-in-a-block)
 
 ## Get Best Block Hash
 
