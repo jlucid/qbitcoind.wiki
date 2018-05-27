@@ -2,7 +2,7 @@
 
 * [getbestblockhash](https://github.com/jlucid/qbitcoind/wiki/Block-chain-RPCs#get-best-block-hash)
 * [getblock](https://github.com/jlucid/qbitcoind/wiki/Block-chain-RPCs#get-block)
-* [getblockchaininfo]
+* [getblockchaininfo](https://github.com/jlucid/qbitcoind/wiki/Block-chain-RPCs#get-block-chain-info)
 
 ## Get Best Block Hash
 
