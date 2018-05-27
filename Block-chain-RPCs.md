@@ -13,7 +13,7 @@
 * [getmempoolentry](https://github.com/jlucid/qbitcoind/wiki/Block-chain-RPCs#get-memory-pool-entry)
 * [getmempoolinfo](https://github.com/jlucid/qbitcoind/wiki/Block-chain-RPCs#get-memory-pool-information)
 * [getrawmempool](https://github.com/jlucid/qbitcoind/wiki/Block-chain-RPCs#get-raw-memory-pool-info)
-* [gettxout](
+* [gettxout](https://github.com/jlucid/qbitcoind/wiki/Block-chain-RPCs#get-transaction-output-information)
 
 
 ## Get Best Block Hash
@@ -256,10 +256,10 @@ Example:
 
 Spec: [gettxout](https://bitcoin.org/en/developer-reference#gettxout)
 
-Args: Transaction ID (String)
-      Index number (Int)
+Args: <br/>1. Transaction ID (String)<br/>2. Index number (Int)
 
 Example:
+```C++
   q).bitcoind.gettxout["6b9722adbda2f87736442e9cac9600cf3dcfb8ed74d33fceac388e87e77644c3";0][`result]
   bestblock    | "000000000000000000109a2f982ce3dc7d9630e0a17dc25e420563c103a3ac40"
   confirmations| 4f
