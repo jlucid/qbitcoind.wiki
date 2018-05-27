@@ -292,7 +292,15 @@ Args: None
 
 Example:
 ```C++
-
+  q).bitcoind.gettxoutsetinfo[][`result]
+  height           | 524663f
+  bestblock        | "0000000000000000001506b08461d6b5221e842bcaa7e23ef8ac7c320fb1d869"
+  transactions     | 2.451677e+07
+  txouts           | 5.180572e+07
+  bogosize         | 3.897047e+09 
+  hash_serialized_2| "d672764d3c8647e732f412ff3d289318da16e3d3ba5836d86c6f580592e69fbb"
+  disk_size        | 2.96054e+09
+  total_amount     | 1.705812e+07
 ```
 
 
