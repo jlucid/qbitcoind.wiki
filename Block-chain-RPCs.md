@@ -16,7 +16,7 @@
 * [gettxout](https://github.com/jlucid/qbitcoind/wiki/Block-chain-RPCs#get-transaction-output-information)
 * [gettxoutproof](https://github.com/jlucid/qbitcoind/wiki/Block-chain-RPCs#get-transaction-output-proof)
 * [gettxoutsetinfo](https://github.com/jlucid/qbitcoind/wiki/Block-chain-RPCs#get-statistics-about-unspent-transactions-utxos)
-
+* [preciousblock]()
 
 
 ## Get Best Block Hash
@@ -303,4 +303,15 @@ Example:
   total_amount     | 1.705812e+07
 ```
 
+## Precious Block
+Spec: [preciousblock](https://bitcoin.org/en/developer-reference#preciousblock)
 
+Args: Block Hash (String)
+
+Example:
+```C++
+   q).bitcoind.preciousblock["invalidblockhash"]
+   result| 0n
+   error | `code`message!(-5f;"Block not found")
+   id    | 0f
+```
