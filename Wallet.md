@@ -44,15 +44,12 @@ Example:
 
 ## Add a Multi Signature Wallet address
 
-Spec:
+Spec: [addmultisigaddress](https://bitcoin.org/en/developer-reference#addmultisigaddress)
 
-Args: nrequired (Int)
-      Public Keys: (String) List of public keys
-      account (String)
-
+Args: <br/>1. nrequired (Int)<br/>2. Public Keys (List of Strings)<br/>3. Account Name (String)
 Example:
 ```C++
- q)A:.bitcoind.addmultisigaddress[2("3BBsELU7zA8sUZfkz7Fs33uLZQH5FKTWFM";"3JtpCVqn8cXseSCXLEYdYwvxziSYQSabGd");"MyAccountOne"]
+ q)A:.bitcoind.addmultisigaddress[2;("3BBsELU7zA8sUZfkz7Fs33uLZQH5FKTWFM";"3JtpCVqn8cXseSCXLEYdYwvxziSYQSabGd");"MyAccountOne"]
  q)A[`result]
 address     | "3MZeBC1WwQKTQnVSWm8oqGP2JAfmpNjCFB"
 redeemScript| "522103d355105777aa9f41bcf37dc31e99a8010965b7074f650b3f541f1325e2f400c221022f87cf950a6606a7267dedff57dff34cfe0f6727db96ecb4d32de524f15ba83052ae"
