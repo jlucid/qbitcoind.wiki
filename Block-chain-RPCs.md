@@ -12,6 +12,7 @@
 * [getmempooldescendents](https://github.com/jlucid/qbitcoind/wiki/Block-chain-RPCs#get-memory-pool-descendants)
 * [getmempoolentry](https://github.com/jlucid/qbitcoind/wiki/Block-chain-RPCs#get-memory-pool-entry)
 * [getmempoolinfo](https://github.com/jlucid/qbitcoind/wiki/Block-chain-RPCs#get-memory-pool-information)
+* [getrawmempool]()
 
 
 ## Get Best Block Hash
@@ -230,3 +231,22 @@ Example:
   minrelaytxfee| 1e-05
 ```
 
+## Get Raw Memory Pool Info
+
+Spec: [getrawmempool](https://bitcoin.org/en/developer-reference#getrawmempool)
+
+Args: None
+
+Example:
+```C++
+  q).bitcoind.getrawmempool[][`result]
+  "97246321f2ab79b09cb150d301134a91cd9c14160682a59ad3f96017b8cb9fa6"
+  "edd8d64d05b23663663c0c1de87b516020ce554c9e11f20cbd7b16f66ad66ed0"
+  "fa3381a636726e33766dd656e2476e216a8005b13b64613d975e0ed57d70fe8b"
+  "63360840f06cc0235748b4d9db8775b96dbdf22beb0544472429b2be5c326b50"
+  "c9b6d99e745e8c7a817b1fc2677c907907b5b69746bbbc24931027f858f973d2"
+  "bb699882d65f7591f3e58615cbab88287fb86eb0616dd7714ddc7346f519d852"
+  "b0b9dd0cb25cf48db87619ce54409a94fcc6bafa96d32d5bea9f88c43b0f3951"
+  "9074d30da006e3bb880e03b869e62c4d8a299c37b059f9d13ce39f5867fd9104"
+  "3bf1c09fc2a7f4e46379281de93360830400848ad71107bf07146314532ee4db"
+```
