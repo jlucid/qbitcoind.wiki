@@ -1,6 +1,6 @@
 # Supported Functions
 
-* [getbestblockhash](https://github.com/jlucid/qbitcoind/wiki/Wallet#abandon-transaction)
+* [getbestblockhash](https://github.com/jlucid/qbitcoind/wiki/Block-chain-RPCs#get-best-block-hash)
 
 
 ## Get Best Block Hash
