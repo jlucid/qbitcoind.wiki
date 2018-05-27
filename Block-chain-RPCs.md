@@ -14,6 +14,7 @@
 * [getmempoolinfo](https://github.com/jlucid/qbitcoind/wiki/Block-chain-RPCs#get-memory-pool-information)
 * [getrawmempool](https://github.com/jlucid/qbitcoind/wiki/Block-chain-RPCs#get-raw-memory-pool-info)
 * [gettxout](https://github.com/jlucid/qbitcoind/wiki/Block-chain-RPCs#get-transaction-output-information)
+* [gettxoutproof]
 
 
 ## Get Best Block Hash
@@ -269,3 +270,14 @@ Example:
 coinbase     | 0b
 ```
 
+## Get Transaction Output Proof
+
+Spec: [gettxoutproof]
+
+Args: <br/>1. Transaction IDs (List of Strings)<br/>2. Header Hash of Block (String)
+
+Example:
+```C++
+  q).bitcoind.gettxoutproof[enlist "6b9722adbda2f87736442e9cac9600cf3dcfb8ed74d33fceac388e87e77644c3";"00000000000000000025b07b0a366388764daccd29a4331810401b2a7ee0ab0e"][`result]
+"0000002063fd296d5453fd64170d9a01e38b64a3e8dc5d0b773d04000000000000000000cb6c553bddcd5364b73e15fe89c24e66d8136967d0306756a5089926265c8e6108b00a5b495a41172932d6fdd00300000b8a3bce2ed731d1c4e096c2ccce17689689417ea180f33ed0ea2713e00c1b496cc34476e7878e38acce3fd374edb8cf3dcf0096ac9c2e443677f8a2bdad22976b82b42643bfd5b8549ad044c25072ec1510241a9dc9866a8d450e56b6e72e651b2f17105bae5c1810ce933e82f9a28bb38bbc3d0bb41ff86637f39d0199c747d23241c3fbc455833be43ea6fbe0d760450cb42fe5c93f7645f2df1d0fd430d914a88f46b6c3237436093b01dcb0cabac9d2e53fc28c3f7255eacc5a02bbd31ad3c2388b4ef044402d2063f21b172b71f45cf40cde13696eafcacedb50f4849f790972c33fb6e874c6eae124caa08d470698b741f0f16926014c355d60097b09b40c18d5bcc07139a1ca69835b85a5b81be1f9810d686f42559fd8d942e245c284756a03462cd0a6249091b3c7d02981d02ece5b2fdbc57360e8a6085da73d0bdbdb4f0d3eca82ad05048d4166ac686429a6c46df265ba2e463594124e90f91a0303ff0e00"
+```
