@@ -11,6 +11,8 @@
 * [getmempoolancestors](https://github.com/jlucid/qbitcoind/wiki/Block-chain-RPCs#get-memory-pool-ancestors)
 * [getmempooldescendents](https://github.com/jlucid/qbitcoind/wiki/Block-chain-RPCs#get-memory-pool-descendants)
 * [getmempoolentry](https://github.com/jlucid/qbitcoind/wiki/Block-chain-RPCs#get-memory-pool-entry)
+* [getmempoolinfo]()
+
 
 ## Get Best Block Hash
 
@@ -210,3 +212,21 @@ Example:
   wtxid          | "04eec6394686146bd2cdcad9487bb37674411686ee0476f6d45f9fcba70e9353"
   depends        | ,"747edc8ff9cb4a8c08baea0977084feaed0bf0ecae6334caa21e236c7f07aabe"
 ```
+
+## Get Memory Pool Information
+
+Spec: [getmempoolinfo](https://bitcoin.org/en/developer-reference#getmempoolinfo)
+
+Args: None
+
+Example:
+```C++
+  q).bitcoind.getmempoolinfo[][`result]
+  size         | 722
+  bytes        | 269077
+  usage        | 1152304
+  maxmempool   | 3e+08
+  mempoolminfee| 1e-05
+  minrelaytxfee| 1e-05
+```
+
