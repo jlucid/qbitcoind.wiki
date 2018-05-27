@@ -32,6 +32,7 @@ Example:
 Spec: [addwitnessaddress](https://bitcoin.org/en/developer-reference#addwitnessaddress)
 
 Args: Witness Address (String)
+
 Example:
 ```C++
   q).bitcoind.addwitnessaddress["3FGzp7ZSZohJa4isqPvV4K28n8hwS6Wn1S"] 
@@ -47,6 +48,7 @@ Example:
 Spec: [addmultisigaddress](https://bitcoin.org/en/developer-reference#addmultisigaddress)
 
 Args: <br/>1. nrequired (Int)<br/>2. Public Keys (List of Strings)<br/>3. Account Name (String)
+
 Example:
 ```C++
  q)A:.bitcoind.addmultisigaddress[2;("3BBsELU7zA8sUZfkz7Fs33uLZQH5FKTWFM";"3JtpCVqn8cXseSCXLEYdYwvxziSYQSabGd");"MyAccountOne"]
