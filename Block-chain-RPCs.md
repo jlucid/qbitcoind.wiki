@@ -12,7 +12,7 @@
 * [getmempooldescendents](https://github.com/jlucid/qbitcoind/wiki/Block-chain-RPCs#get-memory-pool-descendants)
 * [getmempoolentry](https://github.com/jlucid/qbitcoind/wiki/Block-chain-RPCs#get-memory-pool-entry)
 * [getmempoolinfo](https://github.com/jlucid/qbitcoind/wiki/Block-chain-RPCs#get-memory-pool-information)
-* [getrawmempool]()
+* [getrawmempool](https://github.com/jlucid/qbitcoind/wiki/Block-chain-RPCs#get-raw-memory-pool-info)
 
 
 ## Get Best Block Hash
