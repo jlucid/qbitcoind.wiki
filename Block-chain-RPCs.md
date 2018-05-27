@@ -2,6 +2,7 @@
 
 * [getbestblockhash](https://github.com/jlucid/qbitcoind/wiki/Block-chain-RPCs#get-best-block-hash)
 * [getblock](https://github.com/jlucid/qbitcoind/wiki/Block-chain-RPCs#get-block)
+* [getblockchaininfo]
 
 ## Get Best Block Hash
 
@@ -45,3 +46,27 @@ Example:
   chainwork        | "000000000000000000000000000000000000000001dc6f2f8140340b3..
   previousblockhash| "000000000000000000221dc1f5ec6906f8b4fd0491926a52a2bfeb852..
 ```
+
+* Get Block Chain info
+
+```C++
+  q).bitcoind.getblockchaininfo[][`result]
+  chain               | "main"
+  blocks              | 524651f
+  headers             | 524651f
+  bestblockhash       | "0000000000000000001fab587ab4749b57769cd8c4904e120ba4e56948d48db2"
+  difficulty          | 4.30695e+12
+  mediantime          | 1.527422e+09
+  verificationprogress| 0.9999923
+  initialblockdownload| 0b
+  chainwork           | "000000000000000000000000000000000000000001dc6f2f8140340b3c7a06b0"
+  size_on_disk        | 1.932931e+11
+  pruned              | 0b
+  softforks           | +`id`version`reject!(("bip34";"bip66";"bip65");2 3 4f;((,`status)!,1b;(,`status)!,1b; 
+ (,`status)!,1b))
+  bip9_softforks      | `csv`segwit!+`status`startTime`timeout`since!(("active";"active");1.462061e+09 
+  1.479168e+09;1.493597e+09 1.510704e+09;419328 481824f)
+  warnings            | ""
+
+```
+
