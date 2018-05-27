@@ -17,7 +17,7 @@
 * [gettxoutproof](https://github.com/jlucid/qbitcoind/wiki/Block-chain-RPCs#get-transaction-output-proof)
 * [gettxoutsetinfo](https://github.com/jlucid/qbitcoind/wiki/Block-chain-RPCs#get-statistics-about-unspent-transactions-utxos)
 * [preciousblock](https://github.com/jlucid/qbitcoind/wiki/Block-chain-RPCs#precious-block)
-* [pruneblockchain]()
+* [pruneblockchain](https://github.com/jlucid/qbitcoind/wiki/Block-chain-RPCs#prune-blockchain)
 
 ## Get Best Block Hash
 
