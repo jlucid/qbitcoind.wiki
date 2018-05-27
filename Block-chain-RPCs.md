@@ -13,6 +13,7 @@
 * [getmempoolentry](https://github.com/jlucid/qbitcoind/wiki/Block-chain-RPCs#get-memory-pool-entry)
 * [getmempoolinfo](https://github.com/jlucid/qbitcoind/wiki/Block-chain-RPCs#get-memory-pool-information)
 * [getrawmempool](https://github.com/jlucid/qbitcoind/wiki/Block-chain-RPCs#get-raw-memory-pool-info)
+* [gettxout](
 
 
 ## Get Best Block Hash
@@ -250,3 +251,21 @@ Example:
   "9074d30da006e3bb880e03b869e62c4d8a299c37b059f9d13ce39f5867fd9104"
   "3bf1c09fc2a7f4e46379281de93360830400848ad71107bf07146314532ee4db"
 ```
+
+## Get Transaction Output information
+
+Spec: [gettxout](https://bitcoin.org/en/developer-reference#gettxout)
+
+Args: Transaction ID (String)
+      Index number (Int)
+
+Example:
+  q).bitcoind.gettxout["6b9722adbda2f87736442e9cac9600cf3dcfb8ed74d33fceac388e87e77644c3";0][`result]
+  bestblock    | "000000000000000000109a2f982ce3dc7d9630e0a17dc25e420563c103a3ac40"
+  confirmations| 4f
+  value        | 0.111456
+  scriptPubKey | `asm`hex`reqSigs`type`addresses!("OP_DUP OP_HASH160 6aba431c1eef0a0af052094121a4c47f2d661b4d OP_EQUALVERIFY 
+  OP_CHECKSIG";"76a9146aba431c1eef0a0af052094121a4c47f2d661b4d88ac";1f;"pubkeyhash";,"1AjKm4BpTMDSEZ3XJ46vwagqLGp1W3fqc7")
+coinbase     | 0b
+```
+
