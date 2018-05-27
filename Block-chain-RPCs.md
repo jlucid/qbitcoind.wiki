@@ -49,6 +49,11 @@ Example:
 
 * Get Block Chain info
 
+Spec: [getblockchaininfo](https://bitcoin.org/en/developer-reference#getblockchaininfo)
+
+Args: None
+
+Example:
 ```C++
   q).bitcoind.getblockchaininfo[][`result]
   chain               | "main"
@@ -62,8 +67,7 @@ Example:
   chainwork           | "000000000000000000000000000000000000000001dc6f2f8140340b3c7a06b0"
   size_on_disk        | 1.932931e+11
   pruned              | 0b
-  softforks           | +`id`version`reject!(("bip34";"bip66";"bip65");2 3 4f;((,`status)!,1b;(,`status)!,1b; 
- (,`status)!,1b))
+  softforks           | +`id`version`reject!(("bip34";"bip66";"bip65");2 3 4f;((,`status)!,1b;(,`status)!,1b;(,`status)!,1b))
   bip9_softforks      | `csv`segwit!+`status`startTime`timeout`since!(("active";"active");1.462061e+09 
   1.479168e+09;1.493597e+09 1.510704e+09;419328 481824f)
   warnings            | ""
