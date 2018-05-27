@@ -1,7 +1,7 @@
 # Supported Functions
 
 * [getbestblockhash](https://github.com/jlucid/qbitcoind/wiki/Block-chain-RPCs#get-best-block-hash)
-
+* [getblock](https://github.com/jlucid/qbitcoind/wiki/Block-chain-RPCs#get-block)
 
 ## Get Best Block Hash
 
