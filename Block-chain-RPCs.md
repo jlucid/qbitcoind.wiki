@@ -8,7 +8,7 @@
 * [getblockheader](https://github.com/jlucid/qbitcoind/wiki/Block-chain-RPCs#get-block-header)
 * [getchaintips](https://github.com/jlucid/qbitcoind/wiki/Block-chain-RPCs#get-chain-tips)
 * [getdifficulty](https://github.com/jlucid/qbitcoind/wiki/Block-chain-RPCs#get-difficulty)
-* [getmempoolancestors]()
+* [getmempoolancestors](https://github.com/jlucid/qbitcoind/wiki/Block-chain-RPCs#get-memory-pool-ancestors)
 
 ## Get Best Block Hash
 
