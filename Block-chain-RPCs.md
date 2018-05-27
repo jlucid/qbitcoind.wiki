@@ -7,6 +7,7 @@
 * [getblockhash](https://github.com/jlucid/qbitcoind/wiki/Block-chain-RPCs#get-block-hash)
 * [getblockheader](https://github.com/jlucid/qbitcoind/wiki/Block-chain-RPCs#get-block-header)
 * [getchaintips](https://github.com/jlucid/qbitcoind/wiki/Block-chain-RPCs#get-chain-tips)
+* [getdifficulty]
 
 ## Get Best Block Hash
 
@@ -135,4 +136,18 @@ Example:
   result| +`height`hash`branchlen`status!(,524653f;,"00000000000000000025b07b0a366388764daccd29a4331810401b2a7ee0ab0e";,0f;,"active")
   error | 0n
   id    | 0f
+```
+
+## Get Difficulty
+
+Spec: [getdifficulty](https://bitcoin.org/en/developer-reference#getdifficulty) 
+
+Args: None
+
+Example:
+```C++
+  q).bitcoind.getdifficulty[] 
+  result| 4.30695e+12
+  error |
+  id    | 0
 ```
