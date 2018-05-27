@@ -10,6 +10,7 @@
 * [getdifficulty](https://github.com/jlucid/qbitcoind/wiki/Block-chain-RPCs#get-difficulty)
 * [getmempoolancestors](https://github.com/jlucid/qbitcoind/wiki/Block-chain-RPCs#get-memory-pool-ancestors)
 * [getmempooldescendents](https://github.com/jlucid/qbitcoind/wiki/Block-chain-RPCs#get-memory-pool-descendants)
+* [getmempoolentry]()
 
 ## Get Best Block Hash
 
@@ -184,4 +185,28 @@ Example:
   result| 0n
   error | `code`message!(-5f;"Transaction not in mempool")
   id    | 0f
+```
+
+## Get Memory Pool Entry
+
+Spec: [getmempoolentry](https://bitcoin.org/en/developer-reference#getmempoolentry)
+
+Args: Transaction ID (String)
+
+Example:
+```C++
+  q).bitcoind.getmempoolentry["04eec6394686146bd2cdcad9487bb37674411686ee0476f6d45f9fcba70e9353"][`result]
+  size           | 258f
+  fee            | 1.13e-05
+  modifiedfee    | 1.13e-05
+  time           | 1.527429e+09
+  height         | 524655f
+  descendantcount| 1f
+  descendantsize | 258f
+  descendantfees | 1130f
+  ancestorcount  | 2f
+  ancestorsize   | 1238f
+  ancestorfees   | 22422f
+  wtxid          | "04eec6394686146bd2cdcad9487bb37674411686ee0476f6d45f9fcba70e9353"
+  depends        | ,"747edc8ff9cb4a8c08baea0977084feaed0bf0ecae6334caa21e236c7f07aabe"
 ```
