@@ -47,7 +47,7 @@ Example:
 
 Spec: [addmultisigaddress](https://bitcoin.org/en/developer-reference#addmultisigaddress)
 
-Args: <br/>1. nrequired (Int)<br/>2. Public Keys (List of Strings)<br/>3. Account Name (String)
+Args: <br/>1. nrequired (Int)<br/>2. Public Keys (List of Strings)<br/>3. Account Name (String)<br/>4. address_type (String)
 
 Example:
 ```C++
