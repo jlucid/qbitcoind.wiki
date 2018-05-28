@@ -3,7 +3,7 @@
 * [addnode](https://github.com/jlucid/qbitcoind/wiki/Network-RPCs#add-or-remove-a-node)
 * [clearbanned](https://github.com/jlucid/qbitcoind/wiki/Network-RPCs#clear-banned-nodes)
 * [disconnectnode](https://github.com/jlucid/qbitcoind/wiki/Network-RPCs#disconnect-node)
-* [getaddednodeinfo]()
+* [getaddednodeinfo](https://github.com/jlucid/qbitcoind/wiki/Network-RPCs#get-added-node-info)
 * [getnetworkinfo](https://github.com/jlucid/qbitcoind/wiki/Network-RPCs#get-network-info)
 
 ## Add or Remove a Node
@@ -50,7 +50,7 @@ Example:
 
 ## Get added Node Info
 
-Spec: [getaddednodeinfo]()
+Spec: [getaddednodeinfo](https://bitcoin.org/en/developer-reference#getaddednodeinfo)
 
 Args: None
 
