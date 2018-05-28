@@ -7,7 +7,7 @@
 * [getconnectioncount](https://github.com/jlucid/qbitcoind/wiki/Network-RPCs#get-connection-count)
 * [getnetworkinfo](https://github.com/jlucid/qbitcoind/wiki/Network-RPCs#get-network-info)
 * [getpeerinfo](https://github.com/jlucid/qbitcoind/wiki/Network-RPCs#get-peer-info)
-* [getnettotals]()
+* [getnettotals](https://github.com/jlucid/qbitcoind/wiki/Network-RPCs#get-network-totals)
 
 ## Add or Remove a Node
 
