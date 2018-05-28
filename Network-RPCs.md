@@ -4,6 +4,7 @@
 * [clearbanned](https://github.com/jlucid/qbitcoind/wiki/Network-RPCs#clear-banned-nodes)
 * [disconnectnode](https://github.com/jlucid/qbitcoind/wiki/Network-RPCs#disconnect-node)
 * [getaddednodeinfo](https://github.com/jlucid/qbitcoind/wiki/Network-RPCs#get-added-node-info)
+* [getconnectioncount]()
 * [getnetworkinfo](https://github.com/jlucid/qbitcoind/wiki/Network-RPCs#get-network-info)
 * [getpeerinfo](https://github.com/jlucid/qbitcoind/wiki/Network-RPCs#get-peer-info)
 
@@ -63,6 +64,19 @@ Example:  Only nodes which have been manually added using the addnode RPC will h
   id    | 0f
 ```
 
+## Get Connection Count
+
+Spec: [getconnectioncount](https://bitcoin.org/en/developer-reference#getconnectioncount)
+
+Args: None
+
+Example:
+```C++
+  q).bitcoind.getconnectioncount[]
+  result| 117
+  error |
+  id    | 0
+```
 
 ## Get Network Info
 
