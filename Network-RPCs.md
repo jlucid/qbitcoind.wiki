@@ -11,6 +11,7 @@
 * [listbanned](https://github.com/jlucid/qbitcoind/wiki/Network-RPCs#list-banned-nodes)
 * [ping](https://github.com/jlucid/qbitcoind/wiki/Network-RPCs#ping)
 * [setban](https://github.com/jlucid/qbitcoind/wiki/Network-RPCs#set-ban)
+* [setnetworkactive]
 
 ## Add or Remove a Node
 
@@ -183,6 +184,20 @@ Args: <br/>1. Subnet (String) <br/>2. command (String) <br/>3. Bantime (Int) <br
 Example:
 ```C++
   q).bitcoind.setban["192.168.0.6";"add";86400;1b]
+  result|
+  error |
+  id    | 0
+```
+
+## Set Network Active
+
+Spec: [setnetworkactive](https://bitcoin.org/en/developer-reference#setnetworkactive)
+
+Args: State (Boolean)
+
+Example:
+```C++
+  q).bitcoind.setnetworkactive[1b]
   result|
   error |
   id    | 0
