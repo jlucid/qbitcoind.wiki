@@ -55,7 +55,7 @@ Spec: [getaddednodeinfo](https://bitcoin.org/en/developer-reference#getaddednode
 
 Args: None
 
-Example:
+Example:  Only nodes which have been manually added using the addnode RPC will have their information displayed.
 ```C++
   q).bitcoind.getaddednodeinfo["87.106.250.8:8333"]
   result| ()
