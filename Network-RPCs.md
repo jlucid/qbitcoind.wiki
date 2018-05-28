@@ -1,6 +1,6 @@
 ## Supported Functions
 
-* [addnode](
+* [addnode](https://github.com/jlucid/qbitcoind/wiki/Network-RPCs#add-or-remove-a-node)
 
 # Add or Remove a Node
 
