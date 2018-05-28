@@ -56,6 +56,18 @@ Args: None
 
 Example:
 ```C++
+
+```
+
+
+## Get Network Info
+
+Spec: [getnetworkinfo](https://bitcoin.org/en/developer-reference#getnetworkinfo)
+
+Args: None
+
+Example:
+```C++
   q).bitcoind.getnetworkinfo[][`result]
   version        | 160000f
   subversion     | "/Satoshi:0.16.0/"
@@ -69,16 +81,4 @@ Example:
   relayfee       | 1e-05
   incrementalfee | 1e-05
   localaddresses | +`address`port`score!(("";"");8333 8333f;96854 40844f)
-```
-
-
-## Get Network Info
-
-Spec: [getnetworkinfo](https://bitcoin.org/en/developer-reference#getnetworkinfo)
-
-Args: None
-
-Example:
-```C++
-
 ```
