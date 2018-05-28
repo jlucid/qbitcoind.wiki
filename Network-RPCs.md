@@ -5,9 +5,10 @@
 * [disconnectnode](https://github.com/jlucid/qbitcoind/wiki/Network-RPCs#disconnect-node)
 * [getaddednodeinfo](https://github.com/jlucid/qbitcoind/wiki/Network-RPCs#get-added-node-info)
 * [getconnectioncount](https://github.com/jlucid/qbitcoind/wiki/Network-RPCs#get-connection-count)
+* [getnettotals](https://github.com/jlucid/qbitcoind/wiki/Network-RPCs#get-network-totals)
 * [getnetworkinfo](https://github.com/jlucid/qbitcoind/wiki/Network-RPCs#get-network-info)
 * [getpeerinfo](https://github.com/jlucid/qbitcoind/wiki/Network-RPCs#get-peer-info)
-* [getnettotals](https://github.com/jlucid/qbitcoind/wiki/Network-RPCs#get-network-totals)
+
 
 ## Add or Remove a Node
 
@@ -79,6 +80,23 @@ Example:
   id    | 0
 ```
 
+## Get Network Totals
+
+Spec: [getnettotals](https://bitcoin.org/en/developer-reference#getnettotals)
+
+Args: None
+
+Example:
+```C++
+  q).bitcoind.getnettotals[][`result]
+  totalbytesrecv| 1.707557e+10
+  totalbytessent| 1.002102e+12
+  timemillis    | 1.527503e+12
+  uploadtarget  | `timeframe`target`target_reached`serve_historical_blocks`bytes_left_in_cycle`time_left_in_cycle!(86400f;0f;0b;1b;0f;0f)
+```
+
+
+
 ## Get Network Info
 
 Spec: [getnetworkinfo](https://bitcoin.org/en/developer-reference#getnetworkinfo)
@@ -113,20 +131,4 @@ Example:
   q).bitcoind.getpeerinfo[][`result]
   `id`addr`addrbind`services`relaytxes`lastsend`lastrecv`bytessent`bytesrecv`conntime`timeoffset`pingtime`minping`version`subver`inbound`addnode`startingheight`banscore`synced_headers`synced_blocks`inflight`whitelisted`bytessent_per_msg`bytesrecv_per_msg!(0f;"18.196.59.30:58335";"87.106.250.8:8333";"0000000000000008";0b;1.527501e+09;1.527501e+09;2.343378e+09;1154974f;1.523913e+09;29f;0.004501;0.003919;70015f;"/ViaBTC:bitpeer.0.2.0/";1b;0b;0f;0f;524713f;-1f;();0b;`addr`block`feefilter`getdata`headers`inv`ping`sendcmpct`sendheaders`verack`version!1374270 2.340383e+09 32 61 662606 610 956640 66 24 24 126;`getdata`getheaders`headers`pong`sendheaders`verack`version!164883 93 33178 956640 24 24 132f)
   `id`addr`addrlocal`addrbind`services`relaytxes`lastsend`lastrecv`bytessent`bytesrecv`conntime`timeoffset`pingtime`minping`version`subver`inbound`addnode`startingheight`banscore`synced_headers`synced_blocks`inflight`whitelisted`bytessent_per_msg`bytesrecv_per_msg!(3f;"173.212.242.100:8333";"87.106.250.8:46218";"87.106.250.8:46218";"000000000000000d";1b;1.527501e+09;1.527501e+09;4.482684e+08;4.237052e+08;1.523913e+09;0f;0.012919;0.008904;70015f;"/Satoshi:0.15.1/";0b;0b;518518f;0f;524763f;524763f;();0b;`addr`blocktxn`cmpctblock`feefilter`getaddr`getblocktxn`getdata`getheaders`headers`inv`notfound`ping`pong`reject`sendcmpct`sendheaders`tx`verack`version!1326530 500691 1.632137e+07 32 24 296 2.244998e+07 1021 402058 2.342692e+08 73409 956608 956704 17855 264 24 1.709921e+08 24 126;`addr`blocktxn`cmpctblock`feefilter`getblocktxn`getdata`getheaders`headers`inv`notfound`ping`pong`reject`sendcmpct`sendheaders`tx`verack`version!1365067 145830 2567739 32 2358 1.52955e+07 1021 67310 1.111959e+08 21867 956704 956608 18777 1551 24 2.911087e+08 24 126)
-```
-
-
-## Get Network Totals
-
-Spec: [getnettotals](https://bitcoin.org/en/developer-reference#getnettotals)
-
-Args: None
-
-Example:
-```C++
-  q).bitcoind.getnettotals[][`result]
-  totalbytesrecv| 1.707557e+10
-  totalbytessent| 1.002102e+12
-  timemillis    | 1.527503e+12
-  uploadtarget  | `timeframe`target`target_reached`serve_historical_blocks`bytes_left_in_cycle`time_left_in_cycle!(86400f;0f;0b;1b;0f;0f)
 ```
