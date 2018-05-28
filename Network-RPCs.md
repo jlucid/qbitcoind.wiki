@@ -8,7 +8,7 @@
 * [getnettotals](https://github.com/jlucid/qbitcoind/wiki/Network-RPCs#get-network-totals)
 * [getnetworkinfo](https://github.com/jlucid/qbitcoind/wiki/Network-RPCs#get-network-info)
 * [getpeerinfo](https://github.com/jlucid/qbitcoind/wiki/Network-RPCs#get-peer-info)
-* [listbanned]()
+* [listbanned](https://github.com/jlucid/qbitcoind/wiki/Network-RPCs#list-banned-nodes)
 
 
 ## Add or Remove a Node
