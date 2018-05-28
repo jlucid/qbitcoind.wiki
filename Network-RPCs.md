@@ -4,7 +4,7 @@
 * [clearbanned](https://github.com/jlucid/qbitcoind/wiki/Network-RPCs#clear-banned-nodes)
 * [disconnectnode](https://github.com/jlucid/qbitcoind/wiki/Network-RPCs#disconnect-node)
 * [getaddednodeinfo](https://github.com/jlucid/qbitcoind/wiki/Network-RPCs#get-added-node-info)
-* [getconnectioncount]()
+* [getconnectioncount](https://github.com/jlucid/qbitcoind/wiki/Network-RPCs#get-connection-count)
 * [getnetworkinfo](https://github.com/jlucid/qbitcoind/wiki/Network-RPCs#get-network-info)
 * [getpeerinfo](https://github.com/jlucid/qbitcoind/wiki/Network-RPCs#get-peer-info)
 
