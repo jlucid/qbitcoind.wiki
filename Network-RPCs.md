@@ -5,7 +5,7 @@
 * [disconnectnode](https://github.com/jlucid/qbitcoind/wiki/Network-RPCs#disconnect-node)
 * [getaddednodeinfo](https://github.com/jlucid/qbitcoind/wiki/Network-RPCs#get-added-node-info)
 * [getnetworkinfo](https://github.com/jlucid/qbitcoind/wiki/Network-RPCs#get-network-info)
-* [getpeerinfo]()
+* [getpeerinfo](https://github.com/jlucid/qbitcoind/wiki/Network-RPCs#get-peer-info)
 
 ## Add or Remove a Node
 
