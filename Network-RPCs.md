@@ -7,7 +7,7 @@
 
 Spec: [addnode](https://bitcoin.org/en/developer-reference#addnode)
 
-Args: <br/>1.Host and Port (String) e.g. "<IP address>:<port>" <br/>2. Command (String) [add,remove,onetry]
+Args: <br/>1.Host and Port (String) e.g. '<IP address>:<port>' <br/>2. Command (String) [add,remove,onetry]
 
 Example:
 ```C++
