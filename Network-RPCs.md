@@ -10,7 +10,7 @@
 * [getpeerinfo](https://github.com/jlucid/qbitcoind/wiki/Network-RPCs#get-peer-info)
 * [listbanned](https://github.com/jlucid/qbitcoind/wiki/Network-RPCs#list-banned-nodes)
 * [ping](https://github.com/jlucid/qbitcoind/wiki/Network-RPCs#ping)
-
+* [setban]()
 
 ## Add or Remove a Node
 
@@ -174,3 +174,16 @@ Example:
   "173.249.5.70:51298"           677184f
 ```
 
+## Set Ban
+
+Spec: [setban](https://bitcoin.org/en/developer-reference#setban)
+
+Args: <br/>1. Subnet (String) <br/>2. command (String) <br/>3. Bantime (Int) <br/>4. Absolute (Boolean)
+
+Example:
+```C++
+  q).bitcoind.setban["192.168.0.6";"add";86400;1b]
+  result|
+  error |
+  id    | 0
+```
