@@ -3,6 +3,7 @@
 * [addnode](https://github.com/jlucid/qbitcoind/wiki/Network-RPCs#add-or-remove-a-node)
 * [clearbanned](https://github.com/jlucid/qbitcoind/wiki/Network-RPCs#clear-banned-nodes)
 * [disconnectnode](https://github.com/jlucid/qbitcoind/wiki/Network-RPCs#disconnect-node)
+* [getnetworkinfo]()
 
 # Add or Remove a Node
 
@@ -46,3 +47,25 @@ Example:
   id    | 0f
 ```
 
+# Get Network Info
+
+Spec: [getnetworkinfo](https://bitcoin.org/en/developer-reference#getnetworkinfo)
+
+Args: None
+
+Example:
+```C++
+  getnetworkinfo[][`resut]
+  version        | 0n
+  subversion     | ""
+  protocolversion| 0n
+  localservices  | ""
+  localrelay     | 0b
+  timeoffset     | 0n
+  networkactive  | 0b
+  connections    | 0n
+  networks       | +`name`limited`reachable`proxy`proxy_randomize_credentials!(();`boolean$();`boolean$();();`boolean$())
+  relayfee       | 0n
+  incrementalfee | 0n
+  localaddresses | +`address`port`score!(();`float$();`float$())
+```
