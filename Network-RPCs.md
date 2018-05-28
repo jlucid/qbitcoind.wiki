@@ -15,7 +15,7 @@ Example:
 
 # Clear banned nodes
 
-Spec: [clearbanned[(https://bitcoin.org/en/developer-reference#clearbanned)
+Spec: [clearbanned](https://bitcoin.org/en/developer-reference#clearbanned)
 
 Args: None
 
