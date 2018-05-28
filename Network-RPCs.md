@@ -10,9 +10,12 @@ Spec: [addnode](https://bitcoin.org/en/developer-reference#addnode)
 
 Args: <br/>1.Host and Port (String) e.g. address:port <br/>2. Command (String) [add,remove,onetry]
 
-Example:
+Example:  
 ```C++
-   
+  q).bitcoind.addnode["192.168.0.6:8333";"remove"]
+  result| 0n
+  error | `code`message!(-24f;"Error: Node has not been added.")
+  id    | 0f 
 ```
 
 # Clear banned nodes
