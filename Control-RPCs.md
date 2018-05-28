@@ -1,7 +1,7 @@
 # Supported Functions
 
 * [help](https://github.com/jlucid/qbitcoind/wiki/Control-RPCs#help)
-* [stop]()
+* [stop](https://github.com/jlucid/qbitcoind/wiki/Control-RPCs#stop)
 
 ## Help
 
@@ -17,11 +17,11 @@ Example:
 
 ## Stop
 
-Spec: [stop]
+Spec: [stop](https://bitcoin.org/en/developer-reference#stop)
 
 Args: None
 
 Example:
 ```C++
-
+  .bitcoind.stop[]
 ```
