@@ -2,6 +2,7 @@
 
 * [addnode](https://github.com/jlucid/qbitcoind/wiki/Network-RPCs#add-or-remove-a-node)
 * [clearbanned](https://github.com/jlucid/qbitcoind/wiki/Network-RPCs#clear-banned-nodes)
+* [disconnectnode]()
 
 # Add or Remove a Node
 
@@ -27,3 +28,18 @@ Example:
   error |
   id    | 0
 ```
+
+# Disconnect Node
+
+Spec: [disconnectnode](https://bitcoin.org/en/developer-reference#disconnectnode)
+
+Args: Host and Port (String)
+
+Example:
+```C++
+  q).bitcoind.disconnectnode["192.168.0.6:8333"]
+  result| 0n
+  error | `code`message!(-29f;"Node not found in connected nodes")
+  id    | 0f
+```
+
