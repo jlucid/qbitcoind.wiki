@@ -57,7 +57,10 @@ Args: None
 
 Example:
 ```C++
-
+  q).bitcoind.getaddednodeinfo["87.106.250.8:8333"]
+  result| ()
+  error | 0n
+  id    | 0f
 ```
 
 
