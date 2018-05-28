@@ -11,7 +11,7 @@
 * [listbanned](https://github.com/jlucid/qbitcoind/wiki/Network-RPCs#list-banned-nodes)
 * [ping](https://github.com/jlucid/qbitcoind/wiki/Network-RPCs#ping)
 * [setban](https://github.com/jlucid/qbitcoind/wiki/Network-RPCs#set-ban)
-* [setnetworkactive]
+* [setnetworkactive](https://github.com/jlucid/qbitcoind/wiki/Network-RPCs#set-network-active)
 
 ## Add or Remove a Node
 
