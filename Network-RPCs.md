@@ -9,6 +9,7 @@
 * [getnetworkinfo](https://github.com/jlucid/qbitcoind/wiki/Network-RPCs#get-network-info)
 * [getpeerinfo](https://github.com/jlucid/qbitcoind/wiki/Network-RPCs#get-peer-info)
 * [listbanned](https://github.com/jlucid/qbitcoind/wiki/Network-RPCs#list-banned-nodes)
+* [ping]()
 
 
 ## Add or Remove a Node
@@ -147,3 +148,29 @@ Example:
   error | 0n
   id    | 0f
 ```
+
+## Ping
+
+Spec: [ping](https://bitcoin.org/en/developer-reference#ping-rpc)
+
+Args: None
+
+Example:
+```C++
+  q).bitcoind.ping[]
+  result|
+  error |
+  id    | 0
+  q)10#{ (x[`addr]; x[`bytessent_per_msg][`ping])   } each .bitcoind.getpeerinfo[][`result]
+  "18.196.59.30:58335"           957536f
+  "173.212.242.100:8333"         957504f
+  "47.91.91.128:8333"            957504f
+  "[2a00:1398:4:2a00::a1]:49181" 953056f
+  "[2a00:1398:4:2a00::a5]:43113" 953024f
+  "62.138.8.199:8333"            917952f
+  "62.210.76.14:8333"            869344f
+  "129.13.252.47:40919"          711968f
+  "129.13.252.36:58825"          711936f
+  "173.249.5.70:51298"           677184f
+```
+
