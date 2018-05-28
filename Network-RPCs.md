@@ -86,7 +86,7 @@ Example:
 
 ## Get Peer Info
 
-Spec: [getpeerinfo]()
+Spec: [getpeerinfo](https://bitcoin.org/en/developer-reference#getpeerinfo)
 
 Args: None
 
