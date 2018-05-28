@@ -3,6 +3,7 @@
 * [addnode](https://github.com/jlucid/qbitcoind/wiki/Network-RPCs#add-or-remove-a-node)
 * [clearbanned](https://github.com/jlucid/qbitcoind/wiki/Network-RPCs#clear-banned-nodes)
 * [disconnectnode](https://github.com/jlucid/qbitcoind/wiki/Network-RPCs#disconnect-node)
+* [getaddednodeinfo]()
 * [getnetworkinfo](https://github.com/jlucid/qbitcoind/wiki/Network-RPCs#get-network-info)
 
 ## Add or Remove a Node
@@ -47,6 +48,30 @@ Example:
   id    | 0f
 ```
 
+## Get added Node Info
+
+Spec: [getaddednodeinfo]()
+
+Args: None
+
+Example:
+```C++
+  q).bitcoind.getnetworkinfo[][`result]
+  version        | 160000f
+  subversion     | "/Satoshi:0.16.0/"
+  protocolversion| 70015f
+  localservices  | "000000000000040d"
+  localrelay     | 1b
+  timeoffset     | 0f
+  networkactive  | 1b
+  connections    | 116f
+  networks       | +`name`limited`reachable`proxy`proxy_randomize_credentials!(("ipv4";"ipv6";"onion");001b;110b;("";"";"");000b)
+  relayfee       | 1e-05
+  incrementalfee | 1e-05
+  localaddresses | +`address`port`score!(("";"");8333 8333f;96854 40844f)
+```
+
+
 ## Get Network Info
 
 Spec: [getnetworkinfo](https://bitcoin.org/en/developer-reference#getnetworkinfo)
@@ -55,17 +80,5 @@ Args: None
 
 Example:
 ```C++
-  getnetworkinfo[][`resut]
-  version        | 0n
-  subversion     | ""
-  protocolversion| 0n
-  localservices  | ""
-  localrelay     | 0b
-  timeoffset     | 0n
-  networkactive  | 0b
-  connections    | 0n
-  networks       | +`name`limited`reachable`proxy`proxy_randomize_credentials!(();`boolean$();`boolean$();();`boolean$())
-  relayfee       | 0n
-  incrementalfee | 0n
-  localaddresses | +`address`port`score!(();`float$();`float$())
+
 ```
