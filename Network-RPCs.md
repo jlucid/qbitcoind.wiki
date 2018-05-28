@@ -1,11 +1,11 @@
-## Supported Functions
+# Supported Functions
 
 * [addnode](https://github.com/jlucid/qbitcoind/wiki/Network-RPCs#add-or-remove-a-node)
 * [clearbanned](https://github.com/jlucid/qbitcoind/wiki/Network-RPCs#clear-banned-nodes)
 * [disconnectnode](https://github.com/jlucid/qbitcoind/wiki/Network-RPCs#disconnect-node)
 * [getnetworkinfo](https://github.com/jlucid/qbitcoind/wiki/Network-RPCs#get-network-info)
 
-# Add or Remove a Node
+## Add or Remove a Node
 
 Spec: [addnode](https://bitcoin.org/en/developer-reference#addnode)
 
@@ -19,7 +19,7 @@ Example:
   id    | 0f 
 ```
 
-# Clear banned nodes
+## Clear banned nodes
 
 Spec: [clearbanned](https://bitcoin.org/en/developer-reference#clearbanned)
 
@@ -33,7 +33,7 @@ Example:
   id    | 0
 ```
 
-# Disconnect Node
+## Disconnect Node
 
 Spec: [disconnectnode](https://bitcoin.org/en/developer-reference#disconnectnode)
 
@@ -47,7 +47,7 @@ Example:
   id    | 0f
 ```
 
-# Get Network Info
+## Get Network Info
 
 Spec: [getnetworkinfo](https://bitcoin.org/en/developer-reference#getnetworkinfo)
 
