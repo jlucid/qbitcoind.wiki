@@ -10,7 +10,7 @@
 * [getpeerinfo](https://github.com/jlucid/qbitcoind/wiki/Network-RPCs#get-peer-info)
 * [listbanned](https://github.com/jlucid/qbitcoind/wiki/Network-RPCs#list-banned-nodes)
 * [ping](https://github.com/jlucid/qbitcoind/wiki/Network-RPCs#ping)
-* [setban]()
+* [setban](https://github.com/jlucid/qbitcoind/wiki/Network-RPCs#set-ban)
 
 ## Add or Remove a Node
 
