@@ -1,6 +1,6 @@
 # Supported Functions
 
-* [help]()
+* [help](https://github.com/jlucid/qbitcoind/wiki/Control-RPCs#help)
 * [stop]()
 
 ## Help
