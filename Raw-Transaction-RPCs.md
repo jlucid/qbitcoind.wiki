@@ -6,7 +6,7 @@
 * [decodescript](https://github.com/jlucid/qbitcoind/wiki/Raw-Transaction-RPCs#decode-script)
 * [getrawtransaction](https://github.com/jlucid/qbitcoind/wiki/Raw-Transaction-RPCs#get-raw-transaction)
 * [sendrawtransaction](https://github.com/jlucid/qbitcoind/wiki/Raw-Transaction-RPCs#send-raw-transaction)
-* [signrawtransaction]()
+* [signrawtransaction](https://github.com/jlucid/qbitcoind/wiki/Raw-Transaction-RPCs#sign-raw-transaction)
 
 ## Create Raw Transaction
 
