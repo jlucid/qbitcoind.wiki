@@ -6,6 +6,7 @@
 * [decodescript](https://github.com/jlucid/qbitcoind/wiki/Raw-Transaction-RPCs#decode-script)
 * [getrawtransaction](https://github.com/jlucid/qbitcoind/wiki/Raw-Transaction-RPCs#get-raw-transaction)
 * [sendrawtransaction](https://github.com/jlucid/qbitcoind/wiki/Raw-Transaction-RPCs#send-raw-transaction)
+* [signrawtransaction]()
 
 ## Create Raw Transaction
 
@@ -80,3 +81,13 @@ Example:
   q).bitcoind.sendrawtransaction["HexString";0b]
 ```
 
+## Sign Raw Transaction
+
+Spec: [signrawtransaction](https://bitcoin.org/en/developer-reference#signrawtransaction)
+
+Args: <br/>1. HexString (String) <br/>2. prevtxs <br/>3. privkeys (String Array) <br/>4. sighashtype (String)
+
+Example:
+```C++
+  q).bitcoind.signrawtransaction
+```
