@@ -4,6 +4,8 @@
 * [fundrawtransaction](Not Supported)
 * [decoderawtransaction](https://github.com/jlucid/qbitcoind/wiki/Raw-Transaction-RPCs#decode-raw-transaction)
 * [decodescript](https://github.com/jlucid/qbitcoind/wiki/Raw-Transaction-RPCs#decode-script)
+* [getrawtransaction]()
+
 
 ## Create Raw Transaction
 
@@ -49,5 +51,21 @@ Example:
   asm | "30450221009a51e00ec3524a7389592bc27bea4af5104a59510f5f0cfafa64bbd5c164ca2e02206c2a8bbb47eabdeed52f17d7df668d521600286406930426e3a9415fe10ed59201 02e6e1423f7abde8b70bca3e78a7d030e5efabd3eb35c19302542b5fe7879c1a16"
   type| "nonstandard"
   p2sh| "34MVMHWu4J2a5jjGZ8Z72nkAKC8oaw6BQD"
+```
+
+## Get Raw Transaction
+
+Spec: [getrawtransaction](https://bitcoin.org/en/developer-reference#getrawtransaction)
+
+Args: <br/>1. HexString (String)<br/>2. Verbose (Boolean)
+
+Example:
+```C++
+  q).bitcoind.getrawtransaction["0e3e2357e806b6cdb1f70b54c3a3a17b6714ee1f0e68bebb44a74b1efd512098";0b]
+  result| "01000000010000000000000000000000000000000000000000000000000000000000000000ffffffff0704ffff001d0104ffffffff0100f2052a0100000043410496b538e853519c726a2c91e61ec11600ae1390813a627c66fb8be7947be63c52da7589379515d4e0a604f8141781e62294721166bf621e73a82cbf2342c858eeac00000000"
+  error | 0n
+  id    | 0f
+  q).bitcoind.getrawtransaction["0e3e2357e806b6cdb1f70b54c3a3a17b6714ee1f0e68bebb44a74b1efd512098";1b]
+  result| `txid`hash`version`size`vsize`locktime`vin`vout`hex`blockhash`confirmations`time`blocktime!("0e3e2357e806b6cdb1f70b54c3a3a17b6714ee1f0e68bebb44a74b1efd512098";"0e3e2357e806b6cdb1f70b54c3a3a17b6714ee1f0e68bebb44a74b1efd512098";1f;134f;134f;0f;+`coinbase`sequence!(,"04ffff001d0104";,4.294967e+09);+`value`n`scriptPubKey!(,50f;,0f;,`asm`hex`reqSigs`type`addresses!("0496b538e853519c726a2c91e61ec11600ae1390813a627c66fb8be7947be63c52da7589379515d4e0a604f8141781e62294721166bf621e73a82cbf2342c858ee OP_CHECKSIG";"410496b538e853519c726a2c91e61ec11600ae1390813a627c66fb8be7947be63c52da7589379515d4e0a604f8141781e62294721166bf621e73a82cbf2342c858eeac";1f;"pubkey";,"12c6DSiU4Rq3P4ZxziKxzrL5LmMBrzjrJX"));"01000000010000000000000000000000000000000000000000000000000000000000000000ffffffff0704ffff001d0104ffffffff0100f2052a0100000043410496b538e853519c726a2c91e61ec11600ae1390813a627c66fb8be7947be63c52da7589379515d4e0a604f8141781e62294721166bf621e73a82cbf2342c858eeac00000000";"00000000839a8e6886ab..
 ```
 
