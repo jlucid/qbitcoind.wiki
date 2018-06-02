@@ -1,7 +1,7 @@
 # Supported Functions
 
 * [createrawtransaction](https://github.com/jlucid/qbitcoind/wiki/Raw-Transaction-RPCs#create-raw-transaction)
-*
+* [fundrawtransaction](Not Supported)
 
 
 
