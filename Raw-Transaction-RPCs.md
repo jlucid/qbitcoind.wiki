@@ -34,7 +34,7 @@ Example:
   locktime| 0f
   vin     | +`coinbase`sequence!(,"03400d0302ef02062f503253482f522cfabe6d6dd90d39663d10f8fd25ec88338295d4c6ce1c90d4aeb368d8bdbadcc1da3b635801000000000000000474073e03";,4.294967e+09)
   vout    | +`value`n`scriptPubKey!(,50.63517;,0f;,`asm`hex`reqSigs`type`addresses!("04b0bd634234abbb1ba1e986e884185c61cf43e001f9137f23c2c409273eb16e6537a576782eba668a7ef8bd3b3cfb1edb7117ab65129b8a2e681f3c1e0908ef7b OP_CHECKSIG";"4104b0bd634234abbb1ba1e986e884185c61cf43e001f9137f23c2c409273eb16e6537a576782eba668a7ef8bd3b3cfb1edb7117ab65129b8a2e681f3c1e0908ef7bac";1f;"pubkey";,"1MdYC22Gmjp2ejVPCxyYjFyWbQCYTGhGq8"))
-``
+```
 
 ## Decode Script
 
