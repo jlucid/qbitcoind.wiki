@@ -2,7 +2,7 @@
 
 * [createrawtransaction](https://github.com/jlucid/qbitcoind/wiki/Raw-Transaction-RPCs#create-raw-transaction)
 * [fundrawtransaction](Not Supported)
-* [decoderawtransaction[]
+* [decoderawtransaction](https://github.com/jlucid/qbitcoind/wiki/Raw-Transaction-RPCs#decode-raw-transaction)
 
 
 ## Create Raw Transaction
