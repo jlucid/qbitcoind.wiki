@@ -5,7 +5,7 @@
 * [decoderawtransaction](https://github.com/jlucid/qbitcoind/wiki/Raw-Transaction-RPCs#decode-raw-transaction)
 * [decodescript](https://github.com/jlucid/qbitcoind/wiki/Raw-Transaction-RPCs#decode-script)
 * [getrawtransaction](https://github.com/jlucid/qbitcoind/wiki/Raw-Transaction-RPCs#get-raw-transaction)
-
+* [sendrawtransaction]()
 
 ## Create Raw Transaction
 
@@ -67,5 +67,16 @@ Example:
   id    | 0f
   q).bitcoind.getrawtransaction["0e3e2357e806b6cdb1f70b54c3a3a17b6714ee1f0e68bebb44a74b1efd512098";1b]
   result| `txid`hash`version`size`vsize`locktime`vin`vout`hex`blockhash`confirmations`time`blocktime!("0e3e2357e806b6cdb1f70b54c3a3a17b6714ee1f0e68bebb44a74b1efd512098";"0e3e2357e806b6cdb1f70b54c3a3a17b6714ee1f0e68bebb44a74b1efd512098";1f;134f;134f;0f;+`coinbase`sequence!(,"04ffff001d0104";,4.294967e+09);+`value`n`scriptPubKey!(,50f;,0f;,`asm`hex`reqSigs`type`addresses!("0496b538e853519c726a2c91e61ec11600ae1390813a627c66fb8be7947be63c52da7589379515d4e0a604f8141781e62294721166bf621e73a82cbf2342c858ee OP_CHECKSIG";"410496b538e853519c726a2c91e61ec11600ae1390813a627c66fb8be7947be63c52da7589379515d4e0a604f8141781e62294721166bf621e73a82cbf2342c858eeac";1f;"pubkey";,"12c6DSiU4Rq3P4ZxziKxzrL5LmMBrzjrJX"));"01000000010000000000000000000000000000000000000000000000000000000000000000ffffffff0704ffff001d0104ffffffff0100f2052a0100000043410496b538e853519c726a2c91e61ec11600ae1390813a627c66fb8be7947be63c52da7589379515d4e0a604f8141781e62294721166bf621e73a82cbf2342c858eeac00000000";"00000000839a8e6886ab..
+```
+
+## Send Raw Transaction
+
+Spec: [sendrawtransaction](https://bitcoin.org/en/developer-reference#sendrawtransaction)
+
+Args: <br/>1. HexString (String) <br/>2. allowhighfees (Boolean)
+
+Example:
+```C++
+  q).bitcoind.sendrawtransaction["HexString";0b]
 ```
 
