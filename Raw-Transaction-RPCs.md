@@ -1,6 +1,6 @@
 # Supported Functions
 
-* [createrawtransaction](
+* [createrawtransaction](https://github.com/jlucid/qbitcoind/wiki/Raw-Transaction-RPCs#create-raw-transaction)
 *
 
 
