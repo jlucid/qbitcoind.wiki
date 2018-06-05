@@ -101,6 +101,22 @@ Example:
   id    | 0f
 ```
 
+## Dump Wallet File
+
+Spec: [dumpwallet](https://bitcoin.org/en/developer-reference#dumpwallet)
+
+Args: Filename (String)
+
+Example:
+```C++
+  q).bitcoind.dumpwallet["/home/btc/mywalletKeys.dat"]
+  result| (,`filename)!,"/home/btc/mywalletKeys.dat"
+  error | 0n
+  id    | 0f
+```
+
+
+
 ## Get the account name for given bitcoin address
 
 Spec: [getaccount](https://bitcoin.org/en/developer-reference#getaccount)
