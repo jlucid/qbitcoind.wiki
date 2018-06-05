@@ -6,6 +6,7 @@
 * [backupwallet](https://github.com/jlucid/qbitcoind/wiki/Wallet#backup-wallet)
 * [bumpfee](https://github.com/jlucid/qbitcoind/wiki/Wallet#bump-fee)
 * [dumpprivkey](https://github.com/jlucid/qbitcoind/wiki/Wallet#dump-private-key)
+* [dumpwallet](https://github.com/jlucid/qbitcoind/wiki/Wallet#dump-wallet-file)
 * [getaccount](https://github.com/jlucid/qbitcoind/wiki/Wallet#list-all-addresses-associated-with-an-account)
 * [getaddressesbyaccount](https://github.com/jlucid/qbitcoind/wiki/Wallet#list-all-addresses-associated-with-an-account)
 * [getbalance](https://github.com/jlucid/qbitcoind/wiki/Wallet#get-account-balance)
