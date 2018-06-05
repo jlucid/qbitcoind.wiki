@@ -5,6 +5,7 @@
 * [addmultisigaddress](https://github.com/jlucid/qbitcoind/wiki/Wallet#add-a-multi-signature-wallet-address)
 * [backupwallet](https://github.com/jlucid/qbitcoind/wiki/Wallet#backup-wallet)
 * [bumpfee](https://github.com/jlucid/qbitcoind/wiki/Wallet#bump-fee)
+* [dumpprivkey]()
 * [getaccount](https://github.com/jlucid/qbitcoind/wiki/Wallet#list-all-addresses-associated-with-an-account)
 * [getaddressesbyaccount](https://github.com/jlucid/qbitcoind/wiki/Wallet#list-all-addresses-associated-with-an-account)
 * [getbalance](https://github.com/jlucid/qbitcoind/wiki/Wallet#get-account-balance)
@@ -86,6 +87,19 @@ Example:
   id    | 0f
 ```
 
+## Dump Private Key
+
+Spec: [dumpprivkey](https://bitcoin.org/en/developer-reference#dumpprivkey)
+
+Args: Address (String)
+
+Example:
+```C++
+  q).bitcoind.dumpprivkey["3EZU1Mw5cQ1LdiLrWkaRpCTfGsu5qZ2roM"]
+  result| "Kxj62uhgRQZfJ99tD3TdjsPRWgx5eL8nSLAhR6g3uNqzx1CHJGMb"
+  error | 0n
+  id    | 0f
+```
 
 ## Get the account name for given bitcoin address
 
