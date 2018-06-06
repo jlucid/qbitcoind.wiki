@@ -14,6 +14,7 @@
 * [getnewaddress](https://github.com/jlucid/qbitcoind/wiki/Wallet#create-a-new-bitcoin-address)
 * [getrawchangeaddress](https://github.com/jlucid/qbitcoind/wiki/Wallet#get-raw-change-address)
 * [getwalletinfo](https://github.com/jlucid/qbitcoind/wiki/Wallet#get-wallet-info)
+* [signmessage]()
 * [importprivatekey](https://github.com/jlucid/qbitcoind/wiki/Wallet#import-a-private-key)
 * [walletpassphrase](https://github.com/jlucid/qbitcoind/wiki/Wallet#wallet-pass-phrase---unlock-encrypted-wallet)
 
@@ -224,6 +225,28 @@ Example:
    keypoolsize_hd_internal| 1000f
    paytxfee               | 0f
    hdmasterkeyid          | "2b4a84ebe2016b1b2651968e2c849fb8cdf54ad2"
+```
+
+## Sign Message with Private Key
+
+Spec: [signmessage](https://bitcoin.org/en/developer-reference#signmessage)
+
+Args: <br/>1.Address (String)<br/>2. Message (String)
+
+Example:
+```C++
+  q).bitcoind.getrawchangeaddress["legacy"]   // Generate a new address/private key
+  result| "1CzqfiNq6u3aF2CPq9LRKQ6pFJFV5tDVrG"
+  error | 0n
+  id    | 0f
+  q).bitcoind.walletpassphrase["My Encrypt Pass Phrase";30]  // Decrypt the wallet for 30 seconds
+  result|
+  error |
+  id    | 0
+  q).bitcoind.signmessage["1CzqfiNq6u3aF2CPq9LRKQ6pFJFV5tDVrG";"Proof of Ownership"] // Sign a message with private key
+  result| "H0Pz8ndn+HFZNNHUHahXZhfBRPuNi29tJWfb4XEoos9TE3riI5KvMI2bqhQ6bkTI7Y0iDjWtM+aAWT68TSxDPkU="
+  error | 0n
+  id    | 0f
 ```
 
 
