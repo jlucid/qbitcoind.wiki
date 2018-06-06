@@ -15,7 +15,7 @@
 * [getrawchangeaddress](https://github.com/jlucid/qbitcoind/wiki/Wallet#get-raw-change-address)
 * [getwalletinfo](https://github.com/jlucid/qbitcoind/wiki/Wallet#get-wallet-info)
 * [importprivatekey](https://github.com/jlucid/qbitcoind/wiki/Wallet#import-a-private-key)
-
+* [walletpassphrase]()
 
 ## Abandon transaction
 
@@ -242,4 +242,17 @@ Example:
    id    | 0
 ```
 
+## Wallet Pass Phrase - Unlock encrypted Wallet
+
+Spec: [walletpassphrase](https://bitcoin.org/en/developer-reference#walletpassphrase)
+
+Args: <br/>1. Passphrase (String)<br/>2. Timeout (Int)
+
+Example:
+```C++
+  q).bitcoind.walletpassphrase["My Encrypt Pass Phrase";30]
+  result|
+  error |
+  id    | 0
+```
 
