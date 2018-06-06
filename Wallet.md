@@ -6,6 +6,7 @@
 * [backupwallet](https://github.com/jlucid/qbitcoind/wiki/Wallet#backup-wallet)
 * [bumpfee](https://github.com/jlucid/qbitcoind/wiki/Wallet#bump-fee)
 * [dumpprivkey](https://github.com/jlucid/qbitcoind/wiki/Wallet#dump-private-key)
+* [encryptwallet]()
 * [dumpwallet](https://github.com/jlucid/qbitcoind/wiki/Wallet#dump-wallet-file)
 * [getaccount](https://github.com/jlucid/qbitcoind/wiki/Wallet#list-all-addresses-associated-with-an-account)
 * [getaddressesbyaccount](https://github.com/jlucid/qbitcoind/wiki/Wallet#list-all-addresses-associated-with-an-account)
@@ -116,7 +117,19 @@ Example:
   id    | 0f
 ```
 
+## Encrypt Wallet
 
+Spec: [encryptwallet](https://bitcoin.org/en/developer-reference#encryptwallet)
+
+Args: Passphrase (String)
+
+Example:
+```C++
+  q).bitcoind.encryptwallet["My Encrypt Pass Phrase"]
+  result| "wallet encrypted; Bitcoin server stopping, restart to run with encry..
+  error | 0n
+  id    | 0f
+```
 
 ## Get the account name for given bitcoin address
 
