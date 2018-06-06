@@ -12,6 +12,7 @@
 * [getaddressesbyaccount](https://github.com/jlucid/qbitcoind/wiki/Wallet#list-all-addresses-associated-with-an-account)
 * [getbalance](https://github.com/jlucid/qbitcoind/wiki/Wallet#get-account-balance)
 * [getnewaddress](https://github.com/jlucid/qbitcoind/wiki/Wallet#create-a-new-bitcoin-address)
+* [getrawchangeaddress]()
 * [getwalletinfo](https://github.com/jlucid/qbitcoind/wiki/Wallet#get-wallet-info)
 * [importprivatekey](https://github.com/jlucid/qbitcoind/wiki/Wallet#import-a-private-key)
 
@@ -186,6 +187,21 @@ Example:
    result| "3EZU1Mw5cQ1LdiLrWkaRpCTfGsu5qZ2roM"
    error | 0n
    id    | 0f
+```
+
+
+## Get Raw Change Address
+
+Spec: [getrawchangeaddress](https://bitcoin.org/en/developer-reference#getrawchangeaddress)
+
+Args: Address type (String)
+
+Example:
+```C++
+  q).bitcoind.getrawchangeaddress["bech32"]
+  result| "bc1qt85y2txw7q2hdhyg3lfhzt48s3xvkvz2lc7yfx"
+  error | 0n
+  id    | 0f
 ```
 
 ## Get wallet info
