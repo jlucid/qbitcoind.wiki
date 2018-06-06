@@ -244,7 +244,7 @@ Example:
   error |
   id    | 0
   q).bitcoind.signmessage["1CzqfiNq6u3aF2CPq9LRKQ6pFJFV5tDVrG";"Proof of Ownership"] // Sign a message with private key
-  result| "H0Pz8ndn+HFZNNHUHahXZhfBRPuNi29tJWfb4XEoos9TE3riI5KvMI2bqhQ6bkTI7Y0iDjWtM+aAWT68TSxDPkU="
+  result| "H0Pz8ndn+HFZNNHUHahXZhfBRPuNi29tJWfb4XEoos9TE3riI5KvMI2bqhQ6bkTI7Y0iDjWtM+aAWT68TSxDPkU="   
   error | 0n
   id    | 0f
 ```
