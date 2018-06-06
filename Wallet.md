@@ -16,7 +16,7 @@
 * [getwalletinfo](https://github.com/jlucid/qbitcoind/wiki/Wallet#get-wallet-info)
 * [signmessage](https://github.com/jlucid/qbitcoind/wiki/Wallet#sign-message-with-private-key)
 * [importprivatekey](https://github.com/jlucid/qbitcoind/wiki/Wallet#import-a-private-key)
-* [verifymessage]()
+* [verifymessage](https://github.com/jlucid/qbitcoind/wiki/Wallet#verify-signed-message)
 * [walletpassphrase](https://github.com/jlucid/qbitcoind/wiki/Wallet#wallet-pass-phrase---unlock-encrypted-wallet)
 
 ## Abandon transaction
@@ -270,7 +270,7 @@ Example:
 
 Spec: [verifymessage](https://bitcoin.org/en/developer-reference#verifymessage)
 
-Args: <br/>1. Address (String)<br/>2. Signature (String)<br/> Message (String)
+Args: <br/>1. Address (String)<br/>2. Signature (String)<br/>3. Message (String)
 
 Example:
 ```C++
