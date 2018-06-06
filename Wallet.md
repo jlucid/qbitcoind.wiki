@@ -16,6 +16,7 @@
 * [getwalletinfo](https://github.com/jlucid/qbitcoind/wiki/Wallet#get-wallet-info)
 * [signmessage](https://github.com/jlucid/qbitcoind/wiki/Wallet#sign-message-with-private-key)
 * [importprivatekey](https://github.com/jlucid/qbitcoind/wiki/Wallet#import-a-private-key)
+* [verifymessage]()
 * [walletpassphrase](https://github.com/jlucid/qbitcoind/wiki/Wallet#wallet-pass-phrase---unlock-encrypted-wallet)
 
 ## Abandon transaction
@@ -263,6 +264,20 @@ Example:
    result|
    error |
    id    | 0
+```
+
+## Verify Signed Message
+
+Spec: [verifymessage](https://bitcoin.org/en/developer-reference#verifymessage)
+
+Args: <br/>1. Address (String)<br/>2. Signature (String)<br/> Message (String)
+
+Example:
+```C++
+  q).bitcoind.verifymessage["1CzqfiNq6u3aF2CPq9LRKQ6pFJFV5tDVrG";"H0Pz8ndn+HFZNNHUHahXZhfBRPuNi29tJWfb4XEoos9TE3riI5KvMI2bqhQ6bkTI7Y0iDjWtM+aAWT68TSxDPkU=";"Proof of Ownership"]
+  result| 1b
+  error | 0n
+  id    | 0f
 ```
 
 ## Wallet Pass Phrase - Unlock encrypted Wallet
