@@ -16,6 +16,7 @@
 * [getwalletinfo](https://github.com/jlucid/qbitcoind/wiki/Wallet#get-wallet-info)
 * [signmessage](https://github.com/jlucid/qbitcoind/wiki/Wallet#sign-message-with-private-key)
 * [importprivatekey](https://github.com/jlucid/qbitcoind/wiki/Wallet#import-a-private-key)
+* [listaccounts]()
 * [verifymessage](https://github.com/jlucid/qbitcoind/wiki/Wallet#verify-signed-message)
 * [walletpassphrase](https://github.com/jlucid/qbitcoind/wiki/Wallet#wallet-pass-phrase---unlock-encrypted-wallet)
 
@@ -264,6 +265,20 @@ Example:
    result|
    error |
    id    | 0
+```
+
+## List Accounts
+
+Spec: [listaccounts](https://bitcoin.org/en/developer-reference#listaccounts)
+
+Args: <br/>1. minconf (Int)<br/>2. include_watchonly (Boolean)
+
+Example:
+```C++
+q).bitcoind.listaccounts[10;0b]
+  result| ``MyAccountOne!0 0f
+  error | 0n
+  id    | 0f
 ```
 
 ## Verify Signed Message
