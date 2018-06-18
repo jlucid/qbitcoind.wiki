@@ -16,7 +16,7 @@
 * [getwalletinfo](https://github.com/jlucid/qbitcoind/wiki/Wallet#get-wallet-info)
 * [signmessage](https://github.com/jlucid/qbitcoind/wiki/Wallet#sign-message-with-private-key)
 * [importprivatekey](https://github.com/jlucid/qbitcoind/wiki/Wallet#import-a-private-key)
-* [listaccounts]()
+* [listaccounts](https://github.com/jlucid/qbitcoind/wiki/Wallet#list-accounts)
 * [verifymessage](https://github.com/jlucid/qbitcoind/wiki/Wallet#verify-signed-message)
 * [walletpassphrase](https://github.com/jlucid/qbitcoind/wiki/Wallet#wallet-pass-phrase---unlock-encrypted-wallet)
 
