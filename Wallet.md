@@ -15,6 +15,7 @@
 * [getrawchangeaddress](https://github.com/jlucid/qbitcoind/wiki/Wallet#get-raw-change-address)
 * [getwalletinfo](https://github.com/jlucid/qbitcoind/wiki/Wallet#get-wallet-info)
 * [signmessage](https://github.com/jlucid/qbitcoind/wiki/Wallet#sign-message-with-private-key)
+* [importaddress]()
 * [importprivatekey](https://github.com/jlucid/qbitcoind/wiki/Wallet#import-a-private-key)
 * [listaccounts](https://github.com/jlucid/qbitcoind/wiki/Wallet#list-accounts)
 * [verifymessage](https://github.com/jlucid/qbitcoind/wiki/Wallet#verify-signed-message)
@@ -251,7 +252,19 @@ Example:
   id    | 0f
 ```
 
+## Import Address ( Watch only address )
 
+Spec: [importaddress](https://bitcoin.org/en/developer-reference#importaddress)
+
+Args: <br/>1. Address (String)<br/>2. label (String)<br/>3. Rescan (Boolean)<br/>4. p2sh (Boolean)
+
+Example:
+```C++
+q).bitcoind.importaddress["37cCd24chWjXSi7xmQahTzyGjbJauTp9xq";"Watch Only Addr One";0b;0b]
+  result|
+  error |
+  id    | 0
+```
 
 ## Import a private key
 
