@@ -15,7 +15,7 @@
 * [getrawchangeaddress](https://github.com/jlucid/qbitcoind/wiki/Wallet#get-raw-change-address)
 * [getwalletinfo](https://github.com/jlucid/qbitcoind/wiki/Wallet#get-wallet-info)
 * [signmessage](https://github.com/jlucid/qbitcoind/wiki/Wallet#sign-message-with-private-key)
-* [importaddress]()
+* [importaddress](https://github.com/jlucid/qbitcoind/wiki/Wallet#import-address--watch-only-address-)
 * [importprivatekey](https://github.com/jlucid/qbitcoind/wiki/Wallet#import-a-private-key)
 * [listaccounts](https://github.com/jlucid/qbitcoind/wiki/Wallet#list-accounts)
 * [verifymessage](https://github.com/jlucid/qbitcoind/wiki/Wallet#verify-signed-message)
