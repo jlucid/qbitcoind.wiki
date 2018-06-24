@@ -264,6 +264,10 @@ q).bitcoind.importaddress["37cCd24chWjXSi7xmQahTzyGjbJauTp9xq";"Watch Only Addr 
   result|
   error |
   id    | 0
+q).bitcoind.getaddressesbyaccount["Watch Only Addr One"]
+  result| ,"37cCd24chWjXSi7xmQahTzyGjbJauTp9xq"
+  error | 0n
+  id    | 0f
 ```
 
 ## Import a private key
