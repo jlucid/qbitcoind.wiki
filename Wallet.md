@@ -183,14 +183,16 @@ Example:
 
 Spec: [getnewaddress](https://bitcoin.org/en/developer-reference#getnewaddress)
 
-Args: Account Name (String)
+Args: <br/>1. Account Name (String) <br/>2. Address type (String)  Options are "legacy", "p2sh-segwit", and "bech32".
+
 
 Example:
 ```C++
-   q).bitcoind.getnewaddress["MyAccountOne"]
-   result| "3EZU1Mw5cQ1LdiLrWkaRpCTfGsu5qZ2roM"
-   error | 0n
-   id    | 0f
+  q).bitcoind.getnewaddress["J1";"bech32"]
+  result| "bc1qxuhlv9kpq9zz07xm0at2w44ene6la7qm2ew6un"
+  error | 0n
+  id    | 0f
+ }
 ```
 
 
