@@ -42,3 +42,14 @@ Start bitcoind on an offline computer with the following arguments
   id    | 0f
 ```
 
+## If you are expecting a bitcoin to be received on this address you can check the balance
+
+```C++
+Check if one confirmation was received
+q).bitcoind.listaccounts[1;1b][`result][`$"Watch Only Address"]
+0.01071273
+Check if 6 confirmations were received
+q).bitcoind.listaccounts[6;1b][`result][`$"Watch Only Address"]
+0f
+```
+
