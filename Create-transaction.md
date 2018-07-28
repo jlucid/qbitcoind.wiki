@@ -53,3 +53,18 @@ q).bitcoind.listaccounts[6;1b][`result][`$"Watch Only Address"]
 0f
 ```
 
+## Further information
+
+```C++
+q)flip .bitcoind.listunspent[1;100000;()][`result]
+txid         | "ee9abf639bf459aea85fdf353a362b8f99db1d6c048fe55b69935b89b4c490fa"
+vout         | 0
+address      | "bc1qkmp5q4v8vzkcke8dxryv2qa2uarytx4t4srrgh"
+account      | "Watch Only Address"
+scriptPubKey | "0014b6c340558760ad8b64ed30c8c503aae746459aab"
+amount       | 0.01071273
+confirmations| 1
+spendable    | 0
+solvable     | 0
+safe         | 1
+```
