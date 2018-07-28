@@ -18,6 +18,7 @@
 * [importaddress](https://github.com/jlucid/qbitcoind/wiki/Wallet#import-address--watch-only-address-)
 * [importprivatekey](https://github.com/jlucid/qbitcoind/wiki/Wallet#import-a-private-key)
 * [listaccounts](https://github.com/jlucid/qbitcoind/wiki/Wallet#list-accounts)
+* [listunspent]()
 * [verifymessage](https://github.com/jlucid/qbitcoind/wiki/Wallet#verify-signed-message)
 * [walletpassphrase](https://github.com/jlucid/qbitcoind/wiki/Wallet#wallet-pass-phrase---unlock-encrypted-wallet)
 
@@ -299,6 +300,21 @@ q).bitcoind.listaccounts[10;0b]
   error | 0n
   id    | 0f
 ```
+
+## List Unspent transactions outputs
+
+Spec: [listunspent](https://bitcoin.org/en/developer-reference#listunspent)
+
+Args: <br/>1. minconf (Int)<br/>2. maxconf (Int) <br/>3. Addresses (Array of strings or ())
+
+Example:
+```C++
+q).bitcoind.listunspent[6;999999999;()]
+result| ()
+error | 0n
+id    | 0f
+```
+
 
 ## Verify Signed Message
 
