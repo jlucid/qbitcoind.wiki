@@ -230,7 +230,6 @@ Example:
    keypoolsize            | 999f
    keypoolsize_hd_internal| 1000f
    paytxfee               | 0f
-   hdmasterkeyid          | "2b4a84ebe2016b1b2651968e2c849fb8cdf54ad2"
 ```
 
 ## Sign Message with Private Key
