@@ -36,5 +36,9 @@ Start bitcoind on an offline computer with the following arguments
   result|
   error |
   id    | 0
+  q).bitcoind.getaccount["bc1qkmp5q4v8vzkcke8dxryv2qa2uarytx4t4srrgh"]
+  result| "Watch Only Address"
+  error | 0n
+  id    | 0f
 ```
 
