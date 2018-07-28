@@ -1,4 +1,4 @@
-# Create a wallet address in off line mode
+## Create a wallet address in off line mode
 
 Start bitcoind on an offline computer with the following arguments
 
@@ -6,7 +6,7 @@ Start bitcoind on an offline computer with the following arguments
   $bitcoind -connect=0
 ```
 
-# Double check that it has formed no connections with the network
+## Double check that it has formed no connections with the network
 
 ```C++
   $bitcoin-cli getnetworkinfo
@@ -22,14 +22,14 @@ Start bitcoind on an offline computer with the following arguments
 ```
 
 
-# Instruct the offline wallet to generate a new address (bech32)
+## Instruct the offline wallet to generate a new address (bech32)
 
 ```C++
   q).bitcoind.getnewaddress["TestAddr";"bech32"]
   result | bc1qkmp5q4v8vzkcke8dxryv2qa2uarytx4t4srrgh
 ```
 
-# Add this address as a watch-only address on the bitcoin full node
+## Add this address as a watch-only address on the bitcoin full node
 
 ```C++
   q).bitcoind.importaddress["bc1qkmp5q4v8vzkcke8dxryv2qa2uarytx4t4srrgh";"Watch Only Address";0b;0b]
