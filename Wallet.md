@@ -18,7 +18,7 @@
 * [importaddress](https://github.com/jlucid/qbitcoind/wiki/Wallet#import-address--watch-only-address-)
 * [importprivatekey](https://github.com/jlucid/qbitcoind/wiki/Wallet#import-a-private-key)
 * [listaccounts](https://github.com/jlucid/qbitcoind/wiki/Wallet#list-accounts)
-* [listunspent]()
+* [listunspent](https://github.com/jlucid/qbitcoind/wiki/Wallet#list-unspent-transactions-outputs)
 * [verifymessage](https://github.com/jlucid/qbitcoind/wiki/Wallet#verify-signed-message)
 * [walletpassphrase](https://github.com/jlucid/qbitcoind/wiki/Wallet#wallet-pass-phrase---unlock-encrypted-wallet)
 
