@@ -71,4 +71,21 @@ solvable     | 0
 safe         | 1
 ```
 
+## Create a raw transaction
+
+```C++
+  q)inputs:enlist `txid`vout`sequence!("ee9abf639bf459aea85fdf353a362b8f99db1d6c048fe55b69935b89b4c490fa";1;1b)
+  q)outputs:(enlist `bc1qzsg3qkd9r3986q96h7kgqhhfrps9hpa5a2yn8j)!(enlist 0.01071272);
+  q)inputs:enlist `txid`vout`sequence!("ee9abf639bf459aea85fdf353a362b8f99db1d6c048fe55b69935b89b4c490fa";0;1b)
+  q)outputs:(enlist `bc1qzsg3qkd9r3986q96h7kgqhhfrps9hpa5a2yn8j)!(enlist 0.01071272);
+  q).bitcoind.createrawtransaction[inputs;outputs;0;1b]
+    result| 
+  
+ "0200000001fa90c4b4895b93695be58f046c1ddb998f2b363a35df5fa8ae59f49b63bf9aee0000000000fdffffff01a85810000000000016001414111059a51c4a7d00babfac805ee918605b87b400000000"
+  error | 0n
+  id    | 0f
+```
+
+## Sign the transaction off line
+
 
