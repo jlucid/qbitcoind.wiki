@@ -55,6 +55,8 @@ q).bitcoind.listaccounts[6;1b][`result][`$"Watch Only Address"]
 
 ## Further information
 
+Below the spendable flag is false, meaning this wallet does not have the private key to spend the UTXO. This is e.g. the case for watch-only addresses.
+
 ```C++
 q)flip .bitcoind.listunspent[1;100000;()][`result]
 txid         | "ee9abf639bf459aea85fdf353a362b8f99db1d6c048fe55b69935b89b4c490fa"
