@@ -74,8 +74,6 @@ safe         | 1
 ## Create a raw transaction
 
 ```C++
-  q)inputs:enlist `txid`vout`sequence!("ee9abf639bf459aea85fdf353a362b8f99db1d6c048fe55b69935b89b4c490fa";1;1b)
-  q)outputs:(enlist `bc1qzsg3qkd9r3986q96h7kgqhhfrps9hpa5a2yn8j)!(enlist 0.01071272);
   q)inputs:enlist `txid`vout`sequence!("ee9abf639bf459aea85fdf353a362b8f99db1d6c048fe55b69935b89b4c490fa";0;1b)
   q)outputs:(enlist `bc1qzsg3qkd9r3986q96h7kgqhhfrps9hpa5a2yn8j)!(enlist 0.01071272);
   q).bitcoind.createrawtransaction[inputs;outputs;0;1b]
@@ -88,4 +86,11 @@ safe         | 1
 
 ## Sign the transaction off line
 
+q)hexstring:"0200000001fa90c4b4895b93695be58f046c1ddb998f2b363a35df5fa8ae59f49b63bf9aee0000000000fdffffff01a85810000000000016001414111059a51c4a7d00babfac805ee918605b87b400000000"
+q)prevtxs:enlist `txid`vout`scriptPubKey!("ee9abf639bf459aea85fdf353a362b8f99db1d6c048fe55b69935b89b4c490fa";0f;"0014b6c340558760ad8b64ed30c8c503aae746459aab")
+q)privkeys:enlist "Private key goes here"
+q).bitcoind.signrawtransaction[hexstring;prevtxs;privkeys;`ALL]
+result| `hex`complete!("02000000000101fa90c4b4895b93695be58f046c1ddb998f2b363a35df5fa8ae59f49b63bf9aee0000000000fdffffff01a85810000000000016001414111059a51c4a7d00babfac805ee918605b87b402473044022033a750632244c3dbf4694b0ce398d9b415197166ea319d0b8e4805c415c64de0022079a49f2c9ac534d482cab354be5eb804cf817f362e558e8ac006f26c1bb1b17e012102151bb45c833330cc0dde7ae5870496e1f5ea03c5a8edbaf60ed9d1e4634788b100000000";1b)
+error | 0n
+id    | 0f
 
