@@ -1,7 +1,6 @@
 # Supported Functions
 
 * [abandontransaction](https://github.com/jlucid/qbitcoind/wiki/Wallet#abandon-transaction)
-* [addwitneddaddress](https://github.com/jlucid/qbitcoind/wiki/Wallet#add-a-witness-address-deprecated-as-shown-below)
 * [addmultisigaddress](https://github.com/jlucid/qbitcoind/wiki/Wallet#add-a-multi-signature-wallet-address)
 * [backupwallet](https://github.com/jlucid/qbitcoind/wiki/Wallet#backup-wallet)
 * [bumpfee](https://github.com/jlucid/qbitcoind/wiki/Wallet#bump-fee)
@@ -33,22 +32,6 @@ Example:
   q).bitcoind.abandontransaction["yourtxid"]
   result| 0n
   error | `code`message!(-5f;"Invalid or non-wallet transaction id")
-  id    | 0f
-```
-
-## Add a witness address [Deprecated as shown below]
-
-Spec: [addwitnessaddress](https://bitcoin.org/en/developer-reference#addwitnessaddress)
-
-Args: Witness Address (String)
-
-Example:
-```C++
-  q).bitcoind.addwitnessaddress["3FGzp7ZSZohJa4isqPvV4K28n8hwS6Wn1S"] 
-  result| 0n
-  error | `code`message!(-32f;"addwitnessaddress is deprecated and will be fully removed in v0.17. To use 
-  addwitnessaddress in v0.16, restart bitcoind with -deprecatedrpc=addwitnessaddress.\nProjects should transition to using 
-  the address_type argument of getnewaddress, or option -addresstype=[bech32|p2sh-segwit] instead.\n")
   id    | 0f
 ```
 
