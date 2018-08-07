@@ -1,12 +1,13 @@
 ## Create a wallet address in off line mode
 
-Start bitcoind on an offline computer with the following arguments
+Start bitcoind on an offline computer with the following argument. Running this program will allow
+for the generation of bitcoin addresses securely offline.
 
 ```C++
   $bitcoind -connect=0
 ```
 
-## Double check that it has formed no connections with the network
+## Double check that the running software has formed no connections with the network
 
 ```C++
   $bitcoin-cli getnetworkinfo
@@ -21,15 +22,15 @@ Start bitcoind on an offline computer with the following arguments
   "connections": 0,
 ```
 
-
 ## Instruct the offline wallet to generate a new address (bech32)
+
 
 ```C++
   q).bitcoind.getnewaddress["TestAddr";"bech32"]
   result | bc1qkmp5q4v8vzkcke8dxryv2qa2uarytx4t4srrgh
 ```
 
-## Add this address as a watch-only address on the bitcoin full node
+## Add this address as a watch-only address on the bitcoin full node which is running online
 
 ```C++
   q).bitcoind.importaddress["bc1qkmp5q4v8vzkcke8dxryv2qa2uarytx4t4srrgh";"Watch Only Address";0b;0b]
@@ -42,7 +43,8 @@ Start bitcoind on an offline computer with the following arguments
   id    | 0f
 ```
 
-## If you are expecting a bitcoin to be received on this address you can check the balance
+## If you are expecting bitcoin to be received on this address you can check the balance
+   using the listaccoints function. The first argument specifies the number of confirmations to accepts
 
 ```C++
 Check if one confirmation was received
