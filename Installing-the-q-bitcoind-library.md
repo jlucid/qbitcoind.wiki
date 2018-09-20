@@ -8,7 +8,7 @@ file. To confirm authentication with the node is working correctly, run a simple
 .bitcoind.getblockcount to retrieve the current block height.
 
 ```C++
-q).utl. require"qbitcoind" // or q)\l / path /to/ bitcoind / lib/ load .q
+q).utl. require"qbitcoind" // or q)\l /path/to/bitcoind/lib/load .q
 q).bitcoind.initPass["MyUserName";"MyPassword"]
 q).bitcoind.getblockcount []
 result | 522825
@@ -16,4 +16,18 @@ error |
 id | 0
 ```
 
+To confirm the node has indeed made connections to other nodes on the network, call the
+.bitcoind.getnetworkinfo function with no arguments. Below is shown a typical output of this
+function, highlighting that 80 connections have been created with other network peers.
 
+```C++
+q).bitcoind.getnetworkinfo[][`result]
+version         | 160000f
+subversion      | "/ Satoshi :0.16.0/ "
+protocolversion | 70015f
+localservices   | "000000000000040d"
+localrelay      | 1b
+timeoffset      | 0f
+networkactive   | 1b
+connections     | 80f
+```
