@@ -2,7 +2,7 @@
 
 # [Why Run A Full Node](https://github.com/jlucid/qbitcoind/wiki/Why-Run-A-Full-Node)
 
-# Running and Connecting to a Full Node
+# [Running and Connecting to a Full Node](https://github.com/jlucid/qbitcoind/wiki/Running-and-Connecting-to-a-Full-Node)
 
 * Configuring
 * Installing the q library
