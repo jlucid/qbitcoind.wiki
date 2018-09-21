@@ -12,8 +12,7 @@
 
 # [Running Bitcoin Core Wallet in Offline Mode](https://github.com/jlucid/qbitcoind/wiki/Running-Bitcoin-Core-Wallet-in-Offline-Mode)
 * [Address Generation](https://github.com/jlucid/qbitcoind/wiki/Address-Generation)
-* Encrypted Wallet
-* [Creating a Wallet Backup](https://github.com/jlucid/qbitcoind/wiki/Creating-a-Wallet-Backup)* Multi-Signature Wallet
+* [Encrypted Wallet](https://github.com/jlucid/qbitcoind/wiki/Encrypted-Wallet)* [Creating a Wallet Backup](https://github.com/jlucid/qbitcoind/wiki/Creating-a-Wallet-Backup)* Multi-Signature Wallet
 * Proof of Ownership
 
 # Receiving and Sending Funds Securely
