@@ -17,8 +17,7 @@
 * [Multi Signature Wallet](https://github.com/jlucid/qbitcoind/wiki/Multi-Signature-Wallet)
 * [Proof of Ownership](https://github.com/jlucid/qbitcoind/wiki/Proof-of-Ownership)
 
-# Receiving and Sending Funds Securely
-
+# [Receiving and Sending Funds Securely](https://github.com/jlucid/qbitcoind/wiki/Receiving-and-Sending-Funds-Securely)
 * Create a receive address
 * Confirming received funds
 * Create Transaction
