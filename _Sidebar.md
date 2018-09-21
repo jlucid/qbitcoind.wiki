@@ -15,7 +15,7 @@
 * [Encrypted Wallet](https://github.com/jlucid/qbitcoind/wiki/Encrypted-Wallet)
 * [Creating a Wallet Backup](https://github.com/jlucid/qbitcoind/wiki/Creating-a-Wallet-Backup)
 * [Multi Signature Wallet](https://github.com/jlucid/qbitcoind/wiki/Multi-Signature-Wallet)
-* Proof of Ownership
+* [Proof of Ownership](https://github.com/jlucid/qbitcoind/wiki/Proof-of-Ownership)
 
 # Receiving and Sending Funds Securely
 
