@@ -19,8 +19,7 @@
 
 # [Receiving and Sending Funds Securely](https://github.com/jlucid/qbitcoind/wiki/Receiving-and-Sending-Funds-Securely)
 * [Create a Receive address](https://github.com/jlucid/qbitcoind/wiki/Create-a-receive-address)
-* Confirming received funds
-* Create Transaction
+* [Confirming Received Funds](https://github.com/jlucid/qbitcoind/wiki/Confirming-received-funds)* Create Transaction
 * Sign Transaction
 * Broadcast Transaction
 * Sending from a hot wallet
