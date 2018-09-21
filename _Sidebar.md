@@ -5,7 +5,8 @@
 # [Running and Connecting to a Full Node](https://github.com/jlucid/qbitcoind/wiki/Running-and-Connecting-to-a-Full-Node)
 
 * [Configuring](https://github.com/jlucid/qbitcoind/wiki/Configuring)
-* [Installing the qbitcoind library](https://github.com/jlucid/qbitcoind/wiki/Installing-the-q-bitcoind-library)* Watch only Addresses
+* [Installing the qbitcoind library](https://github.com/jlucid/qbitcoind/wiki/Installing-the-q-bitcoind-library)
+* Watch only Addresses
 * Address Balances
 * Transaction IDs
 
