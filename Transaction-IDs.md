@@ -5,6 +5,12 @@ Bitcoin network from the full node using the .bitcoind.sendrawtransaction functi
 a lookup against the local copy of the blockchain for this particular txid, we can use the .bitcoind.getrawtransaction
 or .bitcoind.gettransaction functions, as shown below.
 
+```diff
++ this will be highlighted in green
+- this will be highlighted in red
+```
+
+
 ```C++
 // Arguments :
 // 1. " txid " (string , required ) The transaction id
