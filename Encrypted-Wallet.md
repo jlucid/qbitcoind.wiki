@@ -1,0 +1,25 @@
+In addition to cold storage, one of the main security features of the Bitcoin core wallet is the ability to encrypt the wallet.dat ﬁle which contains the key pairs for each address, account information, transaction information and more. When the wallet is encrypted then the private keys cannot be viewed or used to create a transaction, even by someone with physical access to the machine. Only when the wallet is decrypted can private keys be viewed and transactions generated. The wallet.dat ﬁle can be encrypted using a pass phrase, as shown below. Note this will not protect against keylogging hardware or software.
+
+```C++
+
+```
+
+Once the wallet is encrypted, a user with physical access is still unable to view the private key of any address without entering the correct decrypt pass phrase. To illustrate, below an attempt is made to display the private key associated with a particular wallet address which is unsuccessful
+
+```C++
+
+```
+
+To minimise risk while the wallet is decrypted, a timer can be set at the time of decryption allowing the wallet to be accessed for a brief period of time. Below, the wallet is decrypted for a period of 30 seconds using the **.bitcoind.walletpassphase** function.
+
+```C++
+
+```
+
+If after entering the wallet pass phrase the transaction task is completed prior to the timeout time being reached, the wallet can be locked again immediately and the encryption key removed from memory using the **.bitcoind.walletlock** function.
+
+```C++
+
+```
+
+
