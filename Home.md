@@ -7,7 +7,6 @@ of the network. In the original Satoshi whitepaper [1], Bitcoin is presented as 
 cash” which can be used in a permission-less way and transacted with across the internet without
 requiring a trusted third party. As a new form of money, not issued by a government or central
 authority, Bitcoin has often been accessed by its ability to perform the three traditional functions
-1
 of money: store of value, medium of exchange and unit of account.
 
 
