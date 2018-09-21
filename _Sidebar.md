@@ -18,7 +18,7 @@
 * [Proof of Ownership](https://github.com/jlucid/qbitcoind/wiki/Proof-of-Ownership)
 
 # [Receiving and Sending Funds Securely](https://github.com/jlucid/qbitcoind/wiki/Receiving-and-Sending-Funds-Securely)
-* Create a receive address
+* [Create a Receive address](https://github.com/jlucid/qbitcoind/wiki/Create-a-receive-address)
 * Confirming received funds
 * Create Transaction
 * Sign Transaction
