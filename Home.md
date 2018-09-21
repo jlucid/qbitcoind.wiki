@@ -39,9 +39,9 @@ cold storage solutions and multi-signature wallets.
 and wallet software.
 *  The end-to-end process of receiving funds, implementing access-control, managing funds and
 providing auditable proof of ownership
+
 One of the most essential and core tools for addressing these challenges are Bitcoin full nodes,
 the topic of this paper. In particular, the following chapters will explore some of the general key
 concepts and best practice methodologies with regards to Bitcoin security and full nodes. This
-paper will demonstrate usage of the qbitcoind library, a q library designed to interact with the
-Bitcoin Core full node and wallet implementations. While this demonstration focuses on Bitcoin,
-the concepts can largely be applied across a wide range of cryptocurrency assets.
+paper will demonstrate usage of the **qbitcoind** library, a q library designed to interact with the
+Bitcoin Core full node and wallet implementations. 
