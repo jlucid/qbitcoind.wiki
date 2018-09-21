@@ -6,8 +6,7 @@
 
 * [Configuring](https://github.com/jlucid/qbitcoind/wiki/Configuring)
 * [Installing the qbitcoind library](https://github.com/jlucid/qbitcoind/wiki/Installing-the-q-bitcoind-library)
-* Watch only Addresses
-* Address Balances
+* [Watch Only Addresses](https://github.com/jlucid/qbitcoind/wiki/Watch-Only-Addresses)* Address Balances
 * Transaction IDs
 
 # Running Bitcoin Core Wallet in Offline Mode
