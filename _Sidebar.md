@@ -23,4 +23,4 @@
 * [Create Transaction](https://github.com/jlucid/qbitcoind/wiki/Create-Transaction)
 * [Sign Transaction](https://github.com/jlucid/qbitcoind/wiki/Sign-Transaction)
 * [Broadcast Transaction](https://github.com/jlucid/qbitcoind/wiki/Broadcast-Transaction)
-* Sending from a hot wallet
+* [Sending from a Hot Wallet](https://github.com/jlucid/qbitcoind/wiki/Sending-from-a-Hot-Wallet)
