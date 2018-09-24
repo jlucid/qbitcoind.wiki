@@ -1,6 +1,6 @@
 Once the previous watch-only address has been loaded, the wallet will continue to track all ingoing
 and outgoing transactions to this address and keep track of the total balance. The balance can be
-viewed using the .bitcoind.getbalance function, which takes three optional argument: the account
+viewed using the **.bitcoind.getbalance** function, which takes three optional argument: the account
 name, the minimum number of confirmations a transaction should have to be included, and whether
 to include watch only addresses or not. In this case, we can specify the same wallet account name
 as above, a minimum number of confirmations of 6 and a boolean value of 1b to include watch
@@ -9,15 +9,39 @@ determine address balances, multiple accounts (whose private keys are kept in co
 kept track of securely and without requiring a third party.
 
 ```C++
-// Arguments :
-// 1. account (string , optional , default ="") The acount name
-// 2. minconf (int , optional , default ="") Min number of confirmations
-// 3. include_watchonly ( boolean , optional , default =0b)
-q) Keys :(`account`minconf`include_watchonly)
-q) Values:("Watch Only Addr One";6;1b)
+//getbalance ( "account" minconf include_watchonly )
+
+//If account is not specified, returns the server's total available balance.
+//The available balance is what the wallet considers currently spendable, and is
+//thus affected by options which limit spendability such as -spendzeroconfchange.
+//If account is specified (DEPRECATED), returns the balance in the account.
+//Note that the account "" is not the same as leaving the parameter out.
+//The server total may be different to the balance in the default "" account.
+
+//Arguments:
+//1. "account"         (string, optional) DEPRECATED. The account string may be given as a
+//                     specific account name to find the balance associated with wallet keys in
+//                     a named account, or as the empty string ("") to find the balance
+//                     associated with wallet keys not in any named account, or as "*" to find
+//                     the balance associated with all wallet keys regardless of account.
+//                     When this option is specified, it calculates the balance in a different
+//                     way than when it is not specified, and which can count spends twice when
+//                     there are conflicting pending transactions (such as those created by
+//                     the bumpfee command), temporarily resulting in low or even negative
+//                     balances. In general, account balance calculation is not considered
+//                     reliable and has resulted in confusing outcomes, so it is recommended to
+//                     avoid passing this argument.
+//2. minconf           (numeric, optional, default=1) Only include transactions confirmed at least this many times.
+//3. include_watchonly (bool, optional, default=false) Also include balance in watch-only addresses (see 'importaddress')
+
+//Result:
+//amount              (numeric) The total amount in BTC received for this account.
+
+q)Keys:(`account`minconf`include_watchonly)
+q)Values:("Watch Only Addr One";6;1b)
 q)optionalArgs:Keys!Values
-q).bitcoind.getbalance[optionalArgs]
-result | 0.1245
-error  |
-id     | 0
+q).bitcoind.getbalance[optionalArgs] 
+  result| 0.1245
+  error |
+  id    | 0
 ```
