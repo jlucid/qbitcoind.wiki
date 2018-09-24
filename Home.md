@@ -23,14 +23,14 @@ rules permit. This strict adherence to a dis-inflationary monetary policy has li
 ’digital-gold’, or ’hard money’ in monetary economics. In addition, the property of being purely
 digital, and software driven, in turn makes Bitcoin highly extensible, meaning it can evolve and be
 improved upon over time. Today, this extensibility can be clearly seen in the continued development
-taking place on both the base protocol and layer-two protocols, such as the lightening network [2].
+taking place on both the base protocol and layer-two protocols, such as the lightening network [[2]](https://lightning.network/lightning-network-paper.pdf).
 
 While exposure and usage of Bitcoin is increasing for both retail and institutional investors, still
 many have expressed concern about how best to store this digital asset in a way which is secure
 and legally compliant. Although many secure and user-friendly options such as hardware-wallets
 are available for retail investors, enabling self custody, suitable third party Custodian services for
 institutions are less further developed. In response to demand, specialised ’Crypto-Custodian’ services
-are currently being developed by Nomura and Ledger, Xapo, Gemini and Coinbase. For such
+are currently being developed by BitGo, Nomura and Ledger, Xapo, Gemini and Coinbase. For such
 Custodians, some of the major challenges include
 
 * How best to safeguard such assets from a cyber security aspect. For example, making use of
@@ -40,8 +40,8 @@ and wallet software.
 *  The end-to-end process of receiving funds, implementing access-control, managing funds and
 providing auditable proof of ownership
 
-One of the most essential and core tools for addressing these challenges are Bitcoin full nodes,
-the topic of this paper. In particular, the following chapters will explore some of the general key
-concepts and best practice methodologies with regards to Bitcoin security and full nodes. This
-paper will demonstrate usage of the **qbitcoind** library, a q library designed to interact with the
+One of the most essential and core tools for addressing these challenges are Bitcoin full nodes. 
+The following sections of this wiki will explore some of the general key
+concepts and best practice methodologies with regards to Bitcoin security and full nodes. It will
+demonstrate usage of the **qbitcoind** library, a q library designed to interact with the
 Bitcoin Core full node and wallet implementations. 
