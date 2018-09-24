@@ -16,7 +16,7 @@ By running a full node, users can create their own transactions, monitor all inc
 funds, confirm that all blocks and transactions follow the consensus rules, that there have been
 no double spends, that the correct signatures are present on transactions, and that transactions
 and blocks are in the correct data format. While maintaining a full node has associated hardware
-requirements in terms of memory and bandwidth, see Full Node Setup, these costs can be viewed
+requirements in terms of memory and bandwidth, see [Full Node Setup](https://bitcoin.org/en/full-node), these costs can be viewed
 as the cost of certainty, privacy and security when using Bitcoin.
 
 In the following sections, some of the most recommended security practices for running a full
