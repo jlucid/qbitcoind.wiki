@@ -19,7 +19,20 @@ q).bitcoind.encryptwallet["My Encrypt Pass Phrase"]
 Once the wallet is encrypted, a user with physical access is still unable to view the private key of any address without entering the correct decrypt pass phrase. To illustrate, below an attempt is made to display the private key associated with a particular wallet address which is unsuccessful
 
 ```C++
+//dumpprivkey "address"
 
+//Reveals the private key corresponding to 'address'.
+//Then the importprivkey can be used with this output
+
+//Arguments:
+//1. "address"   (string, required) The bitcoin address for the private key
+
+//Result:
+//"key"                (string) The private key
+
+q)R:.bitcoind.dumpprivkey["3JtpCVqn8cXseSCXLEYdYwvxziSYQSabGd"]
+q)R[`error][`message]
+"Error:Please enter the wallet passphrase with walletpassphrase first"
 ```
 
 To minimise risk while the wallet is decrypted, a timer can be set at the time of decryption allowing the wallet to be accessed for a brief period of time. Below, the wallet is decrypted for a period of 30 seconds using the **.bitcoind.walletpassphase** function.
