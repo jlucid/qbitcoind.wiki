@@ -16,11 +16,16 @@ bitcoin node while keeping the private keeps on the offline wallet. Below the **
 function is used to load an address into an account called ”Watch Only Addr One”.
 
 ```C++
-// Arguments :
-// 1. " script " (string , required ) The hex - encoded script (or address )
-// 2. " label " (string , optional , default ="") An optional label
-// 3. rescan ( boolean , optional , default = true ) Rescan the wallet
-// 4. p2sh ( boolean , optional , default = false ) Add the P2SH version
+//importaddress "address" ( "label" rescan p2sh )
+
+//Adds a script (in hex) or address that can be watched as if it were in your wallet but cannot be used to spend. Requires //a new wallet backup.
+
+//Arguments:
+//1. "script"           (string, required) The hex-encoded script (or address)
+//2. "label"            (string, optional, default="") An optional label
+//3. rescan               (boolean, optional, default=true) Rescan the wallet for transactions
+//4. p2sh                 (boolean, optional, default=false) Add the P2SH version of the script as well
+
 q) Address:"37cCd24chWjXSi7xmQahTzyGjbJauTp9xq"
 q) optionalArgs:(`label` rescan)!("Watch Only Addr One";0b);
 q).bitcoind.importaddress [ Address ; optionalArgs ]
