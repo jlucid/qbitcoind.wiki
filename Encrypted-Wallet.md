@@ -57,7 +57,13 @@ q).bitcoind.walletpassphrase["My Encrypt Pass Phrase";30]
 If after entering the wallet pass phrase the transaction task is completed prior to the timeout time being reached, the wallet can be locked again immediately and the encryption key removed from memory using the **.bitcoind.walletlock** function.
 
 ```C++
+//walletlock
 
+//Removes the wallet encryption key from memory, locking the wallet.
+//After calling this method, you will need to call walletpassphrase again
+//before being able to call any methods which require the wallet to be unlocked.
+
+q).bitcoind.walletlock[]
 ```
 
 
