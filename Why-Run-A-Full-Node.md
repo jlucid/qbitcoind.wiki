@@ -23,5 +23,5 @@ In the following sections, some of the most recommended security practices for r
 node securely and managing the core wallet will be described, together with examples on how to
 perform particular actions using the qbitcoind library. This library can be used to communicate
 with a node running on the same server. While qbitcoind is designed to be a convenient option for
-q enthusiasts, dealing primariliy with q dictionary, list and table structures, the bitcoin-cli software
+q enthusiasts, dealing primariliy with q dictionary, list and table structures, the **bitcoin-cli** software
 (a command line based RPC tool) should still be considered the most secure and functional.
