@@ -9,12 +9,13 @@ set the rpc username and password values in the bitcoin.conf file before running
 
 
 ```C++
-# Instructions to be added to the bitcoin . conf file
-# [ rpc ]
-# Accept command line and JSON - RPC commands .
-server =1
-rpcuser = < username >
-rpcpassword = < password >
+# Instructions to be added to the bitcoin.conf file
+# [rpc]
+# Accept command line and JSON-RPC commands.
+server=1
+rpcuser=<username>
+rpcpassword=<password>
+
 # Starting bitcoind on the command line
-$bitcoind - daemon
+$bitcoind -daemon
 ```
