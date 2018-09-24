@@ -7,7 +7,7 @@ to maximise security, privacy and avail of the full Bitcoin functionality. There
 often run by individual Bitcoin users, miners, cryptocurrency exchanges, wallet providers, payment
 processors and blockchain analytics providers.
 
-Without running a full node, a user would be dependant on third party services, such as blockchain
+Without running a full node, a user would be dependent on third party services, such as blockchain
 explorer services, for all transactional information, block information and address balance information.
 This reliance on a third party could result in receiving misleading information, or open
 the possibility for man-in-the-middle attacks. Even the act of requesting transactional information
@@ -23,5 +23,5 @@ In the following sections, some of the most recommended security practices for r
 node securely and managing the core wallet will be described, together with examples on how to
 perform particular actions using the qbitcoind library. This library can be used to communicate
 with a node running on the same server. While qbitcoind is designed to be a convenient option for
-q enthusiasts, dealing primariliy with q dictionary, list and table structures, the **bitcoin-cli** software
+q enthusiasts, dealing primarily with q dictionary, list and table structures, the **bitcoin-cli** software
 (a command line based RPC tool) should still be considered the most secure and functional.
