@@ -27,6 +27,6 @@ function is used to load an address into an account called ”Watch Only Addr On
 //4. p2sh                 (boolean, optional, default=false) Add the P2SH version of the script as well
 
 q) Address:"37cCd24chWjXSi7xmQahTzyGjbJauTp9xq"
-q) optionalArgs:(`label` rescan)!("Watch Only Addr One";0b);
-q).bitcoind.importaddress [ Address ; optionalArgs ]
+q) optionalArgs:(`label`rescan)!("Watch Only Addr One";0b);
+q).bitcoind.importaddress[Address;optionalArgs]
 ```
