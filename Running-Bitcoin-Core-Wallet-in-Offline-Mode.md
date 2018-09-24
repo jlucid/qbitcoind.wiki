@@ -8,7 +8,7 @@ Crypto Vault, Xapo and multiple cryptocurrency exchanges. To run a bitcoin core 
 mode, instruct it to connect to the localhost, as shown below.
 
 ```C++
-$bitcoind - connect =0
+$bitcoind -connect =0
 ```
 
 As in the previous case, when the node was run in an on-line mode, the same queries can be
@@ -16,19 +16,19 @@ used to confirm the blockchain had not been downloaded, nor any connections made
 nodes.
 
 ```C++
-q ). utl . require " qbitcoind "
-q ). bitcoind . initPass [" MyUserName ";" MyPassword "]
-q ). bitcoind . getblockcount []
-result | 0
-error |
-id | 0
-q ). bitcoind . getnetworkinfo [][ ` result ]
-version | 160000 f
-subversion | "/ Satoshi :0.16.0/ "
-protocolversion | 70015 f
-localservices | " 000000000000040 d"
-localrelay | 1 b
-timeoffset | 0 f
-networkactive | 1 b
-connections | 0 f
+q).utl.require "qbitcoind"
+q).bitcoind.initPass["MyUserName";"MyPassword"]
+q).bitcoind.getblockcount[]
+  result| 0
+  error |
+  id    | 0
+q).bitcoind.getnetworkinfo[][`result]
+  version        | 160000f
+  subversion     | "/Satoshi:0.16.0/"
+  protocolversion| 70015f
+  localservices  | "000000000000040d"
+  localrelay     | 1b
+  timeoffset     | 0f
+  networkactive  | 1b
+  connections    | 0f
 ```
