@@ -27,13 +27,16 @@ To confirm the node has indeed made connections to other nodes on the network, c
 function, highlighting that 80 connections have been created with other network peers.
 
 ```C++
+//getnetworkinfo
+//Returns an object containing various state info regarding P2P networking.
+
 q).bitcoind.getnetworkinfo[][`result]
-version         | 160000f
-subversion      | "/ Satoshi :0.16.0/ "
-protocolversion | 70015f
-localservices   | "000000000000040d"
-localrelay      | 1b
-timeoffset      | 0f
-networkactive   | 1b
-connections     | 80f
+version        | 160300f
+subversion     | "/Satoshi:0.16.3/"
+protocolversion| 70015f
+localservices  | "000000000000040d"
+localrelay     | 1b
+timeoffset     | 0f
+networkactive  | 1b
+connections    | 59f
 ```
