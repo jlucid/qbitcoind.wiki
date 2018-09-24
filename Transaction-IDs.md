@@ -47,6 +47,8 @@ time         | 1.532991e+09
 blocktime    | 1.532991e+09
 ```
 
+Example of using **.bitcoind.gettransaction** with the same txid
+
 ```C++
 //gettransaction "txid" ( include_watchonly )
 
