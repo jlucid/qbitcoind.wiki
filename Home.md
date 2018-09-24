@@ -3,7 +3,7 @@
 Bitcoin is a peer-to-peer, globally distributed and decentralised payments network where each participant
 computer in the network runs a software which implements the Bitcoin protocol. This
 protocol is used to control the issuance and secure transfer of bitcoin (BTC) tokens, the native currency
-of the network. In the original Satoshi whitepaper [1], Bitcoin is presented as an ”electronic
+of the network. In the original Satoshi whitepaper [[1]](https://bitcoin.org/bitcoin.pdf), Bitcoin is presented as an ”electronic
 cash” which can be used in a permission-less way and transacted with across the internet without
 requiring a trusted third party. As a new form of money, not issued by a government or central
 authority, Bitcoin has often been accessed by its ability to perform the three traditional functions
