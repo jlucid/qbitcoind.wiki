@@ -6,13 +6,13 @@ store bitcoin private keys on an online computer as this greatly increases the r
 A much better solution is to either generate the addresses on an offline hardware wallet device, or
 run another instance of the bitcoind software on a completely offline computer, so as to securely
 generate valid bitcoin addresses and sign transactions using the wallet functionality. To see how to
-do this, go to Section - Offline wallet.
+do this, go to Section - [Offline Wallet](https://github.com/jlucid/qbitcoind/wiki/Running-Bitcoin-Core-Wallet-in-Offline-Mode).
 
 The online node can then be used, in conjunction, to monitor those addresses for incoming and
 outgoing transactions, and to broadcast transactions which were signed offline. While this practice
 will be explained in more detail in coming sections, for now we will focus on using the online full node
 for creating watch-only wallets. Wallet addresses generated offline can be imported into the online
-bitcoin node while keeping the private keeps on the offline wallet. Below the .bitcoind.importaddress
+bitcoin node while keeping the private keeps on the offline wallet. Below the **.bitcoind.importaddress**
 function is used to load an address into an account called ”Watch Only Addr One”.
 
 ```C++
