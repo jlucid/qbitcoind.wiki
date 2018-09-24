@@ -40,11 +40,6 @@ q)Keys:(addressOne;addressTwo;addressThree)
 
 q)optionalArgs:`account`address_type!("multiSig";"bech32")
 q).bitcoind.addmultisigaddress[2;Keys;optionalArgs][`result]
-address | 
- "bc1qvadv2tzue3nvxg7u2lmfg9mrevrd2jjq7pa7afkscuvjl2j2xnhqcqq4qn"
-redeemScript| 
-  "5221030030f8b96f11da696e5d1cbfb13b7bf1055dee22e7eee523179a192446
-   f6d77121022fd014adef186d4e1a3df09146d9fc0da653fba5d42ae31233aa38
-   8be9e53fac21027c0a88252ac7b4345b7351e3daccf1965da3ea214fda6fa6ec
-   ceb5c45a5986e453ae"
+address | "bc1qvadv2tzue3nvxg7u2lmfg9mrevrd2jjq7pa7afkscuvjl2j2xnhqcqq4qn"
+redeemScript| "5221030030f8b96f11da696e5d1cbfb13b7bf1055dee22e7eee523179a192446f6d77121022fd014adef186d4e1a3df09146d9fc0da653fba5d42ae31233aa388be9e53fac21027c0a88252ac7b4345b7351e3daccf1965da3ea214fda6fa6ecceb5c45a5986e453ae"
 ```
