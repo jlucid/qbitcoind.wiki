@@ -69,5 +69,5 @@ vout    | +`value`n`scriptPubKey!(,0.01071;,0f;,`asm`hex`reqSigs`type`addresses!
 
 
 
-The above step of creating a transaction can be performed on either and online or oﬄine computer. The output result, however, needs to transferred to the oﬄine wallet for private key signing, described in detail below.
+The above step of creating a transaction can be performed on either and online or oﬄine computer. The output result, however, needs to transferred to the oﬄine wallet for private key signing, described in the next session.
 
