@@ -7,7 +7,7 @@ q).bitcoind.getnewaddress[optionalArgs]
 result | bc1qkmp5q4v8vzkcke8dxryv2qa2uarytx4t4srrgh
 ```
 
-Next, import this generated address into the online full node so that ingoing and outgoing funds can be monitored, see Section - Watch Only Wallet
+Next, import this generated address into the online full node so that ingoing and outgoing funds can be monitored, see Section - [Watch Only Wallet](https://github.com/jlucid/qbitcoind/wiki/Watch-Only-Addresses)
 
 ```C++
 // Online Full node
