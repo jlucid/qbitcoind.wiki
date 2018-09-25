@@ -27,6 +27,30 @@ Watch Only Address | 0f
 Once funds have been conﬁrmed the **.bitcoind.listunspent** function can be used to display the amount of unspent funds held on a given address together with some important transactional information such as the transaction identiﬁer, txid. The function takes 3 arguments, the minimum and maximum number of conﬁrmations and the list of addresses to ﬁlter. Below the spendable ﬂag returns a value of 0b, which indicates the wallet does not have the private key to spend the output, because it is stored safely on the oﬄine computer.
 
 ```C++
+//listunspent ( minconf maxconf  ["addresses",...] [include_unsafe] [query_options])
+
+//Returns array of unspent transaction outputs
+//with between minconf and maxconf (inclusive) confirmations.
+//Optionally filter to only include txouts paid to specified addresses.
+
+//Arguments:
+//1. minconf          (numeric, optional, default=1) The minimum confirmations to filter
+//2. maxconf          (numeric, optional, default=9999999) The maximum confirmations to filter
+//3. "addresses"      (string) A json array of bitcoin addresses to filter
+//    [
+//      "address"     (string) bitcoin address
+//      ,...
+//    ]
+//4. include_unsafe (bool, optional, default=true) Include outputs that are not safe to spend
+//                  See description of "safe" attribute below.
+//5. query_options    (json, optional) JSON with query options
+//    {
+//      "minimumAmount"    (numeric or string, default=0) Minimum value of each UTXO in BTC
+//      "maximumAmount"    (numeric or string, default=unlimited) Maximum value of each UTXO in BTC
+//      "maximumCount"     (numeric or string, default=unlimited) Maximum number of UTXOs
+//      "minimumSumAmount" (numeric or string, default=unlimited) Minimum sum value of all UTXOs in BTC
+//    }
+
 q)optionalArgs:`minconf`maxconf`addresses!(1;100000;())
 q)flip .bitcoind.listunspent[optionalArgs][`result]
 txid         | "ee9abf639bf459aea85fdf353a362b8f99db1d6c048fe55b69935b89b4c490fa"
