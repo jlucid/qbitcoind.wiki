@@ -27,6 +27,17 @@ Watch Only Address | 0f
 Once funds have been conﬁrmed the **.bitcoind.listunspent** function can be used to display the amount of unspent funds held on a given address together with some important transactional information such as the transaction identiﬁer, txid. The function takes 3 arguments, the minimum and maximum number of conﬁrmations and the list of addresses to ﬁlter. Below the spendable ﬂag returns a value of 0b, which indicates the wallet does not have the private key to spend the output, because it is stored safely on the oﬄine computer.
 
 ```C++
-
+q)optionalArgs:`minconf`maxconf`addresses!(1;100000;())
+q)flip .bitcoind.listunspent[optionalArgs][`result]
+txid         | "ee9abf639bf459aea85fdf353a362b8f99db1d6c048fe55b69935b89b4c490fa"
+vout         | 0
+address      | "bc1qkmp5q4v8vzkcke8dxryv2qa2uarytx4t4srrgh"
+account      | "Watch Only Address"
+scriptPubKey | "0014b6c340558760ad8b64ed30c8c503aae746459aab"
+amount       | 0.01071273
+confirmations| 1
+spendable    | 0
+solvable     | 0
+safe         | 1
 ```
 
