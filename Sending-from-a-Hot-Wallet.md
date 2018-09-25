@@ -32,7 +32,7 @@ used to send bitcoin to a regular address and to a multiSignature address.
 //Result:
 //"txid"                  (string) The transaction id.
 
-q)ToAddr:bc1q9sldykvtnt2grrq44qyfaxe8p6lwmrewjk7yqj
+q)ToAddr:"bc1q9sldykvtnt2grrq44qyfaxe8p6lwmrewjk7yqj"
 q).bitcoind.sendtoaddress[ToAddr;0.01070][`result]
 "67e5a14dcac0d7243a6c21b25b15f9520d28864dbca337d3e97138d3df8e393e"
 
