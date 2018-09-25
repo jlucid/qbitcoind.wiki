@@ -1,7 +1,27 @@
 Once the watch-only address has been added to the ”Watch Only Address” account then the **.bitcoind.listaccounts** function can be used to conﬁrm the total balance of bitcoin on that account. The function takes two optional arguments, the ﬁrst being the minimum number of conﬁrmations (minconf) a transaction must have in order for its balance to be counted, and the second being a boolean ﬂag indicating whether to include watch-only addresses in the result. The number of conﬁrmations is a measure of how many blocks deep the transaction is on the blockchain, the higher the number the more conﬁdent you can be in the transactions ﬁnalisation. Most merchants opt for 6 conﬁrmations to be received before deeming funds conﬁrmed. In the example below, we can see that for an incoming transaction with just one conﬁrmation in real-time the listaccounts function shows a positive balance for a minconf of 1, but a zero balance for a minconf value of 6.
 
 ```C++
+//listaccounts ( minconf include_watchonly)
 
+//DEPRECATED. Returns Object that has account names as keys, account balances as values.
+
+//Arguments:
+//1. minconf             (numeric, optional, default=1) Only include transactions with at least this many confirmations
+//2. include_watchonly   (bool, optional, default=false) Include balances in watch-only addresses (see 'importaddress')
+
+//Result:
+//{                      (json object where keys are account names, and values are numeric balances
+//  "account": x.xxx,  (numeric) The property name is the account name, and the value is the total balance for the //account.
+//  ...
+//}
+
+q)optionalArgs:`minconf`include_watchonly!(1;1b)
+q).bitcoind.listaccounts[optionalArgs][`result]
+Watch Only Address | 0.01071273
+
+q)optionalArgs:`minconf`include_watchonly!(6;1b)
+q).bitcoind.listaccounts[optionalArgs][`result]
+Watch Only Address | 0f
 ```
 
 Once funds have been conﬁrmed the **.bitcoind.listunspent** function can be used to display the amount of unspent funds held on a given address together with some important transactional information such as the transaction identiﬁer, txid. The function takes 3 arguments, the minimum and maximum number of conﬁrmations and the list of addresses to ﬁlter. Below the spendable ﬂag returns a value of 0b, which indicates the wallet does not have the private key to spend the output, because it is stored safely on the oﬄine computer.
