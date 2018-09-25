@@ -38,7 +38,7 @@ q)inputs:enlist `txid`vout!(txid;0)
 q)outputs:(enlist sendToAddr)!enlist 0.01071
 q)optionalArgs:`locktime`replaceable!(0;1b)
 q).bitcoind.createrawtransaction[inputs;outputs;optionalArgs]
-result|"0200000001fa90c4b4895b93695be58f046c1ddb998f2b363a35df5fa8ae59f49b63bf9aee0000000000fdffffff0198571000000000001601414111059a51c4a7d00babfac805ee918605b87b400000000"
+result|"0200000001fa90c4b4895b93695be58f046c1ddb998f2b363a35df5fa8ae59f49b63bf9aee0000000000fdffffff01985710000000000016001414111059a51c4a7d00babfac805ee918605b87b400000000"]
 error | 0n
 id    | 0f
 ```
