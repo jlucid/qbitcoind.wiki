@@ -1,1 +1,1 @@
-See subsections
+The following subsections describe how to send bitcoin using the API, either from a hot wallet, or by signing a transaction offline and then broadcasting.
