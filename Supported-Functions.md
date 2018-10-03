@@ -162,8 +162,7 @@
 
 ## abandontransaction
 
-*  _kdb function definition_
-
+* _kdb function definition_
 
 ```C++
 
@@ -180,7 +179,7 @@
 
 ```
 
-bitcoin-cli supplementary function information
+* _bitcoin-cli supplementary info_
 
 abandontransaction "txid"
 
@@ -202,11 +201,7 @@ Examples:
 
 ## addmultisigaddress
 
-```
-
-+ kdb function definition
-
-```
+* _kdb function definition_
 
 ```C++
 
@@ -223,7 +218,7 @@ Examples:
 
 ```
 
-bitcoin-cli supplementary function information
+* _bitcoin-cli supplementary info_
 
 addmultisigaddress nrequired ["key",...] ( "account" "address_type" )
 
@@ -264,11 +259,7 @@ As json rpc call
 
 ## addnode
 
-```
-
-+ kdb function definition
-
-```
+* _kdb function definition_
 
 ```C++
 
@@ -285,7 +276,7 @@ As json rpc call
 
 ```
 
-bitcoin-cli supplementary function information
+* _bitcoin-cli supplementary info_
 
 addnode "node" "add|remove|onetry"
 
@@ -305,11 +296,7 @@ Examples:
 
 ## backupwallet
 
-```
-
-+ kdb function definition
-
-```
+* _kdb function definition_
 
 ```C++
 
@@ -326,7 +313,7 @@ Examples:
 
 ```
 
-bitcoin-cli supplementary function information
+* _bitcoin-cli supplementary info_
 
 backupwallet "destination"
 
@@ -342,11 +329,7 @@ Examples:
 
 ## bumpfee
 
-```
-
-+ kdb function definition
-
-```
+* _kdb function definition_
 
 ```C++
 
@@ -363,7 +346,7 @@ Examples:
 
 ```
 
-bitcoin-cli supplementary function information
+* _bitcoin-cli supplementary info_
 
 bumpfee "txid" ( options ) 
 
@@ -417,11 +400,7 @@ Bump the fee, get the new transaction's txid
 
 ## clearbanned
 
-```
-
-+ kdb function definition
-
-```
+* _kdb function definition_
 
 ```C++
 
@@ -438,7 +417,7 @@ Bump the fee, get the new transaction's txid
 
 ```
 
-bitcoin-cli supplementary function information
+* _bitcoin-cli supplementary info_
 
 clearbanned
 
@@ -451,11 +430,7 @@ Examples:
 
 ## createrawtransaction
 
-```
-
-+ kdb function definition
-
-```
+* _kdb function definition_
 
 ```C++
 
@@ -472,7 +447,7 @@ Examples:
 
 ```
 
-bitcoin-cli supplementary function information
+* _bitcoin-cli supplementary info_
 
 createrawtransaction [{"txid":"id","vout":n},...] {"address":amount,"data":"hex",...} ( locktime ) ( replaceable )
 
@@ -514,11 +489,7 @@ Examples:
 
 ## decoderawtransaction
 
-```
-
-+ kdb function definition
-
-```
+* _kdb function definition_
 
 ```C++
 
@@ -535,7 +506,7 @@ Examples:
 
 ```
 
-bitcoin-cli supplementary function information
+* _bitcoin-cli supplementary info_
 
 decoderawtransaction "hexstring" ( iswitness )
 
@@ -593,11 +564,7 @@ Examples:
 
 ## decodescript
 
-```
-
-+ kdb function definition
-
-```
+* _kdb function definition_
 
 ```C++
 
@@ -614,7 +581,7 @@ Examples:
 
 ```
 
-bitcoin-cli supplementary function information
+* _bitcoin-cli supplementary info_
 
 decodescript "hexstring"
 
@@ -643,11 +610,7 @@ Examples:
 
 ## disconnectnode
 
-```
-
-+ kdb function definition
-
-```
+* _kdb function definition_
 
 ```C++
 
@@ -664,7 +627,7 @@ Examples:
 
 ```
 
-bitcoin-cli supplementary function information
+* _bitcoin-cli supplementary info_
 
 disconnectnode "[address]" [nodeid]
 
@@ -687,11 +650,7 @@ Examples:
 
 ## dumpprivkey
 
-```
-
-+ kdb function definition
-
-```
+* _kdb function definition_
 
 ```C++
 
@@ -708,7 +667,7 @@ Examples:
 
 ```
 
-bitcoin-cli supplementary function information
+* _bitcoin-cli supplementary info_
 
 dumpprivkey "address"
 
@@ -729,11 +688,7 @@ Examples:
 
 ## dumpwallet
 
-```
-
-+ kdb function definition
-
-```
+* _kdb function definition_
 
 ```C++
 
@@ -750,7 +705,7 @@ Examples:
 
 ```
 
-bitcoin-cli supplementary function information
+* _bitcoin-cli supplementary info_
 
 dumpwallet "filename"
 
@@ -774,11 +729,7 @@ Examples:
 
 ## encryptwallet
 
-```
-
-+ kdb function definition
-
-```
+* _kdb function definition_
 
 ```C++
 
@@ -795,7 +746,7 @@ Examples:
 
 ```
 
-bitcoin-cli supplementary function information
+* _bitcoin-cli supplementary info_
 
 encryptwallet "passphrase"
 
@@ -829,11 +780,7 @@ As a json rpc call
 
 ## getaccount
 
-```
-
-+ kdb function definition
-
-```
+* _kdb function definition_
 
 ```C++
 
@@ -850,7 +797,7 @@ As a json rpc call
 
 ```
 
-bitcoin-cli supplementary function information
+* _bitcoin-cli supplementary info_
 
 getaccount "address"
 
@@ -869,11 +816,7 @@ Examples:
 
 ## getaddednodeinfo
 
-```
-
-+ kdb function definition
-
-```
+* _kdb function definition_
 
 ```C++
 
@@ -890,7 +833,7 @@ Examples:
 
 ```
 
-bitcoin-cli supplementary function information
+* _bitcoin-cli supplementary info_
 
 getaddednodeinfo ( "node" )
 
@@ -922,11 +865,7 @@ Examples:
 
 ## getaddressesbyaccount
 
-```
-
-+ kdb function definition
-
-```
+* _kdb function definition_
 
 ```C++
 
@@ -943,7 +882,7 @@ Examples:
 
 ```
 
-bitcoin-cli supplementary function information
+* _bitcoin-cli supplementary info_
 
 getaddressesbyaccount "account"
 
@@ -965,11 +904,7 @@ Examples:
 
 ## getbalance
 
-```
-
-+ kdb function definition
-
-```
+* _kdb function definition_
 
 ```C++
 
@@ -986,7 +921,7 @@ Examples:
 
 ```
 
-bitcoin-cli supplementary function information
+* _bitcoin-cli supplementary info_
 
 getbalance ( "account" minconf include_watchonly )
 
@@ -1030,11 +965,7 @@ As a json rpc call
 
 ## getbestblockhash
 
-```
-
-+ kdb function definition
-
-```
+* _kdb function definition_
 
 ```C++
 
@@ -1051,7 +982,7 @@ As a json rpc call
 
 ```
 
-bitcoin-cli supplementary function information
+* _bitcoin-cli supplementary info_
 
 getbestblockhash
 
@@ -1067,11 +998,7 @@ Examples:
 
 ## getblock
 
-```
-
-+ kdb function definition
-
-```
+* _kdb function definition_
 
 ```C++
 
@@ -1088,7 +1015,7 @@ Examples:
 
 ```
 
-bitcoin-cli supplementary function information
+* _bitcoin-cli supplementary info_
 
 getblock "blockhash" ( verbosity ) 
 
@@ -1145,11 +1072,7 @@ Examples:
 
 ## getblockchaininfo
 
-```
-
-+ kdb function definition
-
-```
+* _kdb function definition_
 
 ```C++
 
@@ -1166,7 +1089,7 @@ Examples:
 
 ```
 
-bitcoin-cli supplementary function information
+* _bitcoin-cli supplementary info_
 
 getblockchaininfo
 Returns an object containing various state info regarding blockchain processing.
@@ -1222,11 +1145,7 @@ Examples:
 
 ## getblockcount
 
-```
-
-+ kdb function definition
-
-```
+* _kdb function definition_
 
 ```C++
 
@@ -1243,7 +1162,7 @@ Examples:
 
 ```
 
-bitcoin-cli supplementary function information
+* _bitcoin-cli supplementary info_
 
 getblockcount
 
@@ -1259,11 +1178,7 @@ Examples:
 
 ## getblockhash
 
-```
-
-+ kdb function definition
-
-```
+* _kdb function definition_
 
 ```C++
 
@@ -1280,7 +1195,7 @@ Examples:
 
 ```
 
-bitcoin-cli supplementary function information
+* _bitcoin-cli supplementary info_
 
 getblockhash height
 
@@ -1299,11 +1214,7 @@ Examples:
 
 ## getblockheader
 
-```
-
-+ kdb function definition
-
-```
+* _kdb function definition_
 
 ```C++
 
@@ -1320,7 +1231,7 @@ Examples:
 
 ```
 
-bitcoin-cli supplementary function information
+* _bitcoin-cli supplementary info_
 
 getblockheader "hash" ( verbose )
 
@@ -1360,11 +1271,7 @@ Examples:
 
 ## getblocktemplate
 
-```
-
-+ kdb function definition
-
-```
+* _kdb function definition_
 
 ```C++
 
@@ -1381,7 +1288,7 @@ Examples:
 
 ```
 
-bitcoin-cli supplementary function information
+* _bitcoin-cli supplementary info_
 
 getblocktemplate ( TemplateRequest )
 
@@ -1461,11 +1368,7 @@ Examples:
 
 ## getchaintips
 
-```
-
-+ kdb function definition
-
-```
+* _kdb function definition_
 
 ```C++
 
@@ -1482,7 +1385,7 @@ Examples:
 
 ```
 
-bitcoin-cli supplementary function information
+* _bitcoin-cli supplementary info_
 
 getchaintips
 Return information about all known tips in the block tree, including the main chain as well as orphaned branches.
@@ -1516,11 +1419,7 @@ Examples:
 
 ## getchaintxstats
 
-```
-
-+ kdb function definition
-
-```
+* _kdb function definition_
 
 ```C++
 
@@ -1537,7 +1436,7 @@ Examples:
 
 ```
 
-bitcoin-cli supplementary function information
+* _bitcoin-cli supplementary info_
 
 getchaintxstats ( nblocks blockhash )
 
@@ -1564,11 +1463,7 @@ Examples:
 
 ## getconnectioncount
 
-```
-
-+ kdb function definition
-
-```
+* _kdb function definition_
 
 ```C++
 
@@ -1585,7 +1480,7 @@ Examples:
 
 ```
 
-bitcoin-cli supplementary function information
+* _bitcoin-cli supplementary info_
 
 getconnectioncount
 
@@ -1601,11 +1496,7 @@ Examples:
 
 ## getdifficulty
 
-```
-
-+ kdb function definition
-
-```
+* _kdb function definition_
 
 ```C++
 
@@ -1622,7 +1513,7 @@ Examples:
 
 ```
 
-bitcoin-cli supplementary function information
+* _bitcoin-cli supplementary info_
 
 getdifficulty
 
@@ -1638,11 +1529,7 @@ Examples:
 
 ## getmemoryinfo
 
-```
-
-+ kdb function definition
-
-```
+* _kdb function definition_
 
 ```C++
 
@@ -1659,7 +1546,7 @@ Examples:
 
 ```
 
-bitcoin-cli supplementary function information
+* _bitcoin-cli supplementary info_
 
 getmemoryinfo ("mode")
 Returns an object containing information about memory usage.
@@ -1690,11 +1577,7 @@ Examples:
 
 ## getmempoolancestors
 
-```
-
-+ kdb function definition
-
-```
+* _kdb function definition_
 
 ```C++
 
@@ -1711,7 +1594,7 @@ Examples:
 
 ```
 
-bitcoin-cli supplementary function information
+* _bitcoin-cli supplementary info_
 
 getmempoolancestors txid (verbose)
 
@@ -1755,11 +1638,7 @@ Examples:
 
 ## getmempooldescendants
 
-```
-
-+ kdb function definition
-
-```
+* _kdb function definition_
 
 ```C++
 
@@ -1776,7 +1655,7 @@ Examples:
 
 ```
 
-bitcoin-cli supplementary function information
+* _bitcoin-cli supplementary info_
 
 getmempooldescendants txid (verbose)
 
@@ -1820,11 +1699,7 @@ Examples:
 
 ## getmempoolentry
 
-```
-
-+ kdb function definition
-
-```
+* _kdb function definition_
 
 ```C++
 
@@ -1841,7 +1716,7 @@ Examples:
 
 ```
 
-bitcoin-cli supplementary function information
+* _bitcoin-cli supplementary info_
 
 getmempoolentry txid
 
@@ -1876,11 +1751,7 @@ Examples:
 
 ## getmempoolinfo
 
-```
-
-+ kdb function definition
-
-```
+* _kdb function definition_
 
 ```C++
 
@@ -1897,7 +1768,7 @@ Examples:
 
 ```
 
-bitcoin-cli supplementary function information
+* _bitcoin-cli supplementary info_
 
 getmempoolinfo
 
@@ -1920,11 +1791,7 @@ Examples:
 
 ## getnettotals
 
-```
-
-+ kdb function definition
-
-```
+* _kdb function definition_
 
 ```C++
 
@@ -1941,7 +1808,7 @@ Examples:
 
 ```
 
-bitcoin-cli supplementary function information
+* _bitcoin-cli supplementary info_
 
 getnettotals
 
@@ -1971,11 +1838,7 @@ Examples:
 
 ## getnetworkhashps
 
-```
-
-+ kdb function definition
-
-```
+* _kdb function definition_
 
 ```C++
 
@@ -1992,7 +1855,7 @@ Examples:
 
 ```
 
-bitcoin-cli supplementary function information
+* _bitcoin-cli supplementary info_
 
 getnetworkhashps ( nblocks height )
 
@@ -2014,11 +1877,7 @@ Examples:
 
 ## getnetworkinfo
 
-```
-
-+ kdb function definition
-
-```
+* _kdb function definition_
 
 ```C++
 
@@ -2035,7 +1894,7 @@ Examples:
 
 ```
 
-bitcoin-cli supplementary function information
+* _bitcoin-cli supplementary info_
 
 getnetworkinfo
 Returns an object containing various state info regarding P2P networking.
@@ -2080,11 +1939,7 @@ Examples:
 
 ## getnewaddress
 
-```
-
-+ kdb function definition
-
-```
+* _kdb function definition_
 
 ```C++
 
@@ -2101,7 +1956,7 @@ Examples:
 
 ```
 
-bitcoin-cli supplementary function information
+* _bitcoin-cli supplementary info_
 
 getnewaddress ( "account" "address_type" )
 
@@ -2123,11 +1978,7 @@ Examples:
 
 ## getpeerinfo
 
-```
-
-+ kdb function definition
-
-```
+* _kdb function definition_
 
 ```C++
 
@@ -2144,7 +1995,7 @@ Examples:
 
 ```
 
-bitcoin-cli supplementary function information
+* _bitcoin-cli supplementary info_
 
 getpeerinfo
 
@@ -2200,11 +2051,7 @@ Examples:
 
 ## getrawchangeaddress
 
-```
-
-+ kdb function definition
-
-```
+* _kdb function definition_
 
 ```C++
 
@@ -2221,7 +2068,7 @@ Examples:
 
 ```
 
-bitcoin-cli supplementary function information
+* _bitcoin-cli supplementary info_
 
 getrawchangeaddress ( "address_type" )
 
@@ -2241,11 +2088,7 @@ Examples:
 
 ## getrawmempool
 
-```
-
-+ kdb function definition
-
-```
+* _kdb function definition_
 
 ```C++
 
@@ -2262,7 +2105,7 @@ Examples:
 
 ```
 
-bitcoin-cli supplementary function information
+* _bitcoin-cli supplementary info_
 
 getrawmempool ( verbose )
 
@@ -2307,11 +2150,7 @@ Examples:
 
 ## getrawtransaction
 
-```
-
-+ kdb function definition
-
-```
+* _kdb function definition_
 
 ```C++
 
@@ -2328,7 +2167,7 @@ Examples:
 
 ```
 
-bitcoin-cli supplementary function information
+* _bitcoin-cli supplementary info_
 
 getrawtransaction "txid" ( verbose "blockhash" )
 
@@ -2408,11 +2247,7 @@ Examples:
 
 ## getreceivedbyaccount
 
-```
-
-+ kdb function definition
-
-```
+* _kdb function definition_
 
 ```C++
 
@@ -2429,7 +2264,7 @@ Examples:
 
 ```
 
-bitcoin-cli supplementary function information
+* _bitcoin-cli supplementary info_
 
 getreceivedbyaccount "account" ( minconf )
 
@@ -2459,11 +2294,7 @@ As a json rpc call
 
 ## getreceivedbyaddress
 
-```
-
-+ kdb function definition
-
-```
+* _kdb function definition_
 
 ```C++
 
@@ -2480,7 +2311,7 @@ As a json rpc call
 
 ```
 
-bitcoin-cli supplementary function information
+* _bitcoin-cli supplementary info_
 
 getreceivedbyaddress "address" ( minconf )
 
@@ -2510,11 +2341,7 @@ As a json rpc call
 
 ## gettransaction
 
-```
-
-+ kdb function definition
-
-```
+* _kdb function definition_
 
 ```C++
 
@@ -2531,7 +2358,7 @@ As a json rpc call
 
 ```
 
-bitcoin-cli supplementary function information
+* _bitcoin-cli supplementary info_
 
 gettransaction "txid" ( include_watchonly )
 
@@ -2581,11 +2408,7 @@ Examples:
 
 ## gettxout
 
-```
-
-+ kdb function definition
-
-```
+* _kdb function definition_
 
 ```C++
 
@@ -2602,7 +2425,7 @@ Examples:
 
 ```
 
-bitcoin-cli supplementary function information
+* _bitcoin-cli supplementary info_
 
 gettxout "txid" n ( include_mempool )
 
@@ -2645,11 +2468,7 @@ As a json rpc call
 
 ## gettxoutproof
 
-```
-
-+ kdb function definition
-
-```
+* _kdb function definition_
 
 ```C++
 
@@ -2666,7 +2485,7 @@ As a json rpc call
 
 ```
 
-bitcoin-cli supplementary function information
+* _bitcoin-cli supplementary info_
 
 gettxoutproof ["txid",...] ( blockhash )
 
@@ -2691,11 +2510,7 @@ Result:
 
 ## gettxoutsetinfo
 
-```
-
-+ kdb function definition
-
-```
+* _kdb function definition_
 
 ```C++
 
@@ -2712,7 +2527,7 @@ Result:
 
 ```
 
-bitcoin-cli supplementary function information
+* _bitcoin-cli supplementary info_
 
 gettxoutsetinfo
 
@@ -2738,11 +2553,7 @@ Examples:
 
 ## getunconfirmedbalance
 
-```
-
-+ kdb function definition
-
-```
+* _kdb function definition_
 
 ```C++
 
@@ -2759,7 +2570,7 @@ Examples:
 
 ```
 
-bitcoin-cli supplementary function information
+* _bitcoin-cli supplementary info_
 
 getunconfirmedbalance
 Returns the server's total unconfirmed balance
@@ -2767,11 +2578,7 @@ Returns the server's total unconfirmed balance
 
 ## getwalletinfo
 
-```
-
-+ kdb function definition
-
-```
+* _kdb function definition_
 
 ```C++
 
@@ -2788,7 +2595,7 @@ Returns the server's total unconfirmed balance
 
 ```
 
-bitcoin-cli supplementary function information
+* _bitcoin-cli supplementary info_
 
 getwalletinfo
 Returns an object containing various wallet state info.
@@ -2816,11 +2623,7 @@ Examples:
 
 ## help
 
-```
-
-+ kdb function definition
-
-```
+* _kdb function definition_
 
 ```C++
 
@@ -2837,7 +2640,7 @@ Examples:
 
 ```
 
-bitcoin-cli supplementary function information
+* _bitcoin-cli supplementary info_
 
 help ( "command" )
 
@@ -2852,11 +2655,7 @@ Result:
 
 ## importaddress
 
-```
-
-+ kdb function definition
-
-```
+* _kdb function definition_
 
 ```C++
 
@@ -2873,7 +2672,7 @@ Result:
 
 ```
 
-bitcoin-cli supplementary function information
+* _bitcoin-cli supplementary info_
 
 importaddress "address" ( "label" rescan p2sh )
 
@@ -2906,11 +2705,7 @@ As a JSON-RPC call
 
 ## importpubkey
 
-```
-
-+ kdb function definition
-
-```
+* _kdb function definition_
 
 ```C++
 
@@ -2927,7 +2722,7 @@ As a JSON-RPC call
 
 ```
 
-bitcoin-cli supplementary function information
+* _bitcoin-cli supplementary info_
 
 importpubkey "pubkey" ( "label" rescan )
 
@@ -2955,11 +2750,7 @@ As a JSON-RPC call
 
 ## importprivkey
 
-```
-
-+ kdb function definition
-
-```
+* _kdb function definition_
 
 ```C++
 
@@ -2976,7 +2767,7 @@ As a JSON-RPC call
 
 ```
 
-bitcoin-cli supplementary function information
+* _bitcoin-cli supplementary info_
 
 importprivkey "privkey" ( "label" ) ( rescan )
 
@@ -3010,11 +2801,7 @@ As a JSON-RPC call
 
 ## importwallet
 
-```
-
-+ kdb function definition
-
-```
+* _kdb function definition_
 
 ```C++
 
@@ -3031,7 +2818,7 @@ As a JSON-RPC call
 
 ```
 
-bitcoin-cli supplementary function information
+* _bitcoin-cli supplementary info_
 
 importwallet "filename"
 
@@ -3054,11 +2841,7 @@ Import using the json rpc call
 
 ## listaccounts
 
-```
-
-+ kdb function definition
-
-```
+* _kdb function definition_
 
 ```C++
 
@@ -3075,7 +2858,7 @@ Import using the json rpc call
 
 ```
 
-bitcoin-cli supplementary function information
+* _bitcoin-cli supplementary info_
 
 listaccounts ( minconf include_watchonly)
 
@@ -3108,11 +2891,7 @@ As json rpc call
 
 ## listaddressgroupings
 
-```
-
-+ kdb function definition
-
-```
+* _kdb function definition_
 
 ```C++
 
@@ -3129,7 +2908,7 @@ As json rpc call
 
 ```
 
-bitcoin-cli supplementary function information
+* _bitcoin-cli supplementary info_
 
 listaddressgroupings
 
@@ -3157,11 +2936,7 @@ Examples:
 
 ## listbanned
 
-```
-
-+ kdb function definition
-
-```
+* _kdb function definition_
 
 ```C++
 
@@ -3178,7 +2953,7 @@ Examples:
 
 ```
 
-bitcoin-cli supplementary function information
+* _bitcoin-cli supplementary info_
 
 listbanned
 
@@ -3191,11 +2966,7 @@ Examples:
 
 ## listreceivedbyaccount
 
-```
-
-+ kdb function definition
-
-```
+* _kdb function definition_
 
 ```C++
 
@@ -3212,7 +2983,7 @@ Examples:
 
 ```
 
-bitcoin-cli supplementary function information
+* _bitcoin-cli supplementary info_
 
 listreceivedbyaccount ( minconf include_empty include_watchonly)
 
@@ -3243,11 +3014,7 @@ Examples:
 
 ## listreceivedbyaddress
 
-```
-
-+ kdb function definition
-
-```
+* _kdb function definition_
 
 ```C++
 
@@ -3264,7 +3031,7 @@ Examples:
 
 ```
 
-bitcoin-cli supplementary function information
+* _bitcoin-cli supplementary info_
 
 listreceivedbyaddress ( minconf include_empty include_watchonly)
 
@@ -3300,11 +3067,7 @@ Examples:
 
 ## listtransactions
 
-```
-
-+ kdb function definition
-
-```
+* _kdb function definition_
 
 ```C++
 
@@ -3321,7 +3084,7 @@ Examples:
 
 ```
 
-bitcoin-cli supplementary function information
+* _bitcoin-cli supplementary info_
 
 listtransactions ( "account" count skip include_watchonly)
 
@@ -3389,11 +3152,7 @@ As a json rpc call
 
 ## listunspent
 
-```
-
-+ kdb function definition
-
-```
+* _kdb function definition_
 
 ```C++
 
@@ -3410,7 +3169,7 @@ As a json rpc call
 
 ```
 
-bitcoin-cli supplementary function information
+* _bitcoin-cli supplementary info_
 
 listunspent ( minconf maxconf  ["addresses",...] [include_unsafe] [query_options])
 
@@ -3466,11 +3225,7 @@ Examples
 
 ## listwallets
 
-```
-
-+ kdb function definition
-
-```
+* _kdb function definition_
 
 ```C++
 
@@ -3487,7 +3242,7 @@ Examples
 
 ```
 
-bitcoin-cli supplementary function information
+* _bitcoin-cli supplementary info_
 
 listwallets
 Returns a list of currently loaded wallets.
@@ -3506,11 +3261,7 @@ Examples:
 
 ## ping
 
-```
-
-+ kdb function definition
-
-```
+* _kdb function definition_
 
 ```C++
 
@@ -3527,7 +3278,7 @@ Examples:
 
 ```
 
-bitcoin-cli supplementary function information
+* _bitcoin-cli supplementary info_
 
 ping
 
@@ -3542,11 +3293,7 @@ Examples:
 
 ## preciousblock
 
-```
-
-+ kdb function definition
-
-```
+* _kdb function definition_
 
 ```C++
 
@@ -3563,7 +3310,7 @@ Examples:
 
 ```
 
-bitcoin-cli supplementary function information
+* _bitcoin-cli supplementary info_
 
 preciousblock "blockhash"
 
@@ -3585,11 +3332,7 @@ Examples:
 
 ## pruneblockchain
 
-```
-
-+ kdb function definition
-
-```
+* _kdb function definition_
 
 ```C++
 
@@ -3606,7 +3349,7 @@ Examples:
 
 ```
 
-bitcoin-cli supplementary function information
+* _bitcoin-cli supplementary info_
 
 pruneblockchain
 
@@ -3624,11 +3367,7 @@ Examples:
 
 ## savemempool
 
-```
-
-+ kdb function definition
-
-```
+* _kdb function definition_
 
 ```C++
 
@@ -3645,7 +3384,7 @@ Examples:
 
 ```
 
-bitcoin-cli supplementary function information
+* _bitcoin-cli supplementary info_
 
 savemempool
 
@@ -3658,11 +3397,7 @@ Examples:
 
 ## sendrawtransaction
 
-```
-
-+ kdb function definition
-
-```
+* _kdb function definition_
 
 ```C++
 
@@ -3679,7 +3414,7 @@ Examples:
 
 ```
 
-bitcoin-cli supplementary function information
+* _bitcoin-cli supplementary info_
 
 sendrawtransaction "hexstring" ( allowhighfees )
 
@@ -3710,11 +3445,7 @@ As a json rpc call
 
 ## sendtoaddress
 
-```
-
-+ kdb function definition
-
-```
+* _kdb function definition_
 
 ```C++
 
@@ -3731,7 +3462,7 @@ As a json rpc call
 
 ```
 
-bitcoin-cli supplementary function information
+* _bitcoin-cli supplementary info_
 
 sendtoaddress "address" amount ( "comment" "comment_to" subtractfeefromamount replaceable conf_target "estimate_mode")
 
@@ -3766,11 +3497,7 @@ Examples:
 
 ## setban
 
-```
-
-+ kdb function definition
-
-```
+* _kdb function definition_
 
 ```C++
 
@@ -3787,7 +3514,7 @@ Examples:
 
 ```
 
-bitcoin-cli supplementary function information
+* _bitcoin-cli supplementary info_
 
 setban "subnet" "add|remove" (bantime) (absolute)
 
@@ -3807,11 +3534,7 @@ Examples:
 
 ## setnetworkactive
 
-```
-
-+ kdb function definition
-
-```
+* _kdb function definition_
 
 ```C++
 
@@ -3828,7 +3551,7 @@ Examples:
 
 ```
 
-bitcoin-cli supplementary function information
+* _bitcoin-cli supplementary info_
 
 setnetworkactive true|false
 
@@ -3840,11 +3563,7 @@ Arguments:
 
 ## signmessage
 
-```
-
-+ kdb function definition
-
-```
+* _kdb function definition_
 
 ```C++
 
@@ -3861,7 +3580,7 @@ Arguments:
 
 ```
 
-bitcoin-cli supplementary function information
+* _bitcoin-cli supplementary info_
 
 signmessage "address" "message"
 
@@ -3891,11 +3610,7 @@ As json rpc
 
 ## signmessagewithprivkey
 
-```
-
-+ kdb function definition
-
-```
+* _kdb function definition_
 
 ```C++
 
@@ -3912,7 +3627,7 @@ As json rpc
 
 ```
 
-bitcoin-cli supplementary function information
+* _bitcoin-cli supplementary info_
 
 signmessagewithprivkey "privkey" "message"
 
@@ -3939,11 +3654,7 @@ As json rpc
 
 ## signrawtransaction
 
-```
-
-+ kdb function definition
-
-```
+* _kdb function definition_
 
 ```C++
 
@@ -3960,7 +3671,7 @@ As json rpc
 
 ```
 
-bitcoin-cli supplementary function information
+* _bitcoin-cli supplementary info_
 
 signrawtransaction "hexstring" ( [{"txid":"id","vout":n,"scriptPubKey":"hex","redeemScript":"hex"},...] ["privatekey1",...] sighashtype )
 
@@ -4020,11 +3731,7 @@ Examples:
 
 ## stop
 
-```
-
-+ kdb function definition
-
-```
+* _kdb function definition_
 
 ```C++
 
@@ -4041,7 +3748,7 @@ Examples:
 
 ```
 
-bitcoin-cli supplementary function information
+* _bitcoin-cli supplementary info_
 
 stop
 
@@ -4049,11 +3756,7 @@ Stop Bitcoin server.
 
 ## walletlock
 
-```
-
-+ kdb function definition
-
-```
+* _kdb function definition_
 
 ```C++
 
@@ -4070,7 +3773,7 @@ Stop Bitcoin server.
 
 ```
 
-bitcoin-cli supplementary function information
+* _bitcoin-cli supplementary info_
 
 walletlock
 
@@ -4095,11 +3798,7 @@ As json rpc call
 
 ## walletpassphrase
 
-```
-
-+ kdb function definition
-
-```
+* _kdb function definition_
 
 ```C++
 
@@ -4116,7 +3815,7 @@ As json rpc call
 
 ```
 
-bitcoin-cli supplementary function information
+* _bitcoin-cli supplementary info_
 
 walletpassphrase "passphrase" timeout
 
@@ -4145,11 +3844,7 @@ As json rpc call
 
 ## walletpassphrasechange
 
-```
-
-+ kdb function definition
-
-```
+* _kdb function definition_
 
 ```C++
 
@@ -4166,7 +3861,7 @@ As json rpc call
 
 ```
 
-bitcoin-cli supplementary function information
+* _bitcoin-cli supplementary info_
 
 walletpassphrasechange "oldpassphrase" "newpassphrase"
 
@@ -4183,11 +3878,7 @@ Examples:
 
 ## uptime
 
-```
-
-+ kdb function definition
-
-```
+* _kdb function definition_
 
 ```C++
 
@@ -4204,7 +3895,7 @@ Examples:
 
 ```
 
-bitcoin-cli supplementary function information
+* _bitcoin-cli supplementary info_
 
 uptime
 
@@ -4220,11 +3911,7 @@ Examples:
 
 ## verifychain
 
-```
-
-+ kdb function definition
-
-```
+* _kdb function definition_
 
 ```C++
 
@@ -4241,7 +3928,7 @@ Examples:
 
 ```
 
-bitcoin-cli supplementary function information
+* _bitcoin-cli supplementary info_
 
 verifychain ( checklevel nblocks )
 
@@ -4261,11 +3948,7 @@ Examples:
 
 ## verifytxoutproof
 
-```
-
-+ kdb function definition
-
-```
+* _kdb function definition_
 
 ```C++
 
@@ -4282,7 +3965,7 @@ Examples:
 
 ```
 
-bitcoin-cli supplementary function information
+* _bitcoin-cli supplementary info_
 
 verifytxoutproof "proof"
 
@@ -4298,9 +3981,7 @@ Result:
 
 ## verifymessage
 
-```diff
-kdb function definition
-```
+* _kdb function definition_
 
 ```C++
 
@@ -4317,7 +3998,7 @@ kdb function definition
 
 ```
 
-bitcoin-cli supplementary function information
+* _bitcoin-cli supplementary info_
 
 verifymessage "address" "signature" "message"
 
