@@ -162,7 +162,11 @@
 
 ## abandontransaction
 
-kdb function definition
+```
+
++ kdb function definition
+
+```
 
 ```C++
 
@@ -201,7 +205,11 @@ Examples:
 
 ## addmultisigaddress
 
-kdb function definition
+```
+
++ kdb function definition
+
+```
 
 ```C++
 
@@ -259,7 +267,11 @@ As json rpc call
 
 ## addnode
 
-kdb function definition
+```
+
++ kdb function definition
+
+```
 
 ```C++
 
@@ -296,7 +308,11 @@ Examples:
 
 ## backupwallet
 
-kdb function definition
+```
+
++ kdb function definition
+
+```
 
 ```C++
 
@@ -329,7 +345,11 @@ Examples:
 
 ## bumpfee
 
-kdb function definition
+```
+
++ kdb function definition
+
+```
 
 ```C++
 
@@ -400,7 +420,11 @@ Bump the fee, get the new transaction's txid
 
 ## clearbanned
 
-kdb function definition
+```
+
++ kdb function definition
+
+```
 
 ```C++
 
@@ -430,7 +454,11 @@ Examples:
 
 ## createrawtransaction
 
-kdb function definition
+```
+
++ kdb function definition
+
+```
 
 ```C++
 
@@ -489,7 +517,11 @@ Examples:
 
 ## decoderawtransaction
 
-kdb function definition
+```
+
++ kdb function definition
+
+```
 
 ```C++
 
@@ -564,7 +596,11 @@ Examples:
 
 ## decodescript
 
-kdb function definition
+```
+
++ kdb function definition
+
+```
 
 ```C++
 
@@ -610,7 +646,11 @@ Examples:
 
 ## disconnectnode
 
-kdb function definition
+```
+
++ kdb function definition
+
+```
 
 ```C++
 
@@ -650,7 +690,11 @@ Examples:
 
 ## dumpprivkey
 
-kdb function definition
+```
+
++ kdb function definition
+
+```
 
 ```C++
 
@@ -688,7 +732,11 @@ Examples:
 
 ## dumpwallet
 
-kdb function definition
+```
+
++ kdb function definition
+
+```
 
 ```C++
 
@@ -729,7 +777,11 @@ Examples:
 
 ## encryptwallet
 
-kdb function definition
+```
+
++ kdb function definition
+
+```
 
 ```C++
 
@@ -780,7 +832,11 @@ As a json rpc call
 
 ## getaccount
 
-kdb function definition
+```
+
++ kdb function definition
+
+```
 
 ```C++
 
@@ -816,7 +872,11 @@ Examples:
 
 ## getaddednodeinfo
 
-kdb function definition
+```
+
++ kdb function definition
+
+```
 
 ```C++
 
@@ -865,7 +925,11 @@ Examples:
 
 ## getaddressesbyaccount
 
-kdb function definition
+```
+
++ kdb function definition
+
+```
 
 ```C++
 
@@ -904,7 +968,11 @@ Examples:
 
 ## getbalance
 
-kdb function definition
+```
+
++ kdb function definition
+
+```
 
 ```C++
 
@@ -965,7 +1033,11 @@ As a json rpc call
 
 ## getbestblockhash
 
-kdb function definition
+```
+
++ kdb function definition
+
+```
 
 ```C++
 
@@ -998,7 +1070,11 @@ Examples:
 
 ## getblock
 
-kdb function definition
+```
+
++ kdb function definition
+
+```
 
 ```C++
 
@@ -1072,7 +1148,11 @@ Examples:
 
 ## getblockchaininfo
 
-kdb function definition
+```
+
++ kdb function definition
+
+```
 
 ```C++
 
@@ -1145,7 +1225,11 @@ Examples:
 
 ## getblockcount
 
-kdb function definition
+```
+
++ kdb function definition
+
+```
 
 ```C++
 
@@ -1178,7 +1262,11 @@ Examples:
 
 ## getblockhash
 
-kdb function definition
+```
+
++ kdb function definition
+
+```
 
 ```C++
 
@@ -1214,7 +1302,11 @@ Examples:
 
 ## getblockheader
 
-kdb function definition
+```
+
++ kdb function definition
+
+```
 
 ```C++
 
@@ -1271,7 +1363,11 @@ Examples:
 
 ## getblocktemplate
 
-kdb function definition
+```
+
++ kdb function definition
+
+```
 
 ```C++
 
@@ -1368,7 +1464,11 @@ Examples:
 
 ## getchaintips
 
-kdb function definition
+```
+
++ kdb function definition
+
+```
 
 ```C++
 
@@ -1419,7 +1519,11 @@ Examples:
 
 ## getchaintxstats
 
-kdb function definition
+```
+
++ kdb function definition
+
+```
 
 ```C++
 
@@ -1463,7 +1567,11 @@ Examples:
 
 ## getconnectioncount
 
-kdb function definition
+```
+
++ kdb function definition
+
+```
 
 ```C++
 
@@ -1496,7 +1604,11 @@ Examples:
 
 ## getdifficulty
 
-kdb function definition
+```
+
++ kdb function definition
+
+```
 
 ```C++
 
@@ -1529,7 +1641,11 @@ Examples:
 
 ## getmemoryinfo
 
-kdb function definition
+```
+
++ kdb function definition
+
+```
 
 ```C++
 
@@ -1577,7 +1693,11 @@ Examples:
 
 ## getmempoolancestors
 
-kdb function definition
+```
+
++ kdb function definition
+
+```
 
 ```C++
 
@@ -1638,7 +1758,11 @@ Examples:
 
 ## getmempooldescendants
 
-kdb function definition
+```
+
++ kdb function definition
+
+```
 
 ```C++
 
@@ -1699,7 +1823,11 @@ Examples:
 
 ## getmempoolentry
 
-kdb function definition
+```
+
++ kdb function definition
+
+```
 
 ```C++
 
@@ -1751,7 +1879,11 @@ Examples:
 
 ## getmempoolinfo
 
-kdb function definition
+```
+
++ kdb function definition
+
+```
 
 ```C++
 
@@ -1791,7 +1923,11 @@ Examples:
 
 ## getnettotals
 
-kdb function definition
+```
+
++ kdb function definition
+
+```
 
 ```C++
 
@@ -1838,7 +1974,11 @@ Examples:
 
 ## getnetworkhashps
 
-kdb function definition
+```
+
++ kdb function definition
+
+```
 
 ```C++
 
@@ -1877,7 +2017,11 @@ Examples:
 
 ## getnetworkinfo
 
-kdb function definition
+```
+
++ kdb function definition
+
+```
 
 ```C++
 
@@ -1939,7 +2083,11 @@ Examples:
 
 ## getnewaddress
 
-kdb function definition
+```
+
++ kdb function definition
+
+```
 
 ```C++
 
@@ -1978,7 +2126,11 @@ Examples:
 
 ## getpeerinfo
 
-kdb function definition
+```
+
++ kdb function definition
+
+```
 
 ```C++
 
@@ -2051,7 +2203,11 @@ Examples:
 
 ## getrawchangeaddress
 
-kdb function definition
+```
+
++ kdb function definition
+
+```
 
 ```C++
 
@@ -2088,7 +2244,11 @@ Examples:
 
 ## getrawmempool
 
-kdb function definition
+```
+
++ kdb function definition
+
+```
 
 ```C++
 
@@ -2150,7 +2310,11 @@ Examples:
 
 ## getrawtransaction
 
-kdb function definition
+```
+
++ kdb function definition
+
+```
 
 ```C++
 
@@ -2247,7 +2411,11 @@ Examples:
 
 ## getreceivedbyaccount
 
-kdb function definition
+```
+
++ kdb function definition
+
+```
 
 ```C++
 
@@ -2294,7 +2462,11 @@ As a json rpc call
 
 ## getreceivedbyaddress
 
-kdb function definition
+```
+
++ kdb function definition
+
+```
 
 ```C++
 
@@ -2341,7 +2513,11 @@ As a json rpc call
 
 ## gettransaction
 
-kdb function definition
+```
+
++ kdb function definition
+
+```
 
 ```C++
 
@@ -2408,7 +2584,11 @@ Examples:
 
 ## gettxout
 
-kdb function definition
+```
+
++ kdb function definition
+
+```
 
 ```C++
 
@@ -2468,7 +2648,11 @@ As a json rpc call
 
 ## gettxoutproof
 
-kdb function definition
+```
+
++ kdb function definition
+
+```
 
 ```C++
 
@@ -2510,7 +2694,11 @@ Result:
 
 ## gettxoutsetinfo
 
-kdb function definition
+```
+
++ kdb function definition
+
+```
 
 ```C++
 
@@ -2553,7 +2741,11 @@ Examples:
 
 ## getunconfirmedbalance
 
-kdb function definition
+```
+
++ kdb function definition
+
+```
 
 ```C++
 
@@ -2578,7 +2770,11 @@ Returns the server's total unconfirmed balance
 
 ## getwalletinfo
 
-kdb function definition
+```
+
++ kdb function definition
+
+```
 
 ```C++
 
@@ -2623,7 +2819,11 @@ Examples:
 
 ## help
 
-kdb function definition
+```
+
++ kdb function definition
+
+```
 
 ```C++
 
@@ -2655,7 +2855,11 @@ Result:
 
 ## importaddress
 
-kdb function definition
+```
+
++ kdb function definition
+
+```
 
 ```C++
 
@@ -2705,7 +2909,11 @@ As a JSON-RPC call
 
 ## importpubkey
 
-kdb function definition
+```
+
++ kdb function definition
+
+```
 
 ```C++
 
@@ -2750,7 +2958,11 @@ As a JSON-RPC call
 
 ## importprivkey
 
-kdb function definition
+```
+
++ kdb function definition
+
+```
 
 ```C++
 
@@ -2801,7 +3013,11 @@ As a JSON-RPC call
 
 ## importwallet
 
-kdb function definition
+```
+
++ kdb function definition
+
+```
 
 ```C++
 
@@ -2841,7 +3057,11 @@ Import using the json rpc call
 
 ## listaccounts
 
-kdb function definition
+```
+
++ kdb function definition
+
+```
 
 ```C++
 
@@ -2891,7 +3111,11 @@ As json rpc call
 
 ## listaddressgroupings
 
-kdb function definition
+```
+
++ kdb function definition
+
+```
 
 ```C++
 
@@ -2936,7 +3160,11 @@ Examples:
 
 ## listbanned
 
-kdb function definition
+```
+
++ kdb function definition
+
+```
 
 ```C++
 
@@ -2966,7 +3194,11 @@ Examples:
 
 ## listreceivedbyaccount
 
-kdb function definition
+```
+
++ kdb function definition
+
+```
 
 ```C++
 
@@ -3014,7 +3246,11 @@ Examples:
 
 ## listreceivedbyaddress
 
-kdb function definition
+```
+
++ kdb function definition
+
+```
 
 ```C++
 
@@ -3067,7 +3303,11 @@ Examples:
 
 ## listtransactions
 
-kdb function definition
+```
+
++ kdb function definition
+
+```
 
 ```C++
 
@@ -3152,7 +3392,11 @@ As a json rpc call
 
 ## listunspent
 
-kdb function definition
+```
+
++ kdb function definition
+
+```
 
 ```C++
 
@@ -3225,7 +3469,11 @@ Examples
 
 ## listwallets
 
-kdb function definition
+```
+
++ kdb function definition
+
+```
 
 ```C++
 
@@ -3261,7 +3509,11 @@ Examples:
 
 ## ping
 
-kdb function definition
+```
+
++ kdb function definition
+
+```
 
 ```C++
 
@@ -3293,7 +3545,11 @@ Examples:
 
 ## preciousblock
 
-kdb function definition
+```
+
++ kdb function definition
+
+```
 
 ```C++
 
@@ -3332,7 +3588,11 @@ Examples:
 
 ## pruneblockchain
 
-kdb function definition
+```
+
++ kdb function definition
+
+```
 
 ```C++
 
@@ -3367,7 +3627,11 @@ Examples:
 
 ## savemempool
 
-kdb function definition
+```
+
++ kdb function definition
+
+```
 
 ```C++
 
@@ -3397,7 +3661,11 @@ Examples:
 
 ## sendrawtransaction
 
-kdb function definition
+```
+
++ kdb function definition
+
+```
 
 ```C++
 
@@ -3445,7 +3713,11 @@ As a json rpc call
 
 ## sendtoaddress
 
-kdb function definition
+```
+
++ kdb function definition
+
+```
 
 ```C++
 
@@ -3497,7 +3769,11 @@ Examples:
 
 ## setban
 
-kdb function definition
+```
+
++ kdb function definition
+
+```
 
 ```C++
 
@@ -3534,7 +3810,11 @@ Examples:
 
 ## setnetworkactive
 
-kdb function definition
+```
+
++ kdb function definition
+
+```
 
 ```C++
 
@@ -3563,7 +3843,11 @@ Arguments:
 
 ## signmessage
 
-kdb function definition
+```
+
++ kdb function definition
+
+```
 
 ```C++
 
@@ -3610,7 +3894,11 @@ As json rpc
 
 ## signmessagewithprivkey
 
-kdb function definition
+```
+
++ kdb function definition
+
+```
 
 ```C++
 
@@ -3654,7 +3942,11 @@ As json rpc
 
 ## signrawtransaction
 
-kdb function definition
+```
+
++ kdb function definition
+
+```
 
 ```C++
 
@@ -3731,7 +4023,11 @@ Examples:
 
 ## stop
 
-kdb function definition
+```
+
++ kdb function definition
+
+```
 
 ```C++
 
@@ -3756,7 +4052,11 @@ Stop Bitcoin server.
 
 ## walletlock
 
-kdb function definition
+```
+
++ kdb function definition
+
+```
 
 ```C++
 
@@ -3798,7 +4098,11 @@ As json rpc call
 
 ## walletpassphrase
 
-kdb function definition
+```
+
++ kdb function definition
+
+```
 
 ```C++
 
@@ -3844,7 +4148,11 @@ As json rpc call
 
 ## walletpassphrasechange
 
-kdb function definition
+```
+
++ kdb function definition
+
+```
 
 ```C++
 
@@ -3878,7 +4186,11 @@ Examples:
 
 ## uptime
 
-kdb function definition
+```
+
++ kdb function definition
+
+```
 
 ```C++
 
@@ -3911,7 +4223,11 @@ Examples:
 
 ## verifychain
 
-kdb function definition
+```
+
++ kdb function definition
+
+```
 
 ```C++
 
@@ -3948,7 +4264,11 @@ Examples:
 
 ## verifytxoutproof
 
-kdb function definition
+```
+
++ kdb function definition
+
+```
 
 ```C++
 
@@ -3981,7 +4301,11 @@ Result:
 
 ## verifymessage
 
-kdb function definition
+```diff
+
++ kdb function definition
+
+```
 
 ```C++
 
