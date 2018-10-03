@@ -4302,7 +4302,7 @@ Result:
 ## verifymessage
 
 ```diff
-# kdb function definition
+kdb function definition
 ```
 
 ```C++
