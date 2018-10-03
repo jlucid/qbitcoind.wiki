@@ -162,7 +162,7 @@
 
 ## abandontransaction
 
-###  kdb function definition
+### _kdb function definition_
 
 
 ```C++
