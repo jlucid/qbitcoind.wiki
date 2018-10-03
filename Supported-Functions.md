@@ -162,11 +162,8 @@
 
 ## abandontransaction
 
-```
+###  kdb function definition
 
-+ kdb function definition
-
-```
 
 ```C++
 
