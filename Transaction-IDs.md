@@ -58,6 +58,7 @@ Example of using **.bitcoind.gettransaction** with the same txid
 //1. "txid"                  (string, required) The transaction id
 //2. "include_watchonly"     (bool, optional, default=false) Whether to include watch-only addresses in balance //calculation and details[]
 
+q)optionalArgs:(enlist `include_watchonly)!(enlist 1b)
 q).bitcoind.gettransaction[txid;optionalArgs][`result]
 amount            | 0.01071
 confirmations     | 8436f
