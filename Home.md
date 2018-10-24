@@ -1,3 +1,5 @@
+[Supported Functions](https://github.com/jlucid/qbitcoind/wiki/Supported-Functions)
+
 # Introduction
 
 Bitcoin is a peer-to-peer, globally distributed and decentralised payments network where each participant
