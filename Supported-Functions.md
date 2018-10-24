@@ -1,6 +1,9 @@
+
 * [abandontransaction](https://github.com/jlucid/qbitcoind/wiki/Supported-Functions#abandontransaction)
 
-* [addmultisigaddress](https://github.com/jlucid/qbitcoind/wiki/Supported-Functions#addmultisigaddress)
+* [abortrescan](https://github.com/jlucid/qbitcoind/wiki/Supported-Functions#abortrescan)
+
+* [addmultisig](https://github.com/jlucid/qbitcoind/wiki/Supported-Functions#addmultisig)
 
 * [addnode](https://github.com/jlucid/qbitcoind/wiki/Supported-Functions#addnode)
 
@@ -24,11 +27,17 @@
 
 * [encryptwallet](https://github.com/jlucid/qbitcoind/wiki/Supported-Functions#encryptwallet)
 
+* [estimatesmartfee](https://github.com/jlucid/qbitcoind/wiki/Supported-Functions#estimatesmartfee)
+
+* [fundrawtransaction](https://github.com/jlucid/qbitcoind/wiki/Supported-Functions#fundrawtransaction)
+
 * [getaccount](https://github.com/jlucid/qbitcoind/wiki/Supported-Functions#getaccount)
 
 * [getaddednodeinfo](https://github.com/jlucid/qbitcoind/wiki/Supported-Functions#getaddednodeinfo)
 
 * [getaddressesbyaccount](https://github.com/jlucid/qbitcoind/wiki/Supported-Functions#getaddressesbyaccount)
+
+* [getaddressinfo](https://github.com/jlucid/qbitcoind/wiki/Supported-Functions#getaddressinfo)
 
 * [getbalance](https://github.com/jlucid/qbitcoind/wiki/Supported-Functions#getbalance)
 
@@ -64,6 +73,8 @@
 
 * [getmempoolinfo](https://github.com/jlucid/qbitcoind/wiki/Supported-Functions#getmempoolinfo)
 
+* [getmininginfo](https://github.com/jlucid/qbitcoind/wiki/Supported-Functions#getmininginfo)
+
 * [getnettotals](https://github.com/jlucid/qbitcoind/wiki/Supported-Functions#getnettotals)
 
 * [getnetworkhashps](https://github.com/jlucid/qbitcoind/wiki/Supported-Functions#getnetworkhashps)
@@ -96,6 +107,8 @@
 
 * [getwalletinfo](https://github.com/jlucid/qbitcoind/wiki/Supported-Functions#getwalletinfo)
 
+* [getzmqnotifications](https://github.com/jlucid/qbitcoind/wiki/Supported-Functions#getzmqnotifications)
+
 * [help](https://github.com/jlucid/qbitcoind/wiki/Supported-Functions#help)
 
 * [importaddress](https://github.com/jlucid/qbitcoind/wiki/Supported-Functions#importaddress)
@@ -112,9 +125,13 @@
 
 * [listbanned](https://github.com/jlucid/qbitcoind/wiki/Supported-Functions#listbanned)
 
+* [listlockunspent](https://github.com/jlucid/qbitcoind/wiki/Supported-Functions#listlockunspent)
+
 * [listreceivedbyaccount](https://github.com/jlucid/qbitcoind/wiki/Supported-Functions#listreceivedbyaccount)
 
 * [listreceivedbyaddress](https://github.com/jlucid/qbitcoind/wiki/Supported-Functions#listreceivedbyaddress)
+
+* [listsinceblock](https://github.com/jlucid/qbitcoind/wiki/Supported-Functions#listsinceblock)
 
 * [listtransactions](https://github.com/jlucid/qbitcoind/wiki/Supported-Functions#listtransactions)
 
@@ -122,15 +139,27 @@
 
 * [listwallets](https://github.com/jlucid/qbitcoind/wiki/Supported-Functions#listwallets)
 
+* [lockunspent](https://github.com/jlucid/qbitcoind/wiki/Supported-Functions#lockunspent)
+
 * [ping](https://github.com/jlucid/qbitcoind/wiki/Supported-Functions#ping)
 
 * [preciousblock](https://github.com/jlucid/qbitcoind/wiki/Supported-Functions#preciousblock)
 
+* [prioritisetransaction](https://github.com/jlucid/qbitcoind/wiki/Supported-Functions#prioritisetransaction)
+
 * [pruneblockchain](https://github.com/jlucid/qbitcoind/wiki/Supported-Functions#pruneblockchain)
+
+* [removeprunedfunds](https://github.com/jlucid/qbitcoind/wiki/Supported-Functions#removeprunedfunds)
+
+* [rescanblockchain](https://github.com/jlucid/qbitcoind/wiki/Supported-Functions#rescanblockchain)
 
 * [savemempool](https://github.com/jlucid/qbitcoind/wiki/Supported-Functions#savemempool)
 
+* [scantxoutset](https://github.com/jlucid/qbitcoind/wiki/Supported-Functions#scantxoutset)
+
 * [sendrawtransaction](https://github.com/jlucid/qbitcoind/wiki/Supported-Functions#sendrawtransaction)
+
+* [sendmany](https://github.com/jlucid/qbitcoind/wiki/Supported-Functions#sendmany)
 
 * [sendtoaddress](https://github.com/jlucid/qbitcoind/wiki/Supported-Functions#sendtoaddress)
 
@@ -138,13 +167,23 @@
 
 * [setnetworkactive](https://github.com/jlucid/qbitcoind/wiki/Supported-Functions#setnetworkactive)
 
+* [settxfee](https://github.com/jlucid/qbitcoind/wiki/Supported-Functions#settxfee)
+
 * [signmessage](https://github.com/jlucid/qbitcoind/wiki/Supported-Functions#signmessage)
 
 * [signmessagewithprivkey](https://github.com/jlucid/qbitcoind/wiki/Supported-Functions#signmessagewithprivkey)
 
 * [signrawtransaction](https://github.com/jlucid/qbitcoind/wiki/Supported-Functions#signrawtransaction)
 
+* [signrawtransactionwithkey](https://github.com/jlucid/qbitcoind/wiki/Supported-Functions#signrawtransactionwithkey)
+
+* [signrawtransactionwithwallet](https://github.com/jlucid/qbitcoind/wiki/Supported-Functions#signrawtransactionwithwallet)
+
 * [stop](https://github.com/jlucid/qbitcoind/wiki/Supported-Functions#stop)
+
+* [submitblock](https://github.com/jlucid/qbitcoind/wiki/Supported-Functions#submitblock)
+
+* [testmempoolaccept](https://github.com/jlucid/qbitcoind/wiki/Supported-Functions#testmempoolaccept)
 
 * [walletlock](https://github.com/jlucid/qbitcoind/wiki/Supported-Functions#walletlock)
 
@@ -154,11 +193,14 @@
 
 * [uptime](https://github.com/jlucid/qbitcoind/wiki/Supported-Functions#uptime)
 
+* [validateaddress](https://github.com/jlucid/qbitcoind/wiki/Supported-Functions#validateaddress)
+
 * [verifychain](https://github.com/jlucid/qbitcoind/wiki/Supported-Functions#verifychain)
 
 * [verifytxoutproof](https://github.com/jlucid/qbitcoind/wiki/Supported-Functions#verifytxoutproof)
 
 * [verifymessage](https://github.com/jlucid/qbitcoind/wiki/Supported-Functions#verifymessage)
+
 
 ## abandontransaction
 
@@ -187,7 +229,7 @@ Mark in-wallet transaction <txid> as abandoned
 This will mark this transaction and all its in-wallet descendants as abandoned which will allow
 for their inputs to be respent.  It can be used to replace "stuck" or evicted transactions.
 It only works on transactions which are not included in a block and are not currently in the mempool.
-It has no effect on transactions which are already conflicted or abandoned.
+It has no effect on transactions which are already abandoned.
 
 Arguments:
 1. "txid"    (string, required) The transaction id
@@ -199,7 +241,44 @@ Examples:
 > curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "abandontransaction", "params": ["1075db55d416d3ca199f55b6084e2115b9345e16c5cf302fc80e9d5fbf5d48d"] }' -H 'content-type: text/plain;' http://127.0.0.1:8332/
 
 
-## addmultisigaddress
+## abortrescan
+
+* _kdb function definition_
+
+```C++
+
+{[args]
+  requiredArgs:();
+  optionalArgs:();
+  input:parseArgs[args;requiredArgs;optionalArgs];
+  if[`error~input;:()];
+  body:.bitcoind.defaultPayload[];
+  body[`method]:"abortrescan";
+  body[`params]:input;
+  .bitcoind.request[body]
+  }enlist
+
+```
+
+* _bitcoin-cli supplementary info_
+
+abortrescan
+
+Stops current wallet rescan triggered by an RPC call, e.g. by an importprivkey call.
+
+Examples:
+
+Import a private key
+> bitcoin-cli importprivkey "mykey"
+
+Abort the running wallet rescan
+> bitcoin-cli abortrescan 
+
+As a JSON-RPC call
+> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "abortrescan", "params": [] }' -H 'content-type: text/plain;' http://127.0.0.1:8332/
+
+
+## addmultisig
 
 * _kdb function definition_
 
@@ -220,42 +299,7 @@ Examples:
 
 * _bitcoin-cli supplementary info_
 
-addmultisigaddress nrequired ["key",...] ( "account" "address_type" )
-
-Add a nrequired-to-sign multisignature address to the wallet. Requires a new wallet backup.
-Each key is a Bitcoin address or hex-encoded public key.
-This functionality is only intended for use with non-watchonly addresses.
-See `importaddress` for watchonly p2sh address support.
-If 'account' is specified (DEPRECATED), assign address to that account.
-
-Arguments:
-1. nrequired                      (numeric, required) The number of required signatures out of the n keys or addresses.
-2. "keys"                         (string, required) A json array of bitcoin addresses or hex-encoded public keys
-     [
-       "address"                  (string) bitcoin address or hex-encoded public key
-       ...,
-     ]
-3. "account"                      (string, optional) DEPRECATED. An account to assign the addresses to.
-4. "address_type"                 (string, optional) The address type to use. Options are "legacy", "p2sh-segwit", and "bech32". Default is set by -addresstype.
-
-Result:
-{
-  "address":"multisigaddress",    (string) The value of the new multisig address.
-  "redeemScript":"script"         (string) The string value of the hex-encoded redemption script.
-}
-
-Result (DEPRECATED. To see this result in v0.16 instead, please start bitcoind with -deprecatedrpc=addmultisigaddress).
-        clients should transition to the new output api before upgrading to v0.17.
-"address"                         (string) A bitcoin address associated with the keys.
-
-Examples:
-
-Add a multisig address from 2 addresses
-> bitcoin-cli addmultisigaddress 2 "[\"16sSauSf5pF2UkUwvKGq4qjNRzBZYqgEL5\",\"171sgjn4YtPu27adkKGrdDwzRTxnRkBfKV\"]"
-
-As json rpc call
-> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "addmultisigaddress", "params": [2, "[\"16sSauSf5pF2UkUwvKGq4qjNRzBZYqgEL5\",\"171sgjn4YtPu27adkKGrdDwzRTxnRkBfKV\"]"] }' -H 'content-type: text/plain;' http://127.0.0.1:8332/
-
+help: unknown command: addmultisig
 
 ## addnode
 
@@ -356,8 +400,8 @@ The command will pay the additional fee by decreasing (or perhaps removing) its 
 If the change output is not big enough to cover the increased fee, the command will currently fail
 instead of adding new inputs to compensate. (A future implementation could improve this.)
 The command will fail if the wallet or mempool contains a transaction that spends one of T's outputs.
-By default, the new fee will be calculated automatically using estimatefee.
-The user can specify a confirmation target for estimatefee.
+By default, the new fee will be calculated automatically using estimatesmartfee.
+The user can specify a confirmation target for estimatesmartfee.
 Alternatively, the user can specify totalFee, or use RPC settxfee to set a higher fee rate.
 At a minimum, the new fee rate must be high enough to pay an additional new relay fee (incrementalfee
 returned by getnetworkinfo) to enter the node's mempool.
@@ -449,7 +493,7 @@ Examples:
 
 * _bitcoin-cli supplementary info_
 
-createrawtransaction [{"txid":"id","vout":n},...] {"address":amount,"data":"hex",...} ( locktime ) ( replaceable )
+createrawtransaction [{"txid":"id","vout":n},...] [{"address":amount},{"data":"hex"},...] ( locktime ) ( replaceable )
 
 Create a transaction spending the given inputs and creating new outputs.
 Outputs can be addresses or data.
@@ -461,18 +505,23 @@ Arguments:
 1. "inputs"                (array, required) A json array of json objects
      [
        {
-         "txid":"id",    (string, required) The transaction id
+         "txid":"id",      (string, required) The transaction id
          "vout":n,         (numeric, required) The output number
          "sequence":n      (numeric, optional) The sequence number
        } 
        ,...
      ]
-2. "outputs"               (object, required) a json object with outputs
+2. "outputs"               (array, required) a json array with outputs (key-value pairs)
+   [
     {
-      "address": x.xxx,    (numeric or string, required) The key is the bitcoin address, the numeric value (can be string) is the BTC amount
-      "data": "hex"      (string, required) The key is "data", the value is hex encoded data
-      ,...
+      "address": x.xxx,    (obj, optional) A key-value pair. The key (string) is the bitcoin address, the value (float or string) is the amount in BTC
+    },
+    {
+      "data": "hex"        (obj, optional) A key-value pair. The key must be "data", the value is hex encoded data
     }
+    ,...                     More key-value pairs of the above form. For compatibility reasons, a dictionary, which holds the key-value pairs directly, is also
+                             accepted as second parameter.
+   ]
 3. locktime                  (numeric, optional, default=0) Raw locktime. Non-0 value also locktime-activates inputs
 4. replaceable               (boolean, optional, default=false) Marks this transaction as BIP125 replaceable.
                              Allows this transaction to be replaced by a transaction with higher fees. If provided, it is an error if explicit sequence numbers are incompatible.
@@ -481,10 +530,10 @@ Result:
 "transaction"              (string) hex string of the transaction
 
 Examples:
-> bitcoin-cli createrawtransaction "[{\"txid\":\"myid\",\"vout\":0}]" "{\"address\":0.01}"
-> bitcoin-cli createrawtransaction "[{\"txid\":\"myid\",\"vout\":0}]" "{\"data\":\"00010203\"}"
-> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "createrawtransaction", "params": ["[{\"txid\":\"myid\",\"vout\":0}]", "{\"address\":0.01}"] }' -H 'content-type: text/plain;' http://127.0.0.1:8332/
-> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "createrawtransaction", "params": ["[{\"txid\":\"myid\",\"vout\":0}]", "{\"data\":\"00010203\"}"] }' -H 'content-type: text/plain;' http://127.0.0.1:8332/
+> bitcoin-cli createrawtransaction "[{\"txid\":\"myid\",\"vout\":0}]" "[{\"address\":0.01}]"
+> bitcoin-cli createrawtransaction "[{\"txid\":\"myid\",\"vout\":0}]" "[{\"data\":\"00010203\"}]"
+> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "createrawtransaction", "params": ["[{\"txid\":\"myid\",\"vout\":0}]", "[{\"address\":0.01}]"] }' -H 'content-type: text/plain;' http://127.0.0.1:8332/
+> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "createrawtransaction", "params": ["[{\"txid\":\"myid\",\"vout\":0}]", "[{\"data\":\"00010203\"}]"] }' -H 'content-type: text/plain;' http://127.0.0.1:8332/
 
 
 ## decoderawtransaction
@@ -523,6 +572,7 @@ Result:
   "hash" : "id",        (string) The transaction hash (differs from txid for witness transactions)
   "size" : n,             (numeric) The transaction size
   "vsize" : n,            (numeric) The virtual transaction size (differs from size for witness transactions)
+  "weight" : n,           (numeric) The transaction's weight (between vsize*4 - 3 and vsize*4)
   "version" : n,          (numeric) The version
   "locktime" : ttt,       (numeric) The lock time
   "vin" : [               (array of json objects)
@@ -778,6 +828,146 @@ As a json rpc call
 > curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "encryptwallet", "params": ["my pass phrase"] }' -H 'content-type: text/plain;' http://127.0.0.1:8332/
 
 
+## estimatesmartfee
+
+* _kdb function definition_
+
+```C++
+
+{[args]
+  requiredArgs:`conf_target;
+  optionalArgs:`estimate_mode;
+  input:parseArgs[args;requiredArgs;optionalArgs];
+  if[`error~input;:()];
+  body:.bitcoind.defaultPayload[];
+  body[`method]:"estimatesmartfee";
+  body[`params]:input;
+  .bitcoind.request[body]
+  }enlist
+
+```
+
+* _bitcoin-cli supplementary info_
+
+estimatesmartfee conf_target ("estimate_mode")
+
+Estimates the approximate fee per kilobyte needed for a transaction to begin
+confirmation within conf_target blocks if possible and return the number of blocks
+for which the estimate is valid. Uses virtual transaction size as defined
+in BIP 141 (witness data is discounted).
+
+Arguments:
+1. conf_target     (numeric) Confirmation target in blocks (1 - 1008)
+2. "estimate_mode" (string, optional, default=CONSERVATIVE) The fee estimate mode.
+                   Whether to return a more conservative estimate which also satisfies
+                   a longer history. A conservative estimate potentially returns a
+                   higher feerate and is more likely to be sufficient for the desired
+                   target, but is not as responsive to short term drops in the
+                   prevailing fee market.  Must be one of:
+       "UNSET" (defaults to CONSERVATIVE)
+       "ECONOMICAL"
+       "CONSERVATIVE"
+
+Result:
+{
+  "feerate" : x.x,     (numeric, optional) estimate fee rate in BTC/kB
+  "errors": [ str... ] (json array of strings, optional) Errors encountered during processing
+  "blocks" : n         (numeric) block number where estimate was found
+}
+
+The request target will be clamped between 2 and the highest target
+fee estimation is able to return based on how long it has been running.
+An error is returned if not enough transactions and blocks
+have been observed to make an estimate for any number of blocks.
+
+Example:
+> bitcoin-cli estimatesmartfee 6
+
+
+## fundrawtransaction
+
+* _kdb function definition_
+
+```C++
+
+{[args]
+  requiredArgs:`hexstring;
+  optionalArgs:`options`iswitness;
+  input:parseArgs[args;requiredArgs;optionalArgs];
+  if[`error~input;:()];
+  body:.bitcoind.defaultPayload[];
+  body[`method]:"fundrawtransaction";
+  body[`params]:input;
+  .bitcoind.request[body]
+  }enlist
+
+```
+
+* _bitcoin-cli supplementary info_
+
+fundrawtransaction "hexstring" ( options iswitness )
+
+Add inputs to a transaction until it has enough in value to meet its out value.
+This will not modify existing inputs, and will add at most one change output to the outputs.
+No existing outputs will be modified unless "subtractFeeFromOutputs" is specified.
+Note that inputs which were signed may need to be resigned after completion since in/outputs have been added.
+The inputs added will not be signed, use signrawtransaction for that.
+Note that all existing inputs must have their previous output transaction be in the wallet.
+Note that all inputs selected must be of standard form and P2SH scripts must be
+in the wallet using importaddress or addmultisigaddress (to calculate fees).
+You can see whether this is the case by checking the "solvable" field in the listunspent output.
+Only pay-to-pubkey, multisig, and P2SH versions thereof are currently supported for watch-only
+
+Arguments:
+1. "hexstring"           (string, required) The hex string of the raw transaction
+2. options                 (object, optional)
+   {
+     "changeAddress"          (string, optional, default pool address) The bitcoin address to receive the change
+     "changePosition"         (numeric, optional, default random) The index of the change output
+     "change_type"            (string, optional) The output type to use. Only valid if changeAddress is not specified. Options are "legacy", "p2sh-segwit", and "bech32". Default is set by -changetype.
+     "includeWatching"        (boolean, optional, default false) Also select inputs which are watch only
+     "lockUnspents"           (boolean, optional, default false) Lock selected unspent outputs
+     "feeRate"                (numeric, optional, default not set: makes wallet determine the fee) Set a specific fee rate in BTC/kB
+     "subtractFeeFromOutputs" (array, optional) A json array of integers.
+                              The fee will be equally deducted from the amount of each specified output.
+                              The outputs are specified by their zero-based index, before any change output is added.
+                              Those recipients will receive less bitcoins than you enter in their corresponding amount field.
+                              If no outputs are specified here, the sender pays the fee.
+                                  [vout_index,...]
+     "replaceable"            (boolean, optional) Marks this transaction as BIP125 replaceable.
+                              Allows this transaction to be replaced by a transaction with higher fees
+     "conf_target"            (numeric, optional) Confirmation target (in blocks)
+     "estimate_mode"          (string, optional, default=UNSET) The fee estimate mode, must be one of:
+         "UNSET"
+         "ECONOMICAL"
+         "CONSERVATIVE"
+   }
+                         for backward compatibility: passing in a true instead of an object will result in {"includeWatching":true}
+3. iswitness               (boolean, optional) Whether the transaction hex is a serialized witness transaction 
+                              If iswitness is not present, heuristic tests will be used in decoding
+
+Result:
+{
+  "hex":       "value", (string)  The resulting raw transaction (hex-encoded string)
+  "fee":       n,         (numeric) Fee in BTC the resulting transaction pays
+  "changepos": n          (numeric) The position of the added change output, or -1
+}
+
+Examples:
+
+Create a transaction with no inputs
+> bitcoin-cli createrawtransaction "[]" "{\"myaddress\":0.01}"
+
+Add sufficient unsigned inputs to meet the output value
+> bitcoin-cli fundrawtransaction "rawtransactionhex"
+
+Sign the transaction
+> bitcoin-cli signrawtransaction "fundedtransactionhex"
+
+Send the transaction
+> bitcoin-cli sendrawtransaction "signedtransactionhex"
+
+
 ## getaccount
 
 * _kdb function definition_
@@ -799,20 +989,7 @@ As a json rpc call
 
 * _bitcoin-cli supplementary info_
 
-getaccount "address"
-
-DEPRECATED. Returns the account associated with the given address.
-
-Arguments:
-1. "address"         (string, required) The bitcoin address for account lookup.
-
-Result:
-"accountname"        (string) the account address
-
-Examples:
-> bitcoin-cli getaccount "1D1ZrZNe3JUo7ZycKEYQQiQAWd9y54F4XX"
-> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "getaccount", "params": ["1D1ZrZNe3JUo7ZycKEYQQiQAWd9y54F4XX"] }' -H 'content-type: text/plain;' http://127.0.0.1:8332/
-
+getaccount (Deprecated, will be removed in V0.18. To use this command, start bitcoind with -deprecatedrpc=accounts)
 
 ## getaddednodeinfo
 
@@ -884,22 +1061,76 @@ Examples:
 
 * _bitcoin-cli supplementary info_
 
-getaddressesbyaccount "account"
+getaddressbyaccount (Deprecated, will be removed in V0.18. To use this command, start bitcoind with -deprecatedrpc=accounts)
 
-DEPRECATED. Returns the list of addresses for the given account.
+## getaddressinfo
+
+* _kdb function definition_
+
+```C++
+
+{[args]
+  requiredArgs:`address;
+  optionalArgs:();
+  input:parseArgs[args;requiredArgs;optionalArgs];
+  if[`error~input;:()];
+  body:.bitcoind.defaultPayload[];
+  body[`method]:"getaddressinfo";
+  body[`params]:input;
+  .bitcoind.request[body]
+  }enlist
+
+```
+
+* _bitcoin-cli supplementary info_
+
+getaddressinfo "address"
+
+Return information about the given bitcoin address. Some information requires the address
+to be in the wallet.
 
 Arguments:
-1. "account"        (string, required) The account name.
+1. "address"                    (string, required) The bitcoin address to get the information of.
 
 Result:
-[                     (json array of string)
-  "address"         (string) a bitcoin address associated with the given account
-  ,...
-]
+{
+  "address" : "address",        (string) The bitcoin address validated
+  "scriptPubKey" : "hex",       (string) The hex encoded scriptPubKey generated by the address
+  "ismine" : true|false,        (boolean) If the address is yours or not
+  "iswatchonly" : true|false,   (boolean) If the address is watchonly
+  "isscript" : true|false,      (boolean) If the key is a script
+  "iswitness" : true|false,     (boolean) If the address is a witness address
+  "witness_version" : version   (numeric, optional) The version number of the witness program
+  "witness_program" : "hex"     (string, optional) The hex value of the witness program
+  "script" : "type"             (string, optional) The output script type. Only if "isscript" is true and the redeemscript is known. Possible types: nonstandard, pubkey, pubkeyhash, scripthash, multisig, nulldata, witness_v0_keyhash, witness_v0_scripthash, witness_unknown
+  "hex" : "hex",                (string, optional) The redeemscript for the p2sh address
+  "pubkeys"                     (string, optional) Array of pubkeys associated with the known redeemscript (only if "script" is "multisig")
+    [
+      "pubkey"
+      ,...
+    ]
+  "sigsrequired" : xxxxx        (numeric, optional) Number of signatures required to spend multisig output (only if "script" is "multisig")
+  "pubkey" : "publickeyhex",    (string, optional) The hex value of the raw public key, for single-key addresses (possibly embedded in P2SH or P2WSH)
+  "embedded" : {...},           (object, optional) Information about the address embedded in P2SH or P2WSH, if relevant and known. It includes all getaddressinfo output fields for the embedded address, excluding metadata ("timestamp", "hdkeypath", "hdseedid") and relation to the wallet ("ismine", "iswatchonly", "account").
+  "iscompressed" : true|false,  (boolean) If the address is compressed
+  "label" :  "label"         (string) The label associated with the address, "" is the default account
+  "account" : "account"         (string) DEPRECATED. This field will be removed in V0.18. To see this deprecated field, start bitcoind with -deprecatedrpc=accounts. The account associated with the address, "" is the default account
+  "timestamp" : timestamp,      (number, optional) The creation time of the key if available in seconds since epoch (Jan 1 1970 GMT)
+  "hdkeypath" : "keypath"       (string, optional) The HD keypath if the key is HD and available
+  "hdseedid" : "<hash160>"      (string, optional) The Hash160 of the HD seed
+  "hdmasterkeyid" : "<hash160>" (string, optional) alias for hdseedid maintained for backwards compatibility. Will be removed in V0.18.
+  "labels"                      (object) Array of labels associated with the address.
+    [
+      { (json object of label data)
+        "name": "labelname" (string) The label
+        "purpose": "string" (string) Purpose of address ("send" for sending address, "receive" for receiving address)
+      },...
+    ]
+}
 
 Examples:
-> bitcoin-cli getaddressesbyaccount "tabby"
-> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "getaddressesbyaccount", "params": ["tabby"] }' -H 'content-type: text/plain;' http://127.0.0.1:8332/
+> bitcoin-cli getaddressinfo "1PSSGeFHDnKNxiEyFrD1wcEaHr9hrQDDWc"
+> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "getaddressinfo", "params": ["1PSSGeFHDnKNxiEyFrD1wcEaHr9hrQDDWc"] }' -H 'content-type: text/plain;' http://127.0.0.1:8332/
 
 
 ## getbalance
@@ -923,29 +1154,15 @@ Examples:
 
 * _bitcoin-cli supplementary info_
 
-getbalance ( "account" minconf include_watchonly )
+getbalance ( "(dummy)" minconf include_watchonly )
 
-If account is not specified, returns the server's total available balance.
+Returns the total available balance.
 The available balance is what the wallet considers currently spendable, and is
 thus affected by options which limit spendability such as -spendzeroconfchange.
-If account is specified (DEPRECATED), returns the balance in the account.
-Note that the account "" is not the same as leaving the parameter out.
-The server total may be different to the balance in the default "" account.
 
 Arguments:
-1. "account"         (string, optional) DEPRECATED. The account string may be given as a
-                     specific account name to find the balance associated with wallet keys in
-                     a named account, or as the empty string ("") to find the balance
-                     associated with wallet keys not in any named account, or as "*" to find
-                     the balance associated with all wallet keys regardless of account.
-                     When this option is specified, it calculates the balance in a different
-                     way than when it is not specified, and which can count spends twice when
-                     there are conflicting pending transactions (such as those created by
-                     the bumpfee command), temporarily resulting in low or even negative
-                     balances. In general, account balance calculation is not considered
-                     reliable and has resulted in confusing outcomes, so it is recommended to
-                     avoid passing this argument.
-2. minconf           (numeric, optional, default=1) Only include transactions confirmed at least this many times.
+1. (dummy)           (string, optional) Remains for backward compatibility. Must be excluded or set to "*".
+2. minconf           (numeric, optional, default=0) Only include transactions confirmed at least this many times.
 3. include_watchonly (bool, optional, default=false) Also include balance in watch-only addresses (see 'importaddress')
 
 Result:
@@ -1337,7 +1554,6 @@ Result:
          "fee": n,                    (numeric) difference in value between transaction inputs and outputs (in satoshis); for coinbase transactions, this is a negative Number of the total collected block fees (ie, not including the block subsidy); if key is not present, fee is unknown and clients MUST NOT assume there isn't one
          "sigops" : n,                (numeric) total SigOps cost, as counted for purposes of block limits; if key is not present, sigop cost is unknown and clients MUST NOT assume it is zero
          "weight" : n,                (numeric) total transaction weight, as counted for purposes of block limits
-         "required" : true|false      (boolean) if provided and true, this transaction must be in the final block
       }
       ,...
   ],
@@ -1448,12 +1664,13 @@ Arguments:
 
 Result:
 {
-  "time": xxxxx,                (numeric) The timestamp for the final block in the window in UNIX format.
-  "txcount": xxxxx,             (numeric) The total number of transactions in the chain up to that point.
-  "window_block_count": xxxxx,  (numeric) Size of the window in number of blocks.
-  "window_tx_count": xxxxx,     (numeric) The number of transactions in the window. Only returned if "window_block_count" is > 0.
-  "window_interval": xxxxx,     (numeric) The elapsed time in the window in seconds. Only returned if "window_block_count" is > 0.
-  "txrate": x.xx,               (numeric) The average rate of transactions per second in the window. Only returned if "window_interval" is > 0.
+  "time": xxxxx,                         (numeric) The timestamp for the final block in the window in UNIX format.
+  "txcount": xxxxx,                      (numeric) The total number of transactions in the chain up to that point.
+  "window_final_block_hash": "...",      (string) The hash of the final block in the window.
+  "window_block_count": xxxxx,           (numeric) Size of the window in number of blocks.
+  "window_tx_count": xxxxx,              (numeric) The number of transactions in the window. Only returned if "window_block_count" is > 0.
+  "window_interval": xxxxx,              (numeric) The elapsed time in the window in seconds. Only returned if "window_block_count" is > 0.
+  "txrate": x.xx,                        (numeric) The average rate of transactions per second in the window. Only returned if "window_interval" is > 0.
 }
 
 Examples:
@@ -1614,19 +1831,28 @@ Result (for verbose=true):
 {                           (json object)
   "transactionid" : {       (json object)
     "size" : n,             (numeric) virtual transaction size as defined in BIP 141. This is different from actual serialized size for witness transactions as witness data is discounted.
-    "fee" : n,              (numeric) transaction fee in BTC
-    "modifiedfee" : n,      (numeric) transaction fee with fee deltas used for mining priority
+    "fee" : n,              (numeric) transaction fee in BTC (DEPRECATED)
+    "modifiedfee" : n,      (numeric) transaction fee with fee deltas used for mining priority (DEPRECATED)
     "time" : n,             (numeric) local time transaction entered pool in seconds since 1 Jan 1970 GMT
     "height" : n,           (numeric) block height when transaction entered pool
     "descendantcount" : n,  (numeric) number of in-mempool descendant transactions (including this one)
     "descendantsize" : n,   (numeric) virtual transaction size of in-mempool descendants (including this one)
-    "descendantfees" : n,   (numeric) modified fees (see above) of in-mempool descendants (including this one)
+    "descendantfees" : n,   (numeric) modified fees (see above) of in-mempool descendants (including this one) (DEPRECATED)
     "ancestorcount" : n,    (numeric) number of in-mempool ancestor transactions (including this one)
     "ancestorsize" : n,     (numeric) virtual transaction size of in-mempool ancestors (including this one)
-    "ancestorfees" : n,     (numeric) modified fees (see above) of in-mempool ancestors (including this one)
+    "ancestorfees" : n,     (numeric) modified fees (see above) of in-mempool ancestors (including this one) (DEPRECATED)
     "wtxid" : hash,         (string) hash of serialized transaction, including witness data
+    "fees" : {
+        "base" : n,         (numeric) transaction fee in BTC
+        "modified" : n,     (numeric) transaction fee with fee deltas used for mining priority in BTC
+        "ancestor" : n,     (numeric) modified fees (see above) of in-mempool ancestors (including this one) in BTC
+        "descendant" : n,   (numeric) modified fees (see above) of in-mempool descendants (including this one) in BTC
+    }
     "depends" : [           (array) unconfirmed transactions used as inputs for this transaction
         "transactionid",    (string) parent transaction id
+       ... ]
+    "spentby" : [           (array) unconfirmed transactions spending outputs from this transaction
+        "transactionid",    (string) child transaction id
        ... ]
   }, ...
 }
@@ -1675,19 +1901,28 @@ Result (for verbose=true):
 {                           (json object)
   "transactionid" : {       (json object)
     "size" : n,             (numeric) virtual transaction size as defined in BIP 141. This is different from actual serialized size for witness transactions as witness data is discounted.
-    "fee" : n,              (numeric) transaction fee in BTC
-    "modifiedfee" : n,      (numeric) transaction fee with fee deltas used for mining priority
+    "fee" : n,              (numeric) transaction fee in BTC (DEPRECATED)
+    "modifiedfee" : n,      (numeric) transaction fee with fee deltas used for mining priority (DEPRECATED)
     "time" : n,             (numeric) local time transaction entered pool in seconds since 1 Jan 1970 GMT
     "height" : n,           (numeric) block height when transaction entered pool
     "descendantcount" : n,  (numeric) number of in-mempool descendant transactions (including this one)
     "descendantsize" : n,   (numeric) virtual transaction size of in-mempool descendants (including this one)
-    "descendantfees" : n,   (numeric) modified fees (see above) of in-mempool descendants (including this one)
+    "descendantfees" : n,   (numeric) modified fees (see above) of in-mempool descendants (including this one) (DEPRECATED)
     "ancestorcount" : n,    (numeric) number of in-mempool ancestor transactions (including this one)
     "ancestorsize" : n,     (numeric) virtual transaction size of in-mempool ancestors (including this one)
-    "ancestorfees" : n,     (numeric) modified fees (see above) of in-mempool ancestors (including this one)
+    "ancestorfees" : n,     (numeric) modified fees (see above) of in-mempool ancestors (including this one) (DEPRECATED)
     "wtxid" : hash,         (string) hash of serialized transaction, including witness data
+    "fees" : {
+        "base" : n,         (numeric) transaction fee in BTC
+        "modified" : n,     (numeric) transaction fee with fee deltas used for mining priority in BTC
+        "ancestor" : n,     (numeric) modified fees (see above) of in-mempool ancestors (including this one) in BTC
+        "descendant" : n,   (numeric) modified fees (see above) of in-mempool descendants (including this one) in BTC
+    }
     "depends" : [           (array) unconfirmed transactions used as inputs for this transaction
         "transactionid",    (string) parent transaction id
+       ... ]
+    "spentby" : [           (array) unconfirmed transactions spending outputs from this transaction
+        "transactionid",    (string) child transaction id
        ... ]
   }, ...
 }
@@ -1728,19 +1963,28 @@ Arguments:
 Result:
 {                           (json object)
     "size" : n,             (numeric) virtual transaction size as defined in BIP 141. This is different from actual serialized size for witness transactions as witness data is discounted.
-    "fee" : n,              (numeric) transaction fee in BTC
-    "modifiedfee" : n,      (numeric) transaction fee with fee deltas used for mining priority
+    "fee" : n,              (numeric) transaction fee in BTC (DEPRECATED)
+    "modifiedfee" : n,      (numeric) transaction fee with fee deltas used for mining priority (DEPRECATED)
     "time" : n,             (numeric) local time transaction entered pool in seconds since 1 Jan 1970 GMT
     "height" : n,           (numeric) block height when transaction entered pool
     "descendantcount" : n,  (numeric) number of in-mempool descendant transactions (including this one)
     "descendantsize" : n,   (numeric) virtual transaction size of in-mempool descendants (including this one)
-    "descendantfees" : n,   (numeric) modified fees (see above) of in-mempool descendants (including this one)
+    "descendantfees" : n,   (numeric) modified fees (see above) of in-mempool descendants (including this one) (DEPRECATED)
     "ancestorcount" : n,    (numeric) number of in-mempool ancestor transactions (including this one)
     "ancestorsize" : n,     (numeric) virtual transaction size of in-mempool ancestors (including this one)
-    "ancestorfees" : n,     (numeric) modified fees (see above) of in-mempool ancestors (including this one)
+    "ancestorfees" : n,     (numeric) modified fees (see above) of in-mempool ancestors (including this one) (DEPRECATED)
     "wtxid" : hash,         (string) hash of serialized transaction, including witness data
+    "fees" : {
+        "base" : n,         (numeric) transaction fee in BTC
+        "modified" : n,     (numeric) transaction fee with fee deltas used for mining priority in BTC
+        "ancestor" : n,     (numeric) modified fees (see above) of in-mempool ancestors (including this one) in BTC
+        "descendant" : n,   (numeric) modified fees (see above) of in-mempool descendants (including this one) in BTC
+    }
     "depends" : [           (array) unconfirmed transactions used as inputs for this transaction
         "transactionid",    (string) parent transaction id
+       ... ]
+    "spentby" : [           (array) unconfirmed transactions spending outputs from this transaction
+        "transactionid",    (string) child transaction id
        ... ]
 }
 
@@ -1787,6 +2031,47 @@ Result:
 Examples:
 > bitcoin-cli getmempoolinfo 
 > curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "getmempoolinfo", "params": [] }' -H 'content-type: text/plain;' http://127.0.0.1:8332/
+
+
+## getmininginfo
+
+* _kdb function definition_
+
+```C++
+
+{[args]
+  requiredArgs:();
+  optionalArgs:();
+  input:parseArgs[args;requiredArgs;optionalArgs];
+  if[`error~input;:()];
+  body:.bitcoind.defaultPayload[];
+  body[`method]:"getmininginfo";
+  body[`params]:input;
+  .bitcoind.request[body]
+  }enlist
+
+```
+
+* _bitcoin-cli supplementary info_
+
+getmininginfo
+
+Returns a json object containing mining-related information.
+Result:
+{
+  "blocks": nnn,             (numeric) The current block
+  "currentblockweight": nnn, (numeric) The last block weight
+  "currentblocktx": nnn,     (numeric) The last block transaction
+  "difficulty": xxx.xxxxx    (numeric) The current difficulty
+  "networkhashps": nnn,      (numeric) The network hashes per second
+  "pooledtx": n              (numeric) The size of the mempool
+  "chain": "xxxx",           (string) current network name as defined in BIP70 (main, test, regtest)
+  "warnings": "..."          (string) any network and blockchain warnings
+}
+
+Examples:
+> bitcoin-cli getmininginfo 
+> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "getmininginfo", "params": [] }' -H 'content-type: text/plain;' http://127.0.0.1:8332/
 
 
 ## getnettotals
@@ -1958,14 +2243,14 @@ Examples:
 
 * _bitcoin-cli supplementary info_
 
-getnewaddress ( "account" "address_type" )
+getnewaddress ( "label" "address_type" )
 
 Returns a new Bitcoin address for receiving payments.
-If 'account' is specified (DEPRECATED), it is added to the address book 
-so payments received with the address will be credited to 'account'.
+If 'label' is specified, it is added to the address book 
+so payments received with the address will be associated with 'label'.
 
 Arguments:
-1. "account"        (string, optional) DEPRECATED. The account name for the address to be linked to. If not provided, the default account "" is used. It can also be set to the empty string "" to represent the default account. The account does not need to exist, it will be created if there is no account by the given name.
+1. "label"          (string, optional) The label name for the address to be linked to. If not provided, the default label "" is used. It can also be set to the empty string "" to represent the default label. The label does not need to exist, it will be created if there is no label by the given name.
 2. "address_type"   (string, optional) The address type to use. Options are "legacy", "p2sh-segwit", and "bech32". Default is set by -addresstype.
 
 Result:
@@ -2126,19 +2411,28 @@ Result: (for verbose = true):
 {                           (json object)
   "transactionid" : {       (json object)
     "size" : n,             (numeric) virtual transaction size as defined in BIP 141. This is different from actual serialized size for witness transactions as witness data is discounted.
-    "fee" : n,              (numeric) transaction fee in BTC
-    "modifiedfee" : n,      (numeric) transaction fee with fee deltas used for mining priority
+    "fee" : n,              (numeric) transaction fee in BTC (DEPRECATED)
+    "modifiedfee" : n,      (numeric) transaction fee with fee deltas used for mining priority (DEPRECATED)
     "time" : n,             (numeric) local time transaction entered pool in seconds since 1 Jan 1970 GMT
     "height" : n,           (numeric) block height when transaction entered pool
     "descendantcount" : n,  (numeric) number of in-mempool descendant transactions (including this one)
     "descendantsize" : n,   (numeric) virtual transaction size of in-mempool descendants (including this one)
-    "descendantfees" : n,   (numeric) modified fees (see above) of in-mempool descendants (including this one)
+    "descendantfees" : n,   (numeric) modified fees (see above) of in-mempool descendants (including this one) (DEPRECATED)
     "ancestorcount" : n,    (numeric) number of in-mempool ancestor transactions (including this one)
     "ancestorsize" : n,     (numeric) virtual transaction size of in-mempool ancestors (including this one)
-    "ancestorfees" : n,     (numeric) modified fees (see above) of in-mempool ancestors (including this one)
+    "ancestorfees" : n,     (numeric) modified fees (see above) of in-mempool ancestors (including this one) (DEPRECATED)
     "wtxid" : hash,         (string) hash of serialized transaction, including witness data
+    "fees" : {
+        "base" : n,         (numeric) transaction fee in BTC
+        "modified" : n,     (numeric) transaction fee with fee deltas used for mining priority in BTC
+        "ancestor" : n,     (numeric) modified fees (see above) of in-mempool ancestors (including this one) in BTC
+        "descendant" : n,   (numeric) modified fees (see above) of in-mempool descendants (including this one) in BTC
+    }
     "depends" : [           (array) unconfirmed transactions used as inputs for this transaction
         "transactionid",    (string) parent transaction id
+       ... ]
+    "spentby" : [           (array) unconfirmed transactions spending outputs from this transaction
+        "transactionid",    (string) child transaction id
        ... ]
   }, ...
 }
@@ -2199,6 +2493,7 @@ Result (if verbose is set to true):
   "hash" : "id",        (string) The transaction hash (differs from txid for witness transactions)
   "size" : n,             (numeric) The serialized transaction size
   "vsize" : n,            (numeric) The virtual transaction size (differs from size for witness transactions)
+  "weight" : n,           (numeric) The transaction's weight (between vsize*4-3 and vsize*4)
   "version" : n,          (numeric) The version
   "locktime" : ttt,       (numeric) The lock time
   "vin" : [               (array of json objects)
@@ -2266,31 +2561,7 @@ Examples:
 
 * _bitcoin-cli supplementary info_
 
-getreceivedbyaccount "account" ( minconf )
-
-DEPRECATED. Returns the total amount received by addresses with <account> in transactions with at least [minconf] confirmations.
-
-Arguments:
-1. "account"      (string, required) The selected account, may be the default account using "".
-2. minconf          (numeric, optional, default=1) Only include transactions confirmed at least this many times.
-
-Result:
-amount              (numeric) The total amount in BTC received for this account.
-
-Examples:
-
-Amount received by the default account with at least 1 confirmation
-> bitcoin-cli getreceivedbyaccount ""
-
-Amount received at the tabby account including unconfirmed amounts with zero confirmations
-> bitcoin-cli getreceivedbyaccount "tabby" 0
-
-The amount with at least 6 confirmations
-> bitcoin-cli getreceivedbyaccount "tabby" 6
-
-As a json rpc call
-> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "getreceivedbyaccount", "params": ["tabby", 6] }' -H 'content-type: text/plain;' http://127.0.0.1:8332/
-
+getreceivedbyaccount (Deprecated, will be removed in V0.18. To use this command, start bitcoind with -deprecatedrpc=accounts)
 
 ## getreceivedbyaddress
 
@@ -2384,7 +2655,7 @@ Result:
                                                    may be unknown for unconfirmed transactions not in the mempool
   "details" : [
     {
-      "account" : "accountname",      (string) DEPRECATED. The account name involved in the transaction, can be "" for the default account.
+      "account" : "accountname",      (string) DEPRECATED. This field will be removed in a V0.18. To see this deprecated field, start bitcoind with -deprecatedrpc=accounts. The account name involved in the transaction, can be "" for the default account.
       "address" : "address",          (string) The bitcoin address involved in the transaction
       "category" : "send|receive",    (string) The category, either 'send' or 'receive'
       "amount" : x.xxx,                 (numeric) The amount in BTC
@@ -2602,23 +2873,64 @@ Returns an object containing various wallet state info.
 
 Result:
 {
-  "walletname": xxxxx,             (string) the wallet name
-  "walletversion": xxxxx,          (numeric) the wallet version
-  "balance": xxxxxxx,              (numeric) the total confirmed balance of the wallet in BTC
-  "unconfirmed_balance": xxx,      (numeric) the total unconfirmed balance of the wallet in BTC
-  "immature_balance": xxxxxx,      (numeric) the total immature balance of the wallet in BTC
-  "txcount": xxxxxxx,              (numeric) the total number of transactions in the wallet
-  "keypoololdest": xxxxxx,         (numeric) the timestamp (seconds since Unix epoch) of the oldest pre-generated key in the key pool
-  "keypoolsize": xxxx,             (numeric) how many new keys are pre-generated (only counts external keys)
-  "keypoolsize_hd_internal": xxxx, (numeric) how many new keys are pre-generated for internal use (used for change outputs, only appears if the wallet is using this feature, otherwise external keys are used)
-  "unlocked_until": ttt,           (numeric) the timestamp in seconds since epoch (midnight Jan 1 1970 GMT) that the wallet is unlocked for transfers, or 0 if the wallet is locked
-  "paytxfee": x.xxxx,              (numeric) the transaction fee configuration, set in BTC/kB
-  "hdmasterkeyid": "<hash160>"     (string, optional) the Hash160 of the HD master pubkey (only present when HD is enabled)
+  "walletname": xxxxx,               (string) the wallet name
+  "walletversion": xxxxx,            (numeric) the wallet version
+  "balance": xxxxxxx,                (numeric) the total confirmed balance of the wallet in BTC
+  "unconfirmed_balance": xxx,        (numeric) the total unconfirmed balance of the wallet in BTC
+  "immature_balance": xxxxxx,        (numeric) the total immature balance of the wallet in BTC
+  "txcount": xxxxxxx,                (numeric) the total number of transactions in the wallet
+  "keypoololdest": xxxxxx,           (numeric) the timestamp (seconds since Unix epoch) of the oldest pre-generated key in the key pool
+  "keypoolsize": xxxx,               (numeric) how many new keys are pre-generated (only counts external keys)
+  "keypoolsize_hd_internal": xxxx,   (numeric) how many new keys are pre-generated for internal use (used for change outputs, only appears if the wallet is using this feature, otherwise external keys are used)
+  "unlocked_until": ttt,             (numeric) the timestamp in seconds since epoch (midnight Jan 1 1970 GMT) that the wallet is unlocked for transfers, or 0 if the wallet is locked
+  "paytxfee": x.xxxx,                (numeric) the transaction fee configuration, set in BTC/kB
+  "hdseedid": "<hash160>"            (string, optional) the Hash160 of the HD seed (only present when HD is enabled)
+  "hdmasterkeyid": "<hash160>"       (string, optional) alias for hdseedid retained for backwards-compatibility. Will be removed in V0.18.
+  "private_keys_enabled": true|false (boolean) false if privatekeys are disabled for this wallet (enforced watch-only wallet)
 }
 
 Examples:
 > bitcoin-cli getwalletinfo 
 > curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "getwalletinfo", "params": [] }' -H 'content-type: text/plain;' http://127.0.0.1:8332/
+
+
+## getzmqnotifications
+
+* _kdb function definition_
+
+```C++
+
+{[args]
+  requiredArgs:();
+  optionalArgs:();
+  input:parseArgs[args;requiredArgs;optionalArgs];
+  if[`error~input;:()];
+  body:.bitcoind.defaultPayload[];
+  body[`method]:"getzmqnotifications";
+  body[`params]:input;
+  .bitcoind.request[body]
+  }enlist
+
+```
+
+* _bitcoin-cli supplementary info_
+
+getzmqnotifications
+
+Returns information about the active ZeroMQ notifications.
+
+Result:
+[
+  {                        (json object)
+    "type": "pubhashtx",   (string) Type of notification
+    "address": "..."       (string) Address of the publisher
+  },
+  ...
+]
+
+Examples:
+> bitcoin-cli getzmqnotifications 
+> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "getzmqnotifications", "params": [] }' -H 'content-type: text/plain;' http://127.0.0.1:8332/
 
 
 ## help
@@ -2676,15 +2988,15 @@ Result:
 
 importaddress "address" ( "label" rescan p2sh )
 
-Adds a script (in hex) or address that can be watched as if it were in your wallet but cannot be used to spend. Requires a new wallet backup.
+Adds an address or script (in hex) that can be watched as if it were in your wallet but cannot be used to spend. Requires a new wallet backup.
 
 Arguments:
-1. "script"           (string, required) The hex-encoded script (or address)
+1. "address"          (string, required) The Bitcoin address (or hex-encoded script)
 2. "label"            (string, optional, default="") An optional label
 3. rescan               (boolean, optional, default=true) Rescan the wallet for transactions
 4. p2sh                 (boolean, optional, default=false) Add the P2SH version of the script as well
 
-Note: This call can take minutes to complete if rescan is true, during that time, other rpc calls
+Note: This call can take over an hour to complete if rescan is true, during that time, other rpc calls
 may report that the imported address exists but related transactions are still missing, leading to temporarily incorrect/bogus balances and unspent outputs until rescan completes.
 If you have the full public key, you should call importpubkey instead of this.
 
@@ -2693,14 +3005,14 @@ as change, and not show up in many RPCs.
 
 Examples:
 
-Import a script with rescan
-> bitcoin-cli importaddress "myscript"
+Import an address with rescan
+> bitcoin-cli importaddress "myaddress"
 
 Import using a label without rescan
-> bitcoin-cli importaddress "myscript" "testing" false
+> bitcoin-cli importaddress "myaddress" "testing" false
 
 As a JSON-RPC call
-> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "importaddress", "params": ["myscript", "testing", false] }' -H 'content-type: text/plain;' http://127.0.0.1:8332/
+> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "importaddress", "params": ["myaddress", "testing", false] }' -H 'content-type: text/plain;' http://127.0.0.1:8332/
 
 
 ## importpubkey
@@ -2733,7 +3045,7 @@ Arguments:
 2. "label"            (string, optional, default="") An optional label
 3. rescan               (boolean, optional, default=true) Rescan the wallet for transactions
 
-Note: This call can take minutes to complete if rescan is true, during that time, other rpc calls
+Note: This call can take over an hour to complete if rescan is true, during that time, other rpc calls
 may report that the imported pubkey exists but related transactions are still missing, leading to temporarily incorrect/bogus balances and unspent outputs until rescan completes.
 
 Examples:
@@ -2772,13 +3084,14 @@ As a JSON-RPC call
 importprivkey "privkey" ( "label" ) ( rescan )
 
 Adds a private key (as returned by dumpprivkey) to your wallet. Requires a new wallet backup.
+Hint: use importmulti to import more than one private key.
 
 Arguments:
 1. "privkey"          (string, required) The private key (see dumpprivkey)
 2. "label"            (string, optional, default="") An optional label
 3. rescan               (boolean, optional, default=true) Rescan the wallet for transactions
 
-Note: This call can take minutes to complete if rescan is true, during that time, other rpc calls
+Note: This call can take over an hour to complete if rescan is true, during that time, other rpc calls
 may report that the imported key exists but related transactions are still missing, leading to temporarily incorrect/bogus balances and unspent outputs until rescan completes.
 
 Examples:
@@ -2860,34 +3173,7 @@ Import using the json rpc call
 
 * _bitcoin-cli supplementary info_
 
-listaccounts ( minconf include_watchonly)
-
-DEPRECATED. Returns Object that has account names as keys, account balances as values.
-
-Arguments:
-1. minconf             (numeric, optional, default=1) Only include transactions with at least this many confirmations
-2. include_watchonly   (bool, optional, default=false) Include balances in watch-only addresses (see 'importaddress')
-
-Result:
-{                      (json object where keys are account names, and values are numeric balances
-  "account": x.xxx,  (numeric) The property name is the account name, and the value is the total balance for the account.
-  ...
-}
-
-Examples:
-
-List account balances where there at least 1 confirmation
-> bitcoin-cli listaccounts 
-
-List account balances including zero confirmation transactions
-> bitcoin-cli listaccounts 0
-
-List account balances for 6 or more confirmations
-> bitcoin-cli listaccounts 6
-
-As json rpc call
-> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "listaccounts", "params": [6] }' -H 'content-type: text/plain;' http://127.0.0.1:8332/
-
+listaccounts (Deprecated, will be removed in V0.18. To use this command, start bitcoind with -deprecatedrpc=accounts)
 
 ## listaddressgroupings
 
@@ -2922,7 +3208,7 @@ Result:
     [
       "address",            (string) The bitcoin address
       amount,                 (numeric) The amount in BTC
-      "account"             (string, optional) DEPRECATED. The account
+      "label"               (string, optional) The label
     ]
     ,...
   ]
@@ -2964,6 +3250,59 @@ Examples:
 > curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "listbanned", "params": [] }' -H 'content-type: text/plain;' http://127.0.0.1:8332/
 
 
+## listlockunspent
+
+* _kdb function definition_
+
+```C++
+
+{[args]
+  requiredArgs:();
+  optionalArgs:();
+  input:parseArgs[args;requiredArgs;optionalArgs];
+  if[`error~input;:()];
+  body:.bitcoind.defaultPayload[];
+  body[`method]:"listlockunspent";
+  body[`params]:input;
+  .bitcoind.request[body]
+  }enlist
+
+```
+
+* _bitcoin-cli supplementary info_
+
+listlockunspent
+
+Returns list of temporarily unspendable outputs.
+See the lockunspent call to lock and unlock transactions for spending.
+
+Result:
+[
+  {
+    "txid" : "transactionid",     (string) The transaction id locked
+    "vout" : n                      (numeric) The vout value
+  }
+  ,...
+]
+
+Examples:
+
+List the unspent transactions
+> bitcoin-cli listunspent 
+
+Lock an unspent transaction
+> bitcoin-cli lockunspent false "[{\"txid\":\"a08e6907dbbd3d809776dbfc5d82e371b764ed838b5655e72f463568df1aadf0\",\"vout\":1}]"
+
+List the locked transactions
+> bitcoin-cli listlockunspent 
+
+Unlock the transaction again
+> bitcoin-cli lockunspent true "[{\"txid\":\"a08e6907dbbd3d809776dbfc5d82e371b764ed838b5655e72f463568df1aadf0\",\"vout\":1}]"
+
+As a json rpc call
+> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "listlockunspent", "params": [] }' -H 'content-type: text/plain;' http://127.0.0.1:8332/
+
+
 ## listreceivedbyaccount
 
 * _kdb function definition_
@@ -2985,32 +3324,7 @@ Examples:
 
 * _bitcoin-cli supplementary info_
 
-listreceivedbyaccount ( minconf include_empty include_watchonly)
-
-DEPRECATED. List balances by account.
-
-Arguments:
-1. minconf           (numeric, optional, default=1) The minimum number of confirmations before payments are included.
-2. include_empty     (bool, optional, default=false) Whether to include accounts that haven't received any payments.
-3. include_watchonly (bool, optional, default=false) Whether to include watch-only addresses (see 'importaddress').
-
-Result:
-[
-  {
-    "involvesWatchonly" : true,   (bool) Only returned if imported addresses were involved in transaction
-    "account" : "accountname",  (string) The account name of the receiving account
-    "amount" : x.xxx,             (numeric) The total amount received by addresses with this account
-    "confirmations" : n,          (numeric) The number of confirmations of the most recent transaction included
-    "label" : "label"           (string) A comment for the address/transaction, if any
-  }
-  ,...
-]
-
-Examples:
-> bitcoin-cli listreceivedbyaccount 
-> bitcoin-cli listreceivedbyaccount 6 true
-> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "listreceivedbyaccount", "params": [6, true, true] }' -H 'content-type: text/plain;' http://127.0.0.1:8332/
-
+listreceivedbyaccount (Deprecated, will be removed in V0.18. To use this command, start bitcoind with -deprecatedrpc=accounts)
 
 ## listreceivedbyaddress
 
@@ -3033,7 +3347,7 @@ Examples:
 
 * _bitcoin-cli supplementary info_
 
-listreceivedbyaddress ( minconf include_empty include_watchonly)
+listreceivedbyaddress ( minconf include_empty include_watchonly address_filter )
 
 List balances by receiving address.
 
@@ -3041,16 +3355,17 @@ Arguments:
 1. minconf           (numeric, optional, default=1) The minimum number of confirmations before payments are included.
 2. include_empty     (bool, optional, default=false) Whether to include addresses that haven't received any payments.
 3. include_watchonly (bool, optional, default=false) Whether to include watch-only addresses (see 'importaddress').
+4. address_filter    (string, optional) If present, only return information on this address.
 
 Result:
 [
   {
     "involvesWatchonly" : true,        (bool) Only returned if imported addresses were involved in transaction
     "address" : "receivingaddress",  (string) The receiving address
-    "account" : "accountname",       (string) DEPRECATED. The account of the receiving address. The default account is "".
+    "account" : "accountname",       (string) DEPRECATED. Backwards compatible alias for label.
     "amount" : x.xxx,                  (numeric) The total amount in BTC received by the address
     "confirmations" : n,               (numeric) The number of confirmations of the most recent transaction included
-    "label" : "label",               (string) A comment for the address/transaction, if any
+    "label" : "label",               (string) The label of the receiving address. The default label is "".
     "txids": [
        "txid",                         (string) The ids of transactions received with the address 
        ...
@@ -3063,6 +3378,79 @@ Examples:
 > bitcoin-cli listreceivedbyaddress 
 > bitcoin-cli listreceivedbyaddress 6 true
 > curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "listreceivedbyaddress", "params": [6, true, true] }' -H 'content-type: text/plain;' http://127.0.0.1:8332/
+> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "listreceivedbyaddress", "params": [6, true, true, "1M72Sfpbz1BPpXFHz9m3CdqATR44Jvaydd"] }' -H 'content-type: text/plain;' http://127.0.0.1:8332/
+
+
+## listsinceblock
+
+* _kdb function definition_
+
+```C++
+
+{[args]
+  requiredArgs:();
+  optionalArgs:`blockhash`target_confirmations`include_watchonly`include_removed;
+  input:parseArgs[args;requiredArgs;optionalArgs];
+  if[`error~input;:()];
+  body:.bitcoind.defaultPayload[];
+  body[`method]:"listsinceblock";
+  body[`params]:input;
+  .bitcoind.request[body]
+  }enlist
+
+```
+
+* _bitcoin-cli supplementary info_
+
+listsinceblock ( "blockhash" target_confirmations include_watchonly include_removed )
+
+Get all transactions in blocks since block [blockhash], or all transactions if omitted.
+If "blockhash" is no longer a part of the main chain, transactions from the fork point onward are included.
+Additionally, if include_removed is set, transactions affecting the wallet which were removed are returned in the "removed" array.
+
+Arguments:
+1. "blockhash"            (string, optional) The block hash to list transactions since
+2. target_confirmations:    (numeric, optional, default=1) Return the nth block hash from the main chain. e.g. 1 would mean the best block hash. Note: this is not used as a filter, but only affects [lastblock] in the return value
+3. include_watchonly:       (bool, optional, default=false) Include transactions to watch-only addresses (see 'importaddress')
+4. include_removed:         (bool, optional, default=true) Show transactions that were removed due to a reorg in the "removed" array
+                                                           (not guaranteed to work on pruned nodes)
+
+Result:
+{
+  "transactions": [
+    "account":"accountname",       (string) DEPRECATED. This field will be removed in V0.18. To see this deprecated field, start bitcoind with -deprecatedrpc=accounts. The account name associated with the transaction. Will be "" for the default account.
+    "address":"address",    (string) The bitcoin address of the transaction. Not present for move transactions (category = move).
+    "category":"send|receive",     (string) The transaction category. 'send' has negative amounts, 'receive' has positive amounts.
+    "amount": x.xxx,          (numeric) The amount in BTC. This is negative for the 'send' category, and for the 'move' category for moves 
+                                          outbound. It is positive for the 'receive' category, and for the 'move' category for inbound funds.
+    "vout" : n,               (numeric) the vout value
+    "fee": x.xxx,             (numeric) The amount of the fee in BTC. This is negative and only available for the 'send' category of transactions.
+    "confirmations": n,       (numeric) The number of confirmations for the transaction. Available for 'send' and 'receive' category of transactions.
+                                          When it's < 0, it means the transaction conflicted that many blocks ago.
+    "blockhash": "hashvalue",     (string) The block hash containing the transaction. Available for 'send' and 'receive' category of transactions.
+    "blockindex": n,          (numeric) The index of the transaction in the block that includes it. Available for 'send' and 'receive' category of transactions.
+    "blocktime": xxx,         (numeric) The block time in seconds since epoch (1 Jan 1970 GMT).
+    "txid": "transactionid",  (string) The transaction id. Available for 'send' and 'receive' category of transactions.
+    "time": xxx,              (numeric) The transaction time in seconds since epoch (Jan 1 1970 GMT).
+    "timereceived": xxx,      (numeric) The time received in seconds since epoch (Jan 1 1970 GMT). Available for 'send' and 'receive' category of transactions.
+    "bip125-replaceable": "yes|no|unknown",  (string) Whether this transaction could be replaced due to BIP125 (replace-by-fee);
+                                                   may be unknown for unconfirmed transactions not in the mempool
+    "abandoned": xxx,         (bool) 'true' if the transaction has been abandoned (inputs are respendable). Only available for the 'send' category of transactions.
+    "comment": "...",       (string) If a comment is associated with the transaction.
+    "label" : "label"       (string) A comment for the address/transaction, if any
+    "to": "...",            (string) If a comment to is associated with the transaction.
+  ],
+  "removed": [
+    <structure is the same as "transactions" above, only present if include_removed=true>
+    Note: transactions that were re-added in the active chain will appear as-is in this array, and may thus have a positive confirmation count.
+  ],
+  "lastblock": "lastblockhash"     (string) The hash of the block (target_confirmations-1) from the best block on the main chain. This is typically used to feed back into listsinceblock the next time you call it. So you would generally use a target_confirmations of say 6, so you will be continually re-notified of transactions until they've reached 6 confirmations plus any new ones
+}
+
+Examples:
+> bitcoin-cli listsinceblock 
+> bitcoin-cli listsinceblock "000000000000000bacf66f7497b7dc45ef753ee9a7d38571037cdb1a57f663ad" 6
+> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "listsinceblock", "params": ["000000000000000bacf66f7497b7dc45ef753ee9a7d38571037cdb1a57f663ad", 6] }' -H 'content-type: text/plain;' http://127.0.0.1:8332/
 
 
 ## listtransactions
@@ -3086,12 +3474,14 @@ Examples:
 
 * _bitcoin-cli supplementary info_
 
-listtransactions ( "account" count skip include_watchonly)
+listtransactions (dummy count skip include_watchonly)
 
 Returns up to 'count' most recent transactions skipping the first 'from' transactions for account 'account'.
+Note that the "account" argument and "otheraccount" return value have been removed in V0.17. To use this RPC with an "account" argument, restart
+bitcoind with -deprecatedrpc=accounts
 
 Arguments:
-1. "account"    (string, optional) DEPRECATED. The account name. Should be "*".
+1. "dummy"    (string, optional) If set, should be "*" for backwards compatibility.
 2. count          (numeric, optional, default=10) The number of transactions to return
 3. skip           (numeric, optional, default=0) The number of transactions to skip
 4. include_watchonly (bool, optional, default=false) Include transactions to watch-only addresses (see 'importaddress')
@@ -3099,38 +3489,24 @@ Arguments:
 Result:
 [
   {
-    "account":"accountname",       (string) DEPRECATED. The account name associated with the transaction. 
-                                                It will be "" for the default account.
-    "address":"address",    (string) The bitcoin address of the transaction. Not present for 
-                                                move transactions (category = move).
-    "category":"send|receive|move", (string) The transaction category. 'move' is a local (off blockchain)
-                                                transaction between accounts, and not associated with an address,
-                                                transaction id or block. 'send' and 'receive' transactions are 
-                                                associated with an address, transaction id and block details
-    "amount": x.xxx,          (numeric) The amount in BTC. This is negative for the 'send' category, and for the
-                                         'move' category for moves outbound. It is positive for the 'receive' category,
-                                         and for the 'move' category for inbound funds.
+    "address":"address",    (string) The bitcoin address of the transaction.
+    "category":"send|receive", (string) The transaction category.
+    "amount": x.xxx,          (numeric) The amount in BTC. This is negative for the 'send' category, and is positive
+                                        for the 'receive' category,
     "label": "label",       (string) A comment for the address/transaction, if any
     "vout": n,                (numeric) the vout value
     "fee": x.xxx,             (numeric) The amount of the fee in BTC. This is negative and only available for the 
                                          'send' category of transactions.
-    "confirmations": n,       (numeric) The number of confirmations for the transaction. Available for 'send' and 
-                                         'receive' category of transactions. Negative confirmations indicate the
+    "confirmations": n,       (numeric) The number of confirmations for the transaction. Negative confirmations indicate the
                                          transaction conflicts with the block chain
     "trusted": xxx,           (bool) Whether we consider the outputs of this unconfirmed transaction safe to spend.
-    "blockhash": "hashvalue", (string) The block hash containing the transaction. Available for 'send' and 'receive'
-                                          category of transactions.
-    "blockindex": n,          (numeric) The index of the transaction in the block that includes it. Available for 'send' and 'receive'
-                                          category of transactions.
+    "blockhash": "hashvalue", (string) The block hash containing the transaction.
+    "blockindex": n,          (numeric) The index of the transaction in the block that includes it.
     "blocktime": xxx,         (numeric) The block time in seconds since epoch (1 Jan 1970 GMT).
-    "txid": "transactionid", (string) The transaction id. Available for 'send' and 'receive' category of transactions.
+    "txid": "transactionid", (string) The transaction id.
     "time": xxx,              (numeric) The transaction time in seconds since epoch (midnight Jan 1 1970 GMT).
-    "timereceived": xxx,      (numeric) The time received in seconds since epoch (midnight Jan 1 1970 GMT). Available 
-                                          for 'send' and 'receive' category of transactions.
+    "timereceived": xxx,      (numeric) The time received in seconds since epoch (midnight Jan 1 1970 GMT).
     "comment": "...",       (string) If a comment is associated with the transaction.
-    "otheraccount": "accountname",  (string) DEPRECATED. For the 'move' category of transactions, the account the funds came 
-                                          from (for receiving funds, positive amounts), or went to (for sending funds,
-                                          negative amounts).
     "bip125-replaceable": "yes|no|unknown",  (string) Whether this transaction could be replaced due to BIP125 (replace-by-fee);
                                                      may be unknown for unconfirmed transactions not in the mempool
     "abandoned": xxx          (bool) 'true' if the transaction has been abandoned (inputs are respendable). Only available for the 
@@ -3201,7 +3577,8 @@ Result
     "txid" : "txid",          (string) the transaction id 
     "vout" : n,               (numeric) the vout value
     "address" : "address",    (string) the bitcoin address
-    "account" : "account",    (string) DEPRECATED. The associated account, or "" for the default account
+    "label" : "label",        (string) The associated label, or "" for the default label
+    "account" : "account",    (string) DEPRECATED. This field will be removed in V0.18. To see this deprecated field, start bitcoind with -deprecatedrpc=accounts. The associated account, or "" for the default account
     "scriptPubKey" : "key",   (string) the script key
     "amount" : x.xxx,         (numeric) the transaction output amount in BTC
     "confirmations" : n,      (numeric) The number of confirmations
@@ -3257,6 +3634,69 @@ Result:
 Examples:
 > bitcoin-cli listwallets 
 > curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "listwallets", "params": [] }' -H 'content-type: text/plain;' http://127.0.0.1:8332/
+
+
+## lockunspent
+
+* _kdb function definition_
+
+```C++
+
+{[args]
+  requiredArgs:`unlock;
+  optionalArgs:`transactions;
+  input:parseArgs[args;requiredArgs;optionalArgs];
+  if[`error~input;:()];
+  body:.bitcoind.defaultPayload[];
+  body[`method]:"lockunspent";
+  body[`params]:input;
+  .bitcoind.request[body]
+  }enlist
+
+```
+
+* _bitcoin-cli supplementary info_
+
+lockunspent unlock ([{"txid":"txid","vout":n},...])
+
+Updates list of temporarily unspendable outputs.
+Temporarily lock (unlock=false) or unlock (unlock=true) specified transaction outputs.
+If no transaction outputs are specified when unlocking then all current locked transaction outputs are unlocked.
+A locked transaction output will not be chosen by automatic coin selection, when spending bitcoins.
+Locks are stored in memory only. Nodes start with zero locked outputs, and the locked output list
+is always cleared (by virtue of process exit) when a node stops or fails.
+Also see the listunspent call
+
+Arguments:
+1. unlock            (boolean, required) Whether to unlock (true) or lock (false) the specified transactions
+2. "transactions"  (string, optional) A json array of objects. Each object the txid (string) vout (numeric)
+     [           (json array of json objects)
+       {
+         "txid":"id",    (string) The transaction id
+         "vout": n         (numeric) The output number
+       }
+       ,...
+     ]
+
+Result:
+true|false    (boolean) Whether the command was successful or not
+
+Examples:
+
+List the unspent transactions
+> bitcoin-cli listunspent 
+
+Lock an unspent transaction
+> bitcoin-cli lockunspent false "[{\"txid\":\"a08e6907dbbd3d809776dbfc5d82e371b764ed838b5655e72f463568df1aadf0\",\"vout\":1}]"
+
+List the locked transactions
+> bitcoin-cli listlockunspent 
+
+Unlock the transaction again
+> bitcoin-cli lockunspent true "[{\"txid\":\"a08e6907dbbd3d809776dbfc5d82e371b764ed838b5655e72f463568df1aadf0\",\"vout\":1}]"
+
+As a json rpc call
+> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "lockunspent", "params": [false, "[{\"txid\":\"a08e6907dbbd3d809776dbfc5d82e371b764ed838b5655e72f463568df1aadf0\",\"vout\":1}]"] }' -H 'content-type: text/plain;' http://127.0.0.1:8332/
 
 
 ## ping
@@ -3330,6 +3770,47 @@ Examples:
 > curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "preciousblock", "params": ["blockhash"] }' -H 'content-type: text/plain;' http://127.0.0.1:8332/
 
 
+## prioritisetransaction
+
+* _kdb function definition_
+
+```C++
+
+{[args]
+  requiredArgs:`txid;
+  optionalArgs:`dummy`fee_delta;
+  input:parseArgs[args;requiredArgs;optionalArgs];
+  if[`error~input;:()];
+  body:.bitcoind.defaultPayload[];
+  body[`method]:"prioritisetransaction";
+  body[`params]:input;
+  .bitcoind.request[body]
+  }enlist
+
+```
+
+* _bitcoin-cli supplementary info_
+
+prioritisetransaction <txid> <dummy value> <fee delta>
+Accepts the transaction into mined blocks at a higher (or lower) priority
+
+Arguments:
+1. "txid"       (string, required) The transaction id.
+2. dummy          (numeric, optional) API-Compatibility for previous API. Must be zero or null.
+                  DEPRECATED. For forward compatibility use named arguments and omit this parameter.
+3. fee_delta      (numeric, required) The fee value (in satoshis) to add (or subtract, if negative).
+                  Note, that this value is not a fee rate. It is a value to modify absolute fee of the TX.
+                  The fee is not actually paid, only the algorithm for selecting transactions into a block
+                  considers the transaction as it would have paid a higher (or lower) fee.
+
+Result:
+true              (boolean) Returns true
+
+Examples:
+> bitcoin-cli prioritisetransaction "txid" 0.0 10000
+> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "prioritisetransaction", "params": ["txid", 0.0, 10000] }' -H 'content-type: text/plain;' http://127.0.0.1:8332/
+
+
 ## pruneblockchain
 
 * _kdb function definition_
@@ -3365,6 +3846,81 @@ Examples:
 > curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "pruneblockchain", "params": [1000] }' -H 'content-type: text/plain;' http://127.0.0.1:8332/
 
 
+## removeprunedfunds
+
+* _kdb function definition_
+
+```C++
+
+{[args]
+  requiredArgs:`txid;
+  optionalArgs:();
+  input:parseArgs[args;requiredArgs;optionalArgs];
+  if[`error~input;:()];
+  body:.bitcoind.defaultPayload[];
+  body[`method]:"removeprunedfunds";
+  body[`params]:input;
+  .bitcoind.request[body]
+  }enlist
+
+```
+
+* _bitcoin-cli supplementary info_
+
+removeprunedfunds "txid"
+
+Deletes the specified transaction from the wallet. Meant for use with pruned wallets and as a companion to importprunedfunds. This will affect wallet balances.
+
+Arguments:
+1. "txid"           (string, required) The hex-encoded id of the transaction you are deleting
+
+Examples:
+> bitcoin-cli removeprunedfunds "a8d0c0184dde994a09ec054286f1ce581bebf46446a512166eae7628734ea0a5"
+
+As a JSON-RPC call
+> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "removeprunedfunds", "params": ["a8d0c0184dde994a09ec054286f1ce581bebf46446a512166eae7628734ea0a5"] }' -H 'content-type: text/plain;' http://127.0.0.1:8332/
+
+
+## rescanblockchain
+
+* _kdb function definition_
+
+```C++
+
+{[args]
+  requiredArgs:();
+  optionalArgs:`start_height`stop_height;
+  input:parseArgs[args;requiredArgs;optionalArgs];
+  if[`error~input;:()];
+  body:.bitcoind.defaultPayload[];
+  body[`method]:"rescanblockchain";
+  body[`params]:input;
+  .bitcoind.request[body]
+  }enlist
+
+```
+
+* _bitcoin-cli supplementary info_
+
+rescanblockchain ("start_height") ("stop_height")
+
+Rescan the local blockchain for wallet related transactions.
+
+Arguments:
+1. "start_height"    (numeric, optional) block height where the rescan should start
+2. "stop_height"     (numeric, optional) the last block height that should be scanned
+
+Result:
+{
+  "start_height"     (numeric) The block height where the rescan has started. If omitted, rescan started from the genesis block.
+  "stop_height"      (numeric) The height of the last rescanned block. If omitted, rescan stopped at the chain tip.
+}
+
+Examples:
+> bitcoin-cli rescanblockchain 100000 120000
+> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "rescanblockchain", "params": [100000, 120000] }' -H 'content-type: text/plain;' http://127.0.0.1:8332/
+
+
 ## savemempool
 
 * _kdb function definition_
@@ -3388,11 +3944,80 @@ Examples:
 
 savemempool
 
-Dumps the mempool to disk.
+Dumps the mempool to disk. It will fail until the previous dump is fully loaded.
 
 Examples:
 > bitcoin-cli savemempool 
 > curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "savemempool", "params": [] }' -H 'content-type: text/plain;' http://127.0.0.1:8332/
+
+
+## scantxoutset
+
+* _kdb function definition_
+
+```C++
+
+{[args]
+  requiredArgs:`action`scanobjects;
+  optionalArgs:();
+  input:parseArgs[args;requiredArgs;optionalArgs];
+  if[`error~input;:()];
+  body:.bitcoind.defaultPayload[];
+  body[`method]:"scantxoutset";
+  body[`params]:input;
+  .bitcoind.request[body]
+  }enlist
+
+```
+
+* _bitcoin-cli supplementary info_
+
+scantxoutset <action> ( <scanobjects> )
+
+EXPERIMENTAL warning: this call may be removed or changed in future releases.
+
+Scans the unspent transaction output set for entries that match certain output descriptors.
+Examples of output descriptors are:
+    addr(<address>)                      Outputs whose scriptPubKey corresponds to the specified address (does not include P2PK)
+    raw(<hex script>)                    Outputs whose scriptPubKey equals the specified hex scripts
+    combo(<pubkey>)                      P2PK, P2PKH, P2WPKH, and P2SH-P2WPKH outputs for the given pubkey
+    pkh(<pubkey>)                        P2PKH outputs for the given pubkey
+    sh(multi(<n>,<pubkey>,<pubkey>,...)) P2SH-multisig outputs for the given threshold and pubkeys
+
+In the above, <pubkey> either refers to a fixed public key in hexadecimal notation, or to an xpub/xprv optionally followed by one
+or more path elements separated by "/", and optionally ending in "/*" (unhardened), or "/*'" or "/*h" (hardened) to specify all
+unhardened or hardened child keys.
+In the latter case, a range needs to be specified by below if different from 1000.
+For more information on output descriptors, see the documentation in the doc/descriptors.md file.
+
+Arguments:
+1. "action"                       (string, required) The action to execute
+                                      "start" for starting a scan
+                                      "abort" for aborting the current scan (returns true when abort was successful)
+                                      "status" for progress report (in %) of the current scan
+2. "scanobjects"                  (array, required) Array of scan objects
+    [                             Every scan object is either a string descriptor or an object:
+        "descriptor",             (string, optional) An output descriptor
+        {                         (object, optional) An object with output descriptor and metadata
+          "desc": "descriptor",   (string, required) An output descriptor
+          "range": n,             (numeric, optional) Up to what child index HD chains should be explored (default: 1000)
+        },
+        ...
+    ]
+
+Result:
+{
+  "unspents": [
+    {
+    "txid" : "transactionid",     (string) The transaction id
+    "vout": n,                    (numeric) the vout value
+    "scriptPubKey" : "script",    (string) the script key
+    "amount" : x.xxx,             (numeric) The total amount in BTC of the unspent output
+    "height" : n,                 (numeric) Height of the unspent transaction output
+   }
+   ,...], 
+ "total_amount" : x.xxx,          (numeric) The total amount of all found unspent outputs in BTC
+]
 
 
 ## sendrawtransaction
@@ -3441,6 +4066,77 @@ Send the transaction (signed hex)
 
 As a json rpc call
 > curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "sendrawtransaction", "params": ["signedhex"] }' -H 'content-type: text/plain;' http://127.0.0.1:8332/
+
+
+## sendmany
+
+* _kdb function definition_
+
+```C++
+
+{[args]
+  requiredArgs:`fromaccount`amounts;
+  optionalArgs:`minconf`comment`subtractfeefrom`replaceable`conf_target`estimate_mode;
+  input:parseArgs[args;requiredArgs;optionalArgs];
+  if[`error~input;:()];
+  body:.bitcoind.defaultPayload[];
+  body[`method]:"sendmany";
+  body[`params]:input;
+  .bitcoind.request[body]
+  }enlist
+
+```
+
+* _bitcoin-cli supplementary info_
+
+sendmany "" {"address":amount,...} ( minconf "comment" ["address",...] replaceable conf_target "estimate_mode")
+
+Send multiple times. Amounts are double-precision floating point numbers.
+Note that the "fromaccount" argument has been removed in V0.17. To use this RPC with a "fromaccount" argument, restart
+bitcoind with -deprecatedrpc=accounts
+
+
+Arguments:
+1. "dummy"               (string, required) Must be set to "" for backwards compatibility.
+2. "amounts"             (string, required) A json object with addresses and amounts
+    {
+      "address":amount   (numeric or string) The bitcoin address is the key, the numeric amount (can be string) in BTC is the value
+      ,...
+    }
+3. minconf                 (numeric, optional, default=1) Only use the balance confirmed at least this many times.
+4. "comment"             (string, optional) A comment
+5. subtractfeefrom         (array, optional) A json array with addresses.
+                           The fee will be equally deducted from the amount of each selected address.
+                           Those recipients will receive less bitcoins than you enter in their corresponding amount field.
+                           If no addresses are specified here, the sender pays the fee.
+    [
+      "address"          (string) Subtract fee from this address
+      ,...
+    ]
+6. replaceable            (boolean, optional) Allow this transaction to be replaced by a transaction with higher fees via BIP 125
+7. conf_target            (numeric, optional) Confirmation target (in blocks)
+8. "estimate_mode"      (string, optional, default=UNSET) The fee estimate mode, must be one of:
+       "UNSET"
+       "ECONOMICAL"
+       "CONSERVATIVE"
+
+Result:
+"txid"                   (string) The transaction id for the send. Only 1 transaction is created regardless of 
+                                    the number of addresses.
+
+Examples:
+
+Send two amounts to two different addresses:
+> bitcoin-cli sendmany "" "{\"1D1ZrZNe3JUo7ZycKEYQQiQAWd9y54F4XX\":0.01,\"1353tsE8YMTA4EuV7dgUXGjNFf9KpVvKHz\":0.02}"
+
+Send two amounts to two different addresses setting the confirmation and comment:
+> bitcoin-cli sendmany "" "{\"1D1ZrZNe3JUo7ZycKEYQQiQAWd9y54F4XX\":0.01,\"1353tsE8YMTA4EuV7dgUXGjNFf9KpVvKHz\":0.02}" 6 "testing"
+
+Send two amounts to two different addresses, subtract fee from amount:
+> bitcoin-cli sendmany "" "{\"1D1ZrZNe3JUo7ZycKEYQQiQAWd9y54F4XX\":0.01,\"1353tsE8YMTA4EuV7dgUXGjNFf9KpVvKHz\":0.02}" 1 "" "[\"1D1ZrZNe3JUo7ZycKEYQQiQAWd9y54F4XX\",\"1353tsE8YMTA4EuV7dgUXGjNFf9KpVvKHz\"]"
+
+As a json rpc call
+> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "sendmany", "params": ["", {"1D1ZrZNe3JUo7ZycKEYQQiQAWd9y54F4XX":0.01,"1353tsE8YMTA4EuV7dgUXGjNFf9KpVvKHz":0.02}, 6, "testing"] }' -H 'content-type: text/plain;' http://127.0.0.1:8332/
 
 
 ## sendtoaddress
@@ -3561,6 +4257,42 @@ Arguments:
 1. "state"        (boolean, required) true to enable networking, false to disable
 
 
+## settxfee
+
+* _kdb function definition_
+
+```C++
+
+{[args]
+  requiredArgs:`amount;
+  optionalArgs:();
+  input:parseArgs[args;requiredArgs;optionalArgs];
+  if[`error~input;:()];
+  body:.bitcoind.defaultPayload[];
+  body[`method]:"settxfee";
+  body[`params]:input;
+  .bitcoind.request[body]
+  }enlist
+
+```
+
+* _bitcoin-cli supplementary info_
+
+settxfee amount
+
+Set the transaction fee per kB for this wallet. Overrides the global -paytxfee command line parameter.
+
+Arguments:
+1. amount         (numeric or string, required) The transaction fee in BTC/kB
+
+Result
+true|false        (boolean) Returns true if successful
+
+Examples:
+> bitcoin-cli settxfee 0.00001
+> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "settxfee", "params": [0.00001] }' -H 'content-type: text/plain;' http://127.0.0.1:8332/
+
+
 ## signmessage
 
 * _kdb function definition_
@@ -3675,7 +4407,7 @@ As json rpc
 
 signrawtransaction "hexstring" ( [{"txid":"id","vout":n,"scriptPubKey":"hex","redeemScript":"hex"},...] ["privatekey1",...] sighashtype )
 
-Sign inputs for raw transaction (serialized, hex-encoded).
+DEPRECATED. Sign inputs for raw transaction (serialized, hex-encoded).
 The second optional argument (may be null) is an array of previous transaction outputs that
 this transaction depends on but may not yet be in the block chain.
 The third optional argument (may be null) is an array of base58-encoded private
@@ -3729,6 +4461,152 @@ Examples:
 > curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "signrawtransaction", "params": ["myhex"] }' -H 'content-type: text/plain;' http://127.0.0.1:8332/
 
 
+## signrawtransactionwithkey
+
+* _kdb function definition_
+
+```C++
+
+{[args]
+  requiredArgs:`hexstring`privkeys;
+  optionalArgs:`prevtxs`sighashtype;
+  input:parseArgs[args;requiredArgs;optionalArgs];
+  if[`error~input;:()];
+  body:.bitcoind.defaultPayload[];
+  body[`method]:"signrawtransactionwithkey";
+  body[`params]:input;
+  .bitcoind.request[body]
+  }enlist
+
+```
+
+* _bitcoin-cli supplementary info_
+
+signrawtransactionwithkey "hexstring" ["privatekey1",...] ( [{"txid":"id","vout":n,"scriptPubKey":"hex","redeemScript":"hex"},...] sighashtype )
+
+Sign inputs for raw transaction (serialized, hex-encoded).
+The second argument is an array of base58-encoded private
+keys that will be the only keys used to sign the transaction.
+The third optional argument (may be null) is an array of previous transaction outputs that
+this transaction depends on but may not yet be in the block chain.
+
+Arguments:
+1. "hexstring"                      (string, required) The transaction hex string
+2. "privkeys"                       (string, required) A json array of base58-encoded private keys for signing
+    [                               (json array of strings)
+      "privatekey"                  (string) private key in base58-encoding
+      ,...
+    ]
+3. "prevtxs"                        (string, optional) An json array of previous dependent transaction outputs
+     [                              (json array of json objects, or 'null' if none provided)
+       {
+         "txid":"id",               (string, required) The transaction id
+         "vout":n,                  (numeric, required) The output number
+         "scriptPubKey": "hex",     (string, required) script key
+         "redeemScript": "hex",     (string, required for P2SH or P2WSH) redeem script
+         "amount": value            (numeric, required) The amount spent
+       }
+       ,...
+    ]
+4. "sighashtype"                    (string, optional, default=ALL) The signature hash type. Must be one of
+       "ALL"
+       "NONE"
+       "SINGLE"
+       "ALL|ANYONECANPAY"
+       "NONE|ANYONECANPAY"
+       "SINGLE|ANYONECANPAY"
+
+Result:
+{
+  "hex" : "value",                  (string) The hex-encoded raw transaction with signature(s)
+  "complete" : true|false,          (boolean) If the transaction has a complete set of signatures
+  "errors" : [                      (json array of objects) Script verification errors (if there are any)
+    {
+      "txid" : "hash",              (string) The hash of the referenced, previous transaction
+      "vout" : n,                   (numeric) The index of the output to spent and used as input
+      "scriptSig" : "hex",          (string) The hex-encoded signature script
+      "sequence" : n,               (numeric) Script sequence number
+      "error" : "text"              (string) Verification or signing error related to the input
+    }
+    ,...
+  ]
+}
+
+Examples:
+> bitcoin-cli signrawtransactionwithkey "myhex"
+> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "signrawtransactionwithkey", "params": ["myhex"] }' -H 'content-type: text/plain;' http://127.0.0.1:8332/
+
+
+## signrawtransactionwithwallet
+
+* _kdb function definition_
+
+```C++
+
+{[args]
+  requiredArgs:`hexstring;
+  optionalArgs:`prevtxs`sighashtype;
+  input:parseArgs[args;requiredArgs;optionalArgs];
+  if[`error~input;:()];
+  body:.bitcoind.defaultPayload[];
+  body[`method]:"signrawtransactionwithwallet";
+  body[`params]:input;
+  .bitcoind.request[body]
+  }enlist
+
+```
+
+* _bitcoin-cli supplementary info_
+
+signrawtransactionwithwallet "hexstring" ( [{"txid":"id","vout":n,"scriptPubKey":"hex","redeemScript":"hex"},...] sighashtype )
+
+Sign inputs for raw transaction (serialized, hex-encoded).
+The second optional argument (may be null) is an array of previous transaction outputs that
+this transaction depends on but may not yet be in the block chain.
+
+
+Arguments:
+1. "hexstring"                      (string, required) The transaction hex string
+2. "prevtxs"                        (string, optional) An json array of previous dependent transaction outputs
+     [                              (json array of json objects, or 'null' if none provided)
+       {
+         "txid":"id",               (string, required) The transaction id
+         "vout":n,                  (numeric, required) The output number
+         "scriptPubKey": "hex",     (string, required) script key
+         "redeemScript": "hex",     (string, required for P2SH or P2WSH) redeem script
+         "amount": value            (numeric, required) The amount spent
+       }
+       ,...
+    ]
+3. "sighashtype"                    (string, optional, default=ALL) The signature hash type. Must be one of
+       "ALL"
+       "NONE"
+       "SINGLE"
+       "ALL|ANYONECANPAY"
+       "NONE|ANYONECANPAY"
+       "SINGLE|ANYONECANPAY"
+
+Result:
+{
+  "hex" : "value",                  (string) The hex-encoded raw transaction with signature(s)
+  "complete" : true|false,          (boolean) If the transaction has a complete set of signatures
+  "errors" : [                      (json array of objects) Script verification errors (if there are any)
+    {
+      "txid" : "hash",              (string) The hash of the referenced, previous transaction
+      "vout" : n,                   (numeric) The index of the output to spent and used as input
+      "scriptSig" : "hex",          (string) The hex-encoded signature script
+      "sequence" : n,               (numeric) Script sequence number
+      "error" : "text"              (string) Verification or signing error related to the input
+    }
+    ,...
+  ]
+}
+
+Examples:
+> bitcoin-cli signrawtransactionwithwallet "myhex"
+> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "signrawtransactionwithwallet", "params": ["myhex"] }' -H 'content-type: text/plain;' http://127.0.0.1:8332/
+
+
 ## stop
 
 * _kdb function definition_
@@ -3753,6 +4631,101 @@ Examples:
 stop
 
 Stop Bitcoin server.
+
+## submitblock
+
+* _kdb function definition_
+
+```C++
+
+{[args]
+  requiredArgs:`hexdata;
+  optionalArgs:`dummy;
+  input:parseArgs[args;requiredArgs;optionalArgs];
+  if[`error~input;:()];
+  body:.bitcoind.defaultPayload[];
+  body[`method]:"submitblock";
+  body[`params]:input;
+  .bitcoind.request[body]
+  }enlist
+
+```
+
+* _bitcoin-cli supplementary info_
+
+submitblock "hexdata"  ( "dummy" )
+
+Attempts to submit new block to network.
+See https://en.bitcoin.it/wiki/BIP_0022 for full specification.
+
+Arguments
+1. "hexdata"        (string, required) the hex-encoded block data to submit
+2. "dummy"          (optional) dummy value, for compatibility with BIP22. This value is ignored.
+
+Result:
+
+Examples:
+> bitcoin-cli submitblock "mydata"
+> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "submitblock", "params": ["mydata"] }' -H 'content-type: text/plain;' http://127.0.0.1:8332/
+
+
+## testmempoolaccept
+
+* _kdb function definition_
+
+```C++
+
+{[args]
+  requiredArgs:`rawtxs;
+  optionalArgs:`allowhighfees;
+  input:parseArgs[args;requiredArgs;optionalArgs];
+  if[`error~input;:()];
+  body:.bitcoind.defaultPayload[];
+  body[`method]:"testmempoolaccept";
+  body[`params]:input;
+  .bitcoind.request[body]
+  }enlist
+
+```
+
+* _bitcoin-cli supplementary info_
+
+testmempoolaccept ["rawtxs"] ( allowhighfees )
+
+Returns if raw transaction (serialized, hex-encoded) would be accepted by mempool.
+
+This checks if the transaction violates the consensus or policy rules.
+
+See sendrawtransaction call.
+
+Arguments:
+1. ["rawtxs"]       (array, required) An array of hex strings of raw transactions.
+                                        Length must be one for now.
+2. allowhighfees    (boolean, optional, default=false) Allow high fees
+
+Result:
+[                   (array) The result of the mempool acceptance test for each raw transaction in the input array.
+                            Length is exactly one for now.
+ {
+  "txid"           (string) The transaction hash in hex
+  "allowed"        (boolean) If the mempool allows this tx to be inserted
+  "reject-reason"  (string) Rejection string (only present when 'allowed' is false)
+ }
+]
+
+Examples:
+
+Create a transaction
+> bitcoin-cli createrawtransaction "[{\"txid\" : \"mytxid\",\"vout\":0}]" "{\"myaddress\":0.01}"
+Sign the transaction, and get back the hex
+> bitcoin-cli signrawtransaction "myhex"
+
+Test acceptance of the transaction (signed hex)
+> bitcoin-cli testmempoolaccept "signedhex"
+
+As a json rpc call
+> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "testmempoolaccept", "params": [["signedhex"]] }' -H 'content-type: text/plain;' http://127.0.0.1:8332/
+
 
 ## walletlock
 
@@ -3907,6 +4880,54 @@ ttt        (numeric) The number of seconds that the server has been running
 Examples:
 > bitcoin-cli uptime 
 > curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "uptime", "params": [] }' -H 'content-type: text/plain;' http://127.0.0.1:8332/
+
+
+## validateaddress
+
+* _kdb function definition_
+
+```C++
+
+{[args]
+  requiredArgs:`address;
+  optionalArgs:();
+  input:parseArgs[args;requiredArgs;optionalArgs];
+  if[`error~input;:()];
+  body:.bitcoind.defaultPayload[];
+  body[`method]:"validateaddress";
+  body[`params]:input;
+  .bitcoind.request[body]
+  }enlist
+
+```
+
+* _bitcoin-cli supplementary info_
+
+validateaddress "address"
+
+Return information about the given bitcoin address.
+DEPRECATION WARNING: Parts of this command have been deprecated and moved to getaddressinfo. Clients must
+transition to using getaddressinfo to access this information before upgrading to v0.18. The following deprecated
+fields have moved to getaddressinfo and will only be shown here with -deprecatedrpc=validateaddress: ismine, iswatchonly,
+script, hex, pubkeys, sigsrequired, pubkey, addresses, embedded, iscompressed, account, timestamp, hdkeypath, kdmasterkeyid.
+
+Arguments:
+1. "address"                    (string, required) The bitcoin address to validate
+
+Result:
+{
+  "isvalid" : true|false,       (boolean) If the address is valid or not. If not, this is the only property returned.
+  "address" : "address",        (string) The bitcoin address validated
+  "scriptPubKey" : "hex",       (string) The hex encoded scriptPubKey generated by the address
+  "isscript" : true|false,      (boolean) If the key is a script
+  "iswitness" : true|false,     (boolean) If the address is a witness address
+  "witness_version" : version   (numeric, optional) The version number of the witness program
+  "witness_program" : "hex"     (string, optional) The hex value of the witness program
+}
+
+Examples:
+> bitcoin-cli validateaddress "1PSSGeFHDnKNxiEyFrD1wcEaHr9hrQDDWc"
+> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "validateaddress", "params": ["1PSSGeFHDnKNxiEyFrD1wcEaHr9hrQDDWc"] }' -H 'content-type: text/plain;' http://127.0.0.1:8332/
 
 
 ## verifychain
