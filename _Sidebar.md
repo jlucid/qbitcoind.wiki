@@ -9,6 +9,7 @@
 * [Watch Only Addresses](https://github.com/jlucid/qbitcoind/wiki/Watch-Only-Addresses)
 * [Address Balances](https://github.com/jlucid/qbitcoind/wiki/Address-Balances)
 * [Transaction IDs](https://github.com/jlucid/qbitcoind/wiki/Transaction-IDs)
+* [Retrieve Transaction Info](https://github.com/jlucid/qbitcoind/wiki/Retrieve-Raw-transaction-Info)
 
 # [Running Bitcoin Core Wallet in Offline Mode](https://github.com/jlucid/qbitcoind/wiki/Running-Bitcoin-Core-Wallet-in-Offline-Mode)
 * [Address Generation](https://github.com/jlucid/qbitcoind/wiki/Address-Generation)
