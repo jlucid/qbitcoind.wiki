@@ -1,6 +1,6 @@
 Signing a transaction is the next important step in which the private keys associated with the spending addresses are required. The function which can be used to perform the signing action is called **.bitcoind.signrawtransaction**, and its argument list is given below. Note, this step should be performed on an oﬄine computer for increased security. Below, the scriptPubKey value is again taken from the output of the function **.bitcoind.listunspent**.
 
-[ Below function has been DEPRECATED in version 17, for version 17 onwards see signrawtransactionwithkey ]
+[ Below function has been DEPRECATED in version 17, for version 17 onwards see *.bitcoind.signrawtransactionwithkey* ]
 
 * [.bitcoind.signrawtransaction](https://github.com/jlucid/qbitcoind/wiki/Supported-Functions#signrawtransaction)
 
