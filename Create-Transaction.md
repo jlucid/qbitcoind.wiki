@@ -1,37 +1,8 @@
 Bitcoin transactions involve inputs and outputs, inputs are bitcoins you can combine together to use in a transaction (like the coins in your pocket), and outputs are the amounts of bitcoin sent to new addresses as part of the transaction. In the example below, a transaction is created to spend the funds associated with the watch-only address in the previous section. To create a new transaction, we use the **.bitcoind.createrawtransaction** function which takes as a ﬁrst argument a dictionary containing the transaction ID (txid) and vout of the input to the transaction. This information was already presented in the previous section, and is contained in the output of the **.bitcoind.listunspent** function. The second argument, the outputs variable, is again a dictionary containing as key the addresses to send bitcoin to and the associated amount. In this case, we have one input and one output, so we are moving bitcoin from one address to another. The ﬁnal two arguments are optional and correspond to the locktime and replacable values which are out of the scope of this document.
 
+* [.bitcoind.createrawtransaction](https://github.com/jlucid/qbitcoind/wiki/Supported-Functions#createrawtransaction)
+
 ```C++
-//createrawtransaction [{"txid":"id","vout":n},...] {"address":amount,"data":"hex",...} ( locktime ) ( replaceable )
-
-//Create a transaction spending the given inputs and creating new outputs.
-//Outputs can be addresses or data.
-//Returns hex-encoded raw transaction.
-//Note that the transaction's inputs are not signed, and
-//it is not stored in the wallet or transmitted to the network.
-
-//Arguments:
-//1. "inputs"                (array, required) A json array of json objects
-//     [
-//       {
-//         "txid":"id",    (string, required) The transaction id
-//         "vout":n,         (numeric, required) The output number
-//         "sequence":n      (numeric, optional) The sequence number
-//       }
-//       ,...
-//     ]
-//2. "outputs"               (object, required) a json object with outputs
-//    {
-//      "address": x.xxx,    (numeric or string, required) The key is the bitcoin address, the numeric value (can be //string) is the BTC amount
-//      "data": "hex"      (string, required) The key is "data", the value is hex encoded data
-//      ,...
-//    }
-//3. locktime                  (numeric, optional, default=0) Raw locktime. Non-0 value also locktime-activates inputs
-//4. replaceable               (boolean, optional, default=false) Marks this transaction as BIP125 replaceable.
-//                             Allows this transaction to be replaced by a transaction with higher fees. If provided, it //is an error if explicit sequence numbers are incompatible.
-
-//Result:
-//"transaction"              (string) hex string of the transaction
-
 q)txid:"ee9abf639bf459aea85fdf353a362b8f99db1d6c048fe55b69935b89b4c490fa"
 q)sendToAddr:`bc1qzsg3qkd9r3986q96h7kgqhhfrps9hpa5a2yn8j
 q)inputs:enlist `txid`vout!(txid;0)
