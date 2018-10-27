@@ -3334,7 +3334,7 @@ listreceivedbyaccount (Deprecated, will be removed in V0.18. To use this command
 
 {[args]
   requiredArgs:();
-  optionalArgs:`minconf`include_empty`include_watchonly;
+  optionalArgs:`minconf`include_empty`include_watchonly`address_filter;
   input:parseArgs[args;requiredArgs;optionalArgs];
   if[`error~input;:()];
   body:.bitcoind.defaultPayload[];
