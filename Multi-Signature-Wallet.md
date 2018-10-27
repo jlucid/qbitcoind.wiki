@@ -1,31 +1,8 @@
 Multi-Signature wallet addresses are one of the best known ways to secure crypto-assets. These are addresses which require a number of private keys to be used together to move funds. The multiple private keys can be stored across diﬀerent physical locations and by multiple individuals, minimising the risk of funds being stolen should a single private key be compromised. Below, the **.bitcoind.addmultisigaddress** function is used to generate a multi-sig address requiring two private keys to perform a transaction
 
+* [.bitcoind.addmultisigaddress]()
+
 ```C++
-//addmultisigaddress nrequired ["key",...] ( "account" "address_type" )
-
-//Add a nrequired-to-sign multisignature address to the wallet. Requires a new wallet backup.
-//Each key is a Bitcoin address or hex-encoded public key.
-//This functionality is only intended for use with non-watchonly addresses.
-//See `importaddress` for watchonly p2sh address support.
-//If 'account' is specified (DEPRECATED), assign address to that account.
-
-//Arguments:
-//1. nrequired                      (numeric, required) The number of required signatures out of the n keys or addresses.
-//2. "keys"                         (string, required) A json array of bitcoin addresses or hex-encoded public keys
-//     [
-//       "address"                  (string) bitcoin address or hex-encoded public key
-//       ...,
-//     ]
-//3. "account"                      (string, optional) DEPRECATED. An account to assign the addresses to.
-//4. "address_type"                 (string, optional) The address type to use. Options are "legacy", "p2sh-segwit", and //"bech32". Default is set by -addresstype.
-
-//Result:
-//{
-//  "address":"multisigaddress",    (string) The value of the new multisig address.
-//  "redeemScript":"script"         (string) The string value of the hex-encoded redemption script.
-//}
-
-
 q).bitcoind.getnewaddress["MSig Acc";"bech32"]
 result| "bc1q8j05t0m04lv7gkn2crkeq7g5gq9xn0alk6p5lu"
 q).bitcoind.getnewaddress["MSig Acc";"bech32"]
