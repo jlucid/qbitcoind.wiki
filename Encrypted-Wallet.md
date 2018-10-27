@@ -27,24 +27,17 @@ q)R[`error][`message]
 
 To minimise risk while the wallet is decrypted, a timer can be set at the time of decryption allowing the wallet to be accessed for a brief period of time. Below, the wallet is decrypted for a period of 30 seconds using the **.bitcoind.walletpassphase** function.
 
+* [.bitcoind.walletpassphrase](https://github.com/jlucid/qbitcoind/wiki/Supported-Functions#walletpassphrase)
+
 ```C++
 //walletpassphrase "passphrase" timeout
-
-//Stores the wallet decryption key in memory for 'timeout' seconds.
-//This is needed prior to performing transactions related to private keys such as sending bitcoins
-
-//Arguments:
-//1. "passphrase"     (string, required) The wallet passphrase
-//2. timeout            (numeric, required) The time to keep the decryption key in seconds; capped at 100000000 (~3 //years).
-
-//Note:
-//Issuing the walletpassphrase command while the wallet is already unlocked will set a new unlock
-//time that overrides the old one.
 
 q).bitcoind.walletpassphrase["My Encrypt Pass Phrase";30]
 ```
 
 If after entering the wallet pass phrase the transaction task is completed prior to the timeout time being reached, the wallet can be locked again immediately and the encryption key removed from memory using the **.bitcoind.walletlock** function.
+
+* [.bitcoind.walletlock](https://github.com/jlucid/qbitcoind/wiki/Supported-Functions#walletlock)
 
 ```C++
 //walletlock
