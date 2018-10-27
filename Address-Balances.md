@@ -21,7 +21,7 @@ q).bitcoind.getbalance[optionalArgs]
 
 To get the balance received per address use the function below
 
-* [listreceivedbyaddress](https://github.com/jlucid/qbitcoind/wiki/Supported-Functions#listreceivedbyaddress)
+* [.bitcoind.listreceivedbyaddress](https://github.com/jlucid/qbitcoind/wiki/Supported-Functions#listreceivedbyaddress)
 
 ```C++
 
