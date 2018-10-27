@@ -7,28 +7,6 @@ or **.bitcoind.gettransaction** functions, as shown below.
 
 
 ```C++
-//getrawtransaction "txid" ( verbose "blockhash" )
-
-//NOTE: By default this function only works for mempool transactions. If the -txindex option is
-//enabled, it also works for blockchain transactions. If the block which contains the transaction
-//is known, its hash can be provided even for nodes without -txindex. Note that if a blockhash is
-//provided, only that block will be searched and if the transaction is in the mempool or other
-//blocks, or if this node does not have the given block available, the transaction will not be found.
-//DEPRECATED: for now, it also works for transactions with unspent outputs.
-
-//Return the raw transaction data.
-
-//If verbose is 'true', returns an Object with information about 'txid'.
-//If verbose is 'false' or omitted, returns a string that is serialized, hex-encoded data for 'txid'.
-
-//Arguments:
-//1. "txid"      (string, required) The transaction id
-//2. verbose     (bool, optional, default=false) If false, return a string, otherwise return a json object
-//3. "blockhash" (string, optional) The block in which to look for the transaction
-
-//Result (if verbose is not set or set to false):
-//"data"      (string) The serialized, hex-encoded data for 'txid'
-
 txid:"78889f97c5d105b5b5a13807d10438bab700db08cb88581a1f8bb3c10ad368e0"
 q)optionalArgs:( enlist `verbose )!(enlist 1)
 q).bitcoind.getrawtransaction[txid;optionalArgs][`result]
@@ -50,14 +28,6 @@ blocktime    | 1.532991e+09
 Example of using **.bitcoind.gettransaction** with the same txid
 
 ```C++
-//gettransaction "txid" ( include_watchonly )
-
-//Get detailed information about in-wallet transaction <txid>
-
-//Arguments:
-//1. "txid"                  (string, required) The transaction id
-//2. "include_watchonly"     (bool, optional, default=false) Whether to include watch-only addresses in balance //calculation and details[]
-
 q)optionalArgs:(enlist `include_watchonly)!(enlist 1b)
 q).bitcoind.gettransaction[txid;optionalArgs][`result]
 amount            | 0.01071
