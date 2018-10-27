@@ -15,6 +15,8 @@ for creating watch-only wallets. Wallet addresses generated offline can be impor
 bitcoin node while keeping the private keeps on the offline wallet. Below the **.bitcoind.importaddress**
 function is used to load an address into an account called ”Watch Only Addr One”.
 
+* [.bitcoind.importaddress](https://github.com/jlucid/qbitcoind/wiki/Supported-Functions#importaddress)
+
 ```C++
 //importaddress "address" ( "label" rescan p2sh )
 
