@@ -16,16 +16,11 @@ id    | 0f
 
 To double check that the hex string created corresponds to the desired input, use the **bitcoind.decoderawtransaction** function to transform back to a dictionary
 
+* [.bitcoind.decoderawtransaction](https://github.com/jlucid/qbitcoind/wiki/Supported-Functions#decoderawtransaction)
+
+
+
 ```C++
-//decoderawtransaction "hexstring" ( iswitness )
-
-//Return a JSON object representing the serialized, hex-encoded transaction.
-
-//Arguments:
-//1. "hexstring"      (string, required) The transaction hex string
-//2. iswitness          (boolean, optional) Whether the transaction hex is a serialized witness transaction
-//                         If iswitness is not present, heuristic tests will be used in decoding
-
 q).bitcoind.decoderawtransaction["0200000001fa90c4b4895b93695be58f046c1ddb998f2b363a35df5fa8ae59f49b63bf9aee0000000000fdffffff01985710000000000016001414111059a51c4a7d00babfac805ee918605b87b400000000"][`result]
 txid    | "78889f97c5d105b5b5a13807d10438bab700db08cb88581a1f8bb3c10ad368e0"
 hash    | "78889f97c5d105b5b5a13807d10438bab700db08cb88581a1f8bb3c10ad368e0"
