@@ -11,7 +11,7 @@ address                                                          account       a
 "bc1qvadv2tzue3nvxg7u2lmfg9mrevrd2jjq7pa7afkscuvjl2j2xnhqcqq4qn" "multiSig2"   0.0107  5539          "multiSig2"   "702fff1422873842207e1612ec3cb350cebe9fcc644d928f2461e95932f1398b"
 ```
 
-
+* [.bitcoind.listunspent](https://github.com/jlucid/qbitcoind/wiki/Supported-Functions#listunspent)
 
 ```C++
 
