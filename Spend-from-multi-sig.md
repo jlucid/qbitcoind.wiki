@@ -22,6 +22,7 @@ txid                                                               vout address 
 
 The first step is to use the *.bitcoind.createrawtransaction* function
 
+* [.bitcoind.createrawtransaction](https://github.com/jlucid/qbitcoind/wiki/Supported-Functions#createrawtransaction)
 
 ```C++
 q)txid:"702fff1422873842207e1612ec3cb350cebe9fcc644d928f2461e95932f1398b"
