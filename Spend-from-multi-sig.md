@@ -2,6 +2,8 @@ Previously, the below multi-sig address was generated and bitcoin was sent to it
 Below shows how this bitcoin can now be spent by transferring to another address.
 
 
+* [.bitcoind.listreceivedbyaddress](https://github.com/jlucid/qbitcoind/wiki/Supported-Functions#listreceivedbyaddress)
+
 ```C++
 q).bitcoind.listreceivedbyaddress[][`result]
 address                                                          account       amount  confirmations label         txids
