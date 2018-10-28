@@ -21,3 +21,16 @@ txid                                                               vout address 
 ```
 
 The first step is to use the *.bitcoind.createrawtransaction* function
+
+
+```C++
+q)txid:"702fff1422873842207e1612ec3cb350cebe9fcc644d928f2461e95932f1398b"
+q)sendToAddr:"bc1qzzm5gchyp85047c30m95fnme0nufl3aldmw3j8"
+q)inputs:enlist `txid`vout!(txid;0)
+q)outputs:(enlist sendToAddr)!enlist 0.01069
+q)optionalArgs:`locktime`replaceable!(0;1b)
+q).bitcoind.createrawtransaction[inputs;outputs;optionalArgs]
+result| "02000000018b39f13259e961248f924d64cc9fbece50b33cec12167e204238872214ff2f700000000000fdffffff01c84f10000000000016001410b74462e409e8fafb117ecb44cf797cf89fc7bf00000000"
+error | 0n
+id    | 0f
+```
