@@ -42,6 +42,12 @@ id    | 0f
 ```
 
 
+* [.bitcoind.signrawtransactionwithkey](https://github.com/jlucid/qbitcoind/wiki/Supported-Functions#signrawtransactionwithkey)
+
+```C++
+
+```
+
 
 * [.bitcoind.sendrawtransaction](https://github.com/jlucid/qbitcoind/wiki/Supported-Functions#sendrawtransaction)
 
