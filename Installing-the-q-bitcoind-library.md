@@ -3,9 +3,9 @@ using two methods, either by using the standard library loading package [qutil](
 the load.q script in the lib folder, \l load.q. Once loaded into a q session, this library can be
 used to communicate directly with the node running on the localhost. Connections will only be
 accepted after the rpc username and password values have been set. To set these credentials use the
-**.bitcoind.initPass** function, as shown below, and ensure the values match those in the **bitcoin.conf**
+*.bitcoind.initPass* function, as shown below, and ensure the values match those in the *bitcoin.conf*
 file. To confirm authentication with the node is working correctly, run a simple command like
-**.bitcoind.getblockcount** to retrieve the current block height.
+*.bitcoind.getblockcount* to retrieve the current block height.
 
 ```C++
 q).utl.require "qbitcoind"  // or  q)\l /path/to/bitcoind/lib/load.q
@@ -24,7 +24,7 @@ q).bitcoind.getblockcount[]
 ```
 
 To confirm the node has indeed made connections to other nodes on the network, call the
-**.bitcoind.getnetworkinfo** function with no arguments. Below is shown a typical output of this
+*.bitcoind.getnetworkinfo* function with no arguments. Below is shown a typical output of this
 function, highlighting that 80 connections have been created with other network peers.
 
 * [.bitcoind.getnetworkinfo](https://github.com/jlucid/qbitcoind/wiki/Supported-Functions#getnetworkinfo)
