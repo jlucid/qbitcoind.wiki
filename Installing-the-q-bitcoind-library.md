@@ -10,12 +10,13 @@ file. To confirm authentication with the node is working correctly, run a simple
 ```C++
 q).utl.require "qbitcoind"  // or  q)\l /path/to/bitcoind/lib/load.q
 q).bitcoind.initPass["MyUserName";"MyPassword"]
+```
 
-//getblockcount
-//Returns the number of blocks in the longest blockchain.
-//Result:
-//n    (numeric) The current block count
+Return the number of blocks in the longest chain
 
+* [.bitcoind.getblockcount](https://github.com/jlucid/qbitcoind/wiki/Supported-Functions#getblockcount)
+
+```C++
 q).bitcoind.getblockcount[]
   result| 522825
   error |
@@ -26,10 +27,9 @@ To confirm the node has indeed made connections to other nodes on the network, c
 **.bitcoind.getnetworkinfo** function with no arguments. Below is shown a typical output of this
 function, highlighting that 80 connections have been created with other network peers.
 
-```C++
-//getnetworkinfo
-//Returns an object containing various state info regarding P2P networking.
+* [.bitcoind.getnetworkinfo](https://github.com/jlucid/qbitcoind/wiki/Supported-Functions#getnetworkinfo)
 
+```C++
 q).bitcoind.getnetworkinfo[][`result]
 version        | 160300f
 subversion     | "/Satoshi:0.16.3/"
