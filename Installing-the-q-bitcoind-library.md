@@ -22,10 +22,9 @@ q).bitcoind.getblockcount[]
 ```
 
 To confirm the node has indeed made connections to other nodes on the network, call the
-*.bitcoind.getnetworkinfo* function with no arguments. Below is shown a typical output of this
+ [.bitcoind.getnetworkinfo](https://github.com/jlucid/qbitcoind/wiki/Supported-Functions#getnetworkinfo) function with no arguments. Below is shown a typical output of this
 function, highlighting that 80 connections have been created with other network peers.
 
-* [.bitcoind.getnetworkinfo](https://github.com/jlucid/qbitcoind/wiki/Supported-Functions#getnetworkinfo)
 
 ```C++
 q).bitcoind.getnetworkinfo[][`result]
