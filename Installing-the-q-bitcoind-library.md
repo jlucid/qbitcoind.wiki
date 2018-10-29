@@ -12,9 +12,7 @@ q).bitcoind.initPass["MyUserName";"MyPassword"]
 ```
 
 To confirm authentication with the node is working correctly, run a simple command like
-*.bitcoind.getblockcount* to return the number of blocks in the longest chain
-
-* [.bitcoind.getblockcount](https://github.com/jlucid/qbitcoind/wiki/Supported-Functions#getblockcount)
+[.bitcoind.getblockcount](https://github.com/jlucid/qbitcoind/wiki/Supported-Functions#getblockcount) to return the number of blocks in the longest chain
 
 ```C++
 q).bitcoind.getblockcount[]
