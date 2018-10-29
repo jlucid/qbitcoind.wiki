@@ -12,10 +12,8 @@ The online node can then be used, in conjunction, to monitor those addresses for
 outgoing transactions, and to broadcast transactions which were signed offline. While this practice
 will be explained in more detail in coming sections, for now we will focus on using the online full node
 for creating watch-only wallets. Wallet addresses generated offline can be imported into the online
-bitcoin node while keeping the private keeps on the offline wallet. Below the **.bitcoind.importaddress**
-function is used to load an address into an account called ”Watch Only Addr One”.
-
-* [.bitcoind.importaddress](https://github.com/jlucid/qbitcoind/wiki/Supported-Functions#importaddress)
+bitcoin node while keeping the private keeps on the offline wallet. Below the [.bitcoind.importaddress](https://github.com/jlucid/qbitcoind/wiki/Supported-Functions#importaddress) function is used to load an address into 
+a container labelled ”Watch Only Addr One”
 
 ```C++
 q) Address:"37cCd24chWjXSi7xmQahTzyGjbJauTp9xq"
