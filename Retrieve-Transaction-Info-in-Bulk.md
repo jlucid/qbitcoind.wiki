@@ -1,4 +1,4 @@
-To extract the raw transaction data for a single transaction ID use the *getrawtransaction* function below.
+As shown previously, to extract the raw transaction data for a single transaction ID we can use the [.bitcoind.getrawtransaction](https://github.com/jlucid/qbitcoind/wiki/Supported-Functions#getrawtransaction) function below.
 
 ```C++
 q).bitcoind.getrawtransaction[(txid1);(enlist `verbose)!(enlist 1b)][`result]
@@ -19,23 +19,13 @@ blocktime    | 1.412858e+09
 ```
 
 
-To extract the same info for a large list of transaction IDs, you can use the batch_getrawtransaction function
+To extract the same info for a large list of transaction IDs, you can either use the above function recursively with 
+.bitcoind.getrawtransaction[;(enlist `verbose)!(enlist 1b)] each (txid1;txid2;txid3;.....;txidN), or use the
+ **batch_getrawtransaction** function as shown below. 
+
 
 ```C++
 q).bitcoind.batch_getrawtransactions
-{[args]
-  requiredArgs:`txids;
-  optionalArgs:`verbose`blockhash;
-  input:parseArgs[args;requiredArgs;optionalArgs];
-  if[`error~input;:()];
-  body:{[tx;version;verbose]
-    body:.bitcoind.defaultPayload[];
-    body[`id]:version;body[`method]:"getrawtransaction";
-    body[`params]:`txid`verbose!(tx;verbose);
-    body
-  }'[input[`txids];til count input[`txids];(count input[`txids])#$[`verbose i..
-  .bitcoind.request[body]
-  }enlist
 q)txid1:"5739748ca69d1c86cf79bcdffee2ab38644b4f9897697f0fb83bdff03b30877c"
 q)txid2:"8495129dc814b5c155895c992b308a54133cdf5e8a7c56d2f972cb8efc73142f"
 q)txid3:"550f0467b6e7fa8e4014c9306af0aa4048145b521f44131fa0d054f5c117c0a1"
