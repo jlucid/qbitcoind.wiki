@@ -4,15 +4,15 @@ the load.q script in the lib folder, \l load.q. Once loaded into a q session, th
 used to communicate directly with the node running on the localhost. Connections will only be
 accepted after the rpc username and password values have been set. To set these credentials use the
 *.bitcoind.initPass* function, as shown below, and ensure the values match those in the *bitcoin.conf*
-file. To confirm authentication with the node is working correctly, run a simple command like
-*.bitcoind.getblockcount* to retrieve the current block height.
+file. 
 
 ```C++
 q).utl.require "qbitcoind"  // or  q)\l /path/to/bitcoind/lib/load.q
 q).bitcoind.initPass["MyUserName";"MyPassword"]
 ```
 
-Return the number of blocks in the longest chain
+To confirm authentication with the node is working correctly, run a simple command like
+*.bitcoind.getblockcount* to return the number of blocks in the longest chain
 
 * [.bitcoind.getblockcount](https://github.com/jlucid/qbitcoind/wiki/Supported-Functions#getblockcount)
 
