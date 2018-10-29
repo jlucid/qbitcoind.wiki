@@ -1,4 +1,4 @@
-* [base64Encode](https://github.com/jlucid/qbitcoind/wiki/Supported-Functions#base64Encode)
+
 
 * [abandontransaction](https://github.com/jlucid/qbitcoind/wiki/Supported-Functions#abandontransaction)
 
@@ -226,25 +226,6 @@
 
 * [decodepsbt](https://github.com/jlucid/qbitcoind/wiki/Supported-Functions#decodepsbt)
 
-## base64Encode
-
-* _kdb function definition_
-
-```C++
-
-{[String]
-  if[not count String;:""];
-  remainder:count[String]mod 3;
-  pc:count p:(0x;0x0000;0x00)remainder;
-  b:.Q.b6 2 sv/: 6 cut raze 0b vs/: String,p;
-  first 76 cut(neg[pc] _ b),pc#"="
- }
-
-```
-
-* _bitcoin-cli supplementary info_
-
-help: unknown command: base64Encode
 
 ## abandontransaction
 
