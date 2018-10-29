@@ -7,7 +7,7 @@ or [.bitcoind.gettransaction](https://github.com/jlucid/qbitcoind/wiki/Supported
 
 
 ```C++
-txid:"78889f97c5d105b5b5a13807d10438bab700db08cb88581a1f8bb3c10ad368e0"
+q)txid:"78889f97c5d105b5b5a13807d10438bab700db08cb88581a1f8bb3c10ad368e0"
 q)optionalArgs:( enlist `verbose )!(enlist 1)
 q).bitcoind.getrawtransaction[txid;optionalArgs][`result]
 txid         | "78889f97c5d105b5b5a13807d10438bab700db08cb88581a1f8bb3c10ad368e0"
