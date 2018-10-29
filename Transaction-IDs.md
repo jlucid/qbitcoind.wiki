@@ -2,9 +2,9 @@ Transaction IDs (txid) are identification numbers associated with transactions o
 blockchain. They are always 32 bytes long and encoded in hexidecimal format. In Section -
 [Broadcast Transaction](https://github.com/jlucid/qbitcoind/wiki/Broadcast-Transaction), a sample txid is returned when a new transaction is broadcast to the
 Bitcoin network from the full node using the [.bitcoind.sendrawtransaction](https://github.com/jlucid/qbitcoind/wiki/Supported-Functions#sendrawtransaction) function. To perform
-a lookup against the local copy of the blockchain for this particular txid, we can use the [.bitcoind.getrawtransaction](https://github.com/jlucid/qbitcoind/wiki/Supported-Functions#getrawtransaction)
-or [.bitcoind.gettransaction](https://github.com/jlucid/qbitcoind/wiki/Supported-Functions#gettransaction) functions, as shown below.
+a lookup against the local copy of the blockchain for this particular txid, we can use either of the following functions
 
+* [.bitcoind.getrawtransaction](https://github.com/jlucid/qbitcoind/wiki/Supported-Functions#getrawtransaction)
 
 ```C++
 q)txid:"78889f97c5d105b5b5a13807d10438bab700db08cb88581a1f8bb3c10ad368e0"
@@ -25,7 +25,8 @@ time         | 1.532991e+09
 blocktime    | 1.532991e+09
 ```
 
-Example of using **.bitcoind.gettransaction** with the same txid
+* [.bitcoind.gettransaction](https://github.com/jlucid/qbitcoind/wiki/Supported-Functions#gettransaction)
+
 
 ```C++
 q)optionalArgs:(enlist `include_watchonly)!(enlist 1b)
