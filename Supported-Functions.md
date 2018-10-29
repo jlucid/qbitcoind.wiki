@@ -1,3 +1,4 @@
+* [base64Encode](https://github.com/jlucid/qbitcoind/wiki/Supported-Functions#base64Encode)
 
 * [abandontransaction](https://github.com/jlucid/qbitcoind/wiki/Supported-Functions#abandontransaction)
 
@@ -36,6 +37,8 @@
 * [getaddednodeinfo](https://github.com/jlucid/qbitcoind/wiki/Supported-Functions#getaddednodeinfo)
 
 * [getaddressesbyaccount](https://github.com/jlucid/qbitcoind/wiki/Supported-Functions#getaddressesbyaccount)
+
+* [getaddressesbylabel](https://github.com/jlucid/qbitcoind/wiki/Supported-Functions#getaddressesbylabel)
 
 * [getaddressinfo](https://github.com/jlucid/qbitcoind/wiki/Supported-Functions#getaddressinfo)
 
@@ -95,6 +98,8 @@
 
 * [getreceivedbyaddress](https://github.com/jlucid/qbitcoind/wiki/Supported-Functions#getreceivedbyaddress)
 
+* [getreceivedbylabel](https://github.com/jlucid/qbitcoind/wiki/Supported-Functions#getreceivedbylabel)
+
 * [gettransaction](https://github.com/jlucid/qbitcoind/wiki/Supported-Functions#gettransaction)
 
 * [gettxout](https://github.com/jlucid/qbitcoind/wiki/Supported-Functions#gettxout)
@@ -125,11 +130,15 @@
 
 * [listbanned](https://github.com/jlucid/qbitcoind/wiki/Supported-Functions#listbanned)
 
+* [listlabels](https://github.com/jlucid/qbitcoind/wiki/Supported-Functions#listlabels)
+
 * [listlockunspent](https://github.com/jlucid/qbitcoind/wiki/Supported-Functions#listlockunspent)
 
 * [listreceivedbyaccount](https://github.com/jlucid/qbitcoind/wiki/Supported-Functions#listreceivedbyaccount)
 
 * [listreceivedbyaddress](https://github.com/jlucid/qbitcoind/wiki/Supported-Functions#listreceivedbyaddress)
+
+* [listreceivedbylabel](https://github.com/jlucid/qbitcoind/wiki/Supported-Functions#listreceivedbylabel)
 
 * [listsinceblock](https://github.com/jlucid/qbitcoind/wiki/Supported-Functions#listsinceblock)
 
@@ -164,6 +173,8 @@
 * [sendtoaddress](https://github.com/jlucid/qbitcoind/wiki/Supported-Functions#sendtoaddress)
 
 * [setban](https://github.com/jlucid/qbitcoind/wiki/Supported-Functions#setban)
+
+* [setlabel](https://github.com/jlucid/qbitcoind/wiki/Supported-Functions#setlabel)
 
 * [setnetworkactive](https://github.com/jlucid/qbitcoind/wiki/Supported-Functions#setnetworkactive)
 
@@ -201,6 +212,39 @@
 
 * [verifymessage](https://github.com/jlucid/qbitcoind/wiki/Supported-Functions#verifymessage)
 
+* [converttopsbt](https://github.com/jlucid/qbitcoind/wiki/Supported-Functions#converttopsbt)
+
+* [createpsbt](https://github.com/jlucid/qbitcoind/wiki/Supported-Functions#createpsbt)
+
+* [walletcreatefundedpsbt](https://github.com/jlucid/qbitcoind/wiki/Supported-Functions#walletcreatefundedpsbt)
+
+* [walletprocesspsbt](https://github.com/jlucid/qbitcoind/wiki/Supported-Functions#walletprocesspsbt)
+
+* [finalizepsbt](https://github.com/jlucid/qbitcoind/wiki/Supported-Functions#finalizepsbt)
+
+* [combinepsbt](https://github.com/jlucid/qbitcoind/wiki/Supported-Functions#combinepsbt)
+
+* [decodepsbt](https://github.com/jlucid/qbitcoind/wiki/Supported-Functions#decodepsbt)
+
+## base64Encode
+
+* _kdb function definition_
+
+```C++
+
+{[String]
+  if[not count String;:""];
+  remainder:count[String]mod 3;
+  pc:count p:(0x;0x0000;0x00)remainder;
+  b:.Q.b6 2 sv/: 6 cut raze 0b vs/: String,p;
+  first 76 cut(neg[pc] _ b),pc#"="
+ }
+
+```
+
+* _bitcoin-cli supplementary info_
+
+help: unknown command: base64Encode
 
 ## abandontransaction
 
@@ -1094,6 +1138,46 @@ Examples:
 
 getaddressbyaccount (Deprecated, will be removed in V0.18. To use this command, start bitcoind with -deprecatedrpc=accounts)
 
+## getaddressesbylabel
+
+* _kdb function definition_
+
+```C++
+
+{[args]
+  requiredArgs:`label;
+  optionalArgs:();
+  input:parseArgs[args;requiredArgs;optionalArgs];
+  if[`error~input;:()];
+  body:.bitcoind.defaultPayload[];
+  body[`method]:"getaddressesbylabel";
+  body[`params]:input;
+  .bitcoind.request[body]
+  }enlist
+
+```
+
+* _bitcoin-cli supplementary info_
+
+getaddressesbylabel "label"
+
+Returns the list of addresses assigned the specified label.
+
+Arguments:
+1. "label"  (string, required) The label.
+
+Result:
+{ (json object with addresses as keys)
+  "address": { (json object with information about address)
+    "purpose": "string" (string)  Purpose of address ("send" for sending address, "receive" for receiving address)
+  },...
+}
+
+Examples:
+> bitcoin-cli getaddressesbylabel "tabby"
+> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "getaddressesbylabel", "params": ["tabby"] }' -H 'content-type: text/plain;' http://127.0.0.1:8332/
+
+
 ## getaddressinfo
 
 * _kdb function definition_
@@ -1172,7 +1256,7 @@ Examples:
 
 {[args]
   requiredArgs:();
-  optionalArgs:`account`minconf`include_watchonly;
+  optionalArgs:`dummy`minconf`include_watchonly;
   input:parseArgs[args;requiredArgs;optionalArgs];
   if[`error~input;:()];
   body:.bitcoind.defaultPayload[];
@@ -2261,7 +2345,7 @@ Examples:
 
 {[args]
   requiredArgs:();
-  optionalArgs:`account`address_type;
+  optionalArgs:`label`address_type;
   input:parseArgs[args;requiredArgs;optionalArgs];
   if[`error~input;:()];
   body:.bitcoind.defaultPayload[];
@@ -2639,6 +2723,53 @@ The amount with at least 6 confirmations
 
 As a json rpc call
 > curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "getreceivedbyaddress", "params": ["1D1ZrZNe3JUo7ZycKEYQQiQAWd9y54F4XX", 6] }' -H 'content-type: text/plain;' http://127.0.0.1:8332/
+
+
+## getreceivedbylabel
+
+* _kdb function definition_
+
+```C++
+
+{[args]
+  requiredArgs:`address;
+  optionalArgsi:`minconf;
+  input:parseArgs[args;requiredArgs;optionalArgs];
+  if[`error~input;:()];
+  body:.bitcoind.defaultPayload[];
+  body[`method]:"getreceivedbylabel";
+  body[`params]:input;
+  .bitcoind.request[body]
+  }enlist
+
+```
+
+* _bitcoin-cli supplementary info_
+
+getreceivedbylabel "label" ( minconf )
+
+Returns the total amount received by addresses with <label> in transactions with at least [minconf] confirmations.
+
+Arguments:
+1. "label"        (string, required) The selected label, may be the default label using "".
+2. minconf          (numeric, optional, default=1) Only include transactions confirmed at least this many times.
+
+Result:
+amount              (numeric) The total amount in BTC received for this label.
+
+Examples:
+
+Amount received by the default label with at least 1 confirmation
+> bitcoin-cli getreceivedbylabel ""
+
+Amount received at the tabby label including unconfirmed amounts with zero confirmations
+> bitcoin-cli getreceivedbylabel "tabby" 0
+
+The amount with at least 6 confirmations
+> bitcoin-cli getreceivedbylabel "tabby" 6
+
+As a json rpc call
+> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "getreceivedbylabel", "params": ["tabby", 6] }' -H 'content-type: text/plain;' http://127.0.0.1:8332/
 
 
 ## gettransaction
@@ -3281,6 +3412,55 @@ Examples:
 > curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "listbanned", "params": [] }' -H 'content-type: text/plain;' http://127.0.0.1:8332/
 
 
+## listlabels
+
+* _kdb function definition_
+
+```C++
+
+{[args]
+  requiredArgs:();
+  optionalArgs:`purpose;
+  input:parseArgs[args;requiredArgs;optionalArgs];
+  if[`error~input;:()];
+  body:.bitcoind.defaultPayload[];
+  body[`method]:"listlabels";
+  body[`params]:input;
+  .bitcoind.request[body]
+  }enlist
+
+```
+
+* _bitcoin-cli supplementary info_
+
+listlabels ( "purpose" )
+
+Returns the list of all labels, or labels that are assigned to addresses with a specific purpose.
+
+Arguments:
+1. "purpose"    (string, optional) Address purpose to list labels for ('send','receive'). An empty string is the same as not providing this argument.
+
+Result:
+[               (json array of string)
+  "label",      (string) Label name
+  ...
+]
+
+Examples:
+
+List all labels
+> bitcoin-cli listlabels 
+
+List labels that have receiving addresses
+> bitcoin-cli listlabels receive
+
+List labels that have sending addresses
+> bitcoin-cli listlabels send
+
+As json rpc call
+> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "listlabels", "params": [receive] }' -H 'content-type: text/plain;' http://127.0.0.1:8332/
+
+
 ## listlockunspent
 
 * _kdb function definition_
@@ -3412,6 +3592,54 @@ Examples:
 > curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "listreceivedbyaddress", "params": [6, true, true, "1M72Sfpbz1BPpXFHz9m3CdqATR44Jvaydd"] }' -H 'content-type: text/plain;' http://127.0.0.1:8332/
 
 
+## listreceivedbylabel
+
+* _kdb function definition_
+
+```C++
+
+{[args]
+  requiredArgs:();
+  optionalArgs:`minconf`include_empty`include_watchonly;
+  input:parseArgs[args;requiredArgs;optionalArgs];
+  if[`error~input;:()];
+  body:.bitcoind.defaultPayload[];
+  body[`method]:"listreceivedbylabel";
+  body[`params]:input;
+  .bitcoind.request[body]
+  }enlist
+
+```
+
+* _bitcoin-cli supplementary info_
+
+listreceivedbylabel ( minconf include_empty include_watchonly)
+
+List received transactions by label.
+
+Arguments:
+1. minconf           (numeric, optional, default=1) The minimum number of confirmations before payments are included.
+2. include_empty     (bool, optional, default=false) Whether to include labels that haven't received any payments.
+3. include_watchonly (bool, optional, default=false) Whether to include watch-only addresses (see 'importaddress').
+
+Result:
+[
+  {
+    "involvesWatchonly" : true,   (bool) Only returned if imported addresses were involved in transaction
+    "account" : "accountname",  (string) DEPRECATED. Backwards compatible alias for label.
+    "amount" : x.xxx,             (numeric) The total amount received by addresses with this label
+    "confirmations" : n,          (numeric) The number of confirmations of the most recent transaction included
+    "label" : "label"           (string) The label of the receiving address. The default label is "".
+  }
+  ,...
+]
+
+Examples:
+> bitcoin-cli listreceivedbylabel 
+> bitcoin-cli listreceivedbylabel 6 true
+> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "listreceivedbylabel", "params": [6, true, true] }' -H 'content-type: text/plain;' http://127.0.0.1:8332/
+
+
 ## listsinceblock
 
 * _kdb function definition_
@@ -3492,7 +3720,7 @@ Examples:
 
 {[args]
   requiredArgs:();
-  optionalArgs:`account`count`skip`include_watchonly;
+  optionalArgs:`dummy`count`skip`include_watchonly;
   input:parseArgs[args;requiredArgs;optionalArgs];
   if[`error~input;:()];
   body:.bitcoind.defaultPayload[];
@@ -4106,7 +4334,7 @@ As a json rpc call
 ```C++
 
 {[args]
-  requiredArgs:`fromaccount`amounts;
+  requiredArgs:`dummy`amounts;
   optionalArgs:`minconf`comment`subtractfeefrom`replaceable`conf_target`estimate_mode;
   input:parseArgs[args;requiredArgs;optionalArgs];
   if[`error~input;:()];
@@ -4257,6 +4485,40 @@ Examples:
 > bitcoin-cli setban "192.168.0.6" "add" 86400
 > bitcoin-cli setban "192.168.0.0/24" "add"
 > curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "setban", "params": ["192.168.0.6", "add", 86400] }' -H 'content-type: text/plain;' http://127.0.0.1:8332/
+
+
+## setlabel
+
+* _kdb function definition_
+
+```C++
+
+{[args]
+  requiredArgs:`address`label;
+  optionalArgs:();
+  input:parseArgs[args;requiredArgs;optionalArgs];
+  if[`error~input;:()];
+  body:.bitcoind.defaultPayload[];
+  body[`method]:"setlabel";
+  body[`params]:input;
+  .bitcoind.request[body]
+  }enlist
+
+```
+
+* _bitcoin-cli supplementary info_
+
+setlabel "address" "label"
+
+Sets the label associated with the given address.
+
+Arguments:
+1. "address"         (string, required) The bitcoin address to be associated with a label.
+2. "label"           (string, required) The label to assign to the address.
+
+Examples:
+> bitcoin-cli setlabel "1D1ZrZNe3JUo7ZycKEYQQiQAWd9y54F4XX" "tabby"
+> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "setlabel", "params": ["1D1ZrZNe3JUo7ZycKEYQQiQAWd9y54F4XX", "tabby"] }' -H 'content-type: text/plain;' http://127.0.0.1:8332/
 
 
 ## setnetworkactive
@@ -5077,5 +5339,450 @@ Verify the signature
 
 As json rpc
 > curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "verifymessage", "params": ["1D1ZrZNe3JUo7ZycKEYQQiQAWd9y54F4XX", "signature", "my message"] }' -H 'content-type: text/plain;' http://127.0.0.1:8332/
+
+
+## converttopsbt
+
+* _kdb function definition_
+
+```C++
+
+{[args]
+  requiredArgs:`hexstring;
+  optionalArgs:`permitsigdata`iswitness;
+  input:parseArgs[args;requiredArgs;optionalArgs];
+  if[`error~input;:()];
+  body:.bitcoind.defaultPayload[];
+  body[`method]:"converttopsbt";
+  body[`params]:input;
+  .bitcoind.request[body]
+  }enlist
+
+```
+
+* _bitcoin-cli supplementary info_
+
+converttopsbt "hexstring" ( permitsigdata iswitness )
+
+Converts a network serialized transaction to a PSBT. This should be used only with createrawtransaction and fundrawtransaction
+createpsbt and walletcreatefundedpsbt should be used for new applications.
+
+Arguments:
+1. "hexstring"              (string, required) The hex string of a raw transaction
+2. permitsigdata           (boolean, optional, default=false) If true, any signatures in the input will be discarded and conversion.
+                              will continue. If false, RPC will fail if any signatures are present.
+3. iswitness               (boolean, optional) Whether the transaction hex is a serialized witness transaction.
+                              If iswitness is not present, heuristic tests will be used in decoding. If true, only witness deserializaion
+                              will be tried. If false, only non-witness deserialization wil be tried. Only has an effect if
+                              permitsigdata is true.
+
+Result:
+  "psbt"        (string)  The resulting raw transaction (base64-encoded string)
+
+Examples:
+
+Create a transaction
+> bitcoin-cli createrawtransaction "[{\"txid\":\"myid\",\"vout\":0}]" "[{\"data\":\"00010203\"}]"
+
+Convert the transaction to a PSBT
+> bitcoin-cli converttopsbt "rawtransaction"
+
+
+## createpsbt
+
+* _kdb function definition_
+
+```C++
+
+{[args]
+  requiredArgs:`inputs`outputs;
+  optionalArgs:`locktime`replaceable;
+  input:parseArgs[args;requiredArgs;optionalArgs];
+  if[`error~input;:()];
+  body:.bitcoind.defaultPayload[];
+  body[`method]:"createpsbt";
+  body[`params]:input;
+  .bitcoind.request[body]
+  }enlist
+
+```
+
+* _bitcoin-cli supplementary info_
+
+createpsbt [{"txid":"id","vout":n},...] [{"address":amount},{"data":"hex"},...] ( locktime ) ( replaceable )
+
+Creates a transaction in the Partially Signed Transaction format.
+Implements the Creator role.
+
+Arguments:
+1. "inputs"                (array, required) A json array of json objects
+     [
+       {
+         "txid":"id",      (string, required) The transaction id
+         "vout":n,         (numeric, required) The output number
+         "sequence":n      (numeric, optional) The sequence number
+       } 
+       ,...
+     ]
+2. "outputs"               (array, required) a json array with outputs (key-value pairs)
+   [
+    {
+      "address": x.xxx,    (obj, optional) A key-value pair. The key (string) is the bitcoin address, the value (float or string) is the amount in BTC
+    },
+    {
+      "data": "hex"        (obj, optional) A key-value pair. The key must be "data", the value is hex encoded data
+    }
+    ,...                     More key-value pairs of the above form. For compatibility reasons, a dictionary, which holds the key-value pairs directly, is also
+                             accepted as second parameter.
+   ]
+3. locktime                  (numeric, optional, default=0) Raw locktime. Non-0 value also locktime-activates inputs
+4. replaceable               (boolean, optional, default=false) Marks this transaction as BIP125 replaceable.
+                             Allows this transaction to be replaced by a transaction with higher fees. If provided, it is an error if explicit sequence numbers are incompatible.
+
+Result:
+  "psbt"        (string)  The resulting raw transaction (base64-encoded string)
+
+Examples:
+> bitcoin-cli createpsbt "[{\"txid\":\"myid\",\"vout\":0}]" "[{\"data\":\"00010203\"}]"
+
+
+## walletcreatefundedpsbt
+
+* _kdb function definition_
+
+```C++
+
+{[args]
+  requiredArgs:`inputs`outputs;
+  optionalArgs:`locktime`options`bip32derivs;
+  input:parseArgs[args;requiredArgs;optionalArgs];
+  if[`error~input;:()];
+  body:.bitcoind.defaultPayload[];
+  body[`method]:"walletcreatefundedpsbt";
+  body[`params]:input;
+  .bitcoind.request[body]
+  }enlist
+
+```
+
+* _bitcoin-cli supplementary info_
+
+walletcreatefundedpsbt [{"txid":"id","vout":n},...] [{"address":amount},{"data":"hex"},...] ( locktime ) ( replaceable ) ( options bip32derivs )
+
+Creates and funds a transaction in the Partially Signed Transaction format. Inputs will be added if supplied inputs are not enough
+Implements the Creator and Updater roles.
+
+Arguments:
+1. "inputs"                (array, required) A json array of json objects
+     [
+       {
+         "txid":"id",      (string, required) The transaction id
+         "vout":n,         (numeric, required) The output number
+         "sequence":n      (numeric, optional) The sequence number
+       } 
+       ,...
+     ]
+2. "outputs"               (array, required) a json array with outputs (key-value pairs)
+   [
+    {
+      "address": x.xxx,    (obj, optional) A key-value pair. The key (string) is the bitcoin address, the value (float or string) is the amount in BTC
+    },
+    {
+      "data": "hex"        (obj, optional) A key-value pair. The key must be "data", the value is hex encoded data
+    }
+    ,...                     More key-value pairs of the above form. For compatibility reasons, a dictionary, which holds the key-value pairs directly, is also
+                             accepted as second parameter.
+   ]
+3. locktime                  (numeric, optional, default=0) Raw locktime. Non-0 value also locktime-activates inputs
+                             Allows this transaction to be replaced by a transaction with higher fees. If provided, it is an error if explicit sequence numbers are incompatible.
+4. options                 (object, optional)
+   {
+     "changeAddress"          (string, optional, default pool address) The bitcoin address to receive the change
+     "changePosition"         (numeric, optional, default random) The index of the change output
+     "change_type"            (string, optional) The output type to use. Only valid if changeAddress is not specified. Options are "legacy", "p2sh-segwit", and "bech32". Default is set by -changetype.
+     "includeWatching"        (boolean, optional, default false) Also select inputs which are watch only
+     "lockUnspents"           (boolean, optional, default false) Lock selected unspent outputs
+     "feeRate"                (numeric, optional, default not set: makes wallet determine the fee) Set a specific fee rate in BTC/kB
+     "subtractFeeFromOutputs" (array, optional) A json array of integers.
+                              The fee will be equally deducted from the amount of each specified output.
+                              The outputs are specified by their zero-based index, before any change output is added.
+                              Those recipients will receive less bitcoins than you enter in their corresponding amount field.
+                              If no outputs are specified here, the sender pays the fee.
+                                  [vout_index,...]
+     "replaceable"            (boolean, optional) Marks this transaction as BIP125 replaceable.
+                              Allows this transaction to be replaced by a transaction with higher fees
+     "conf_target"            (numeric, optional) Confirmation target (in blocks)
+     "estimate_mode"          (string, optional, default=UNSET) The fee estimate mode, must be one of:
+         "UNSET"
+         "ECONOMICAL"
+         "CONSERVATIVE"
+   }
+5. bip32derivs                    (boolean, optional, default=false) If true, includes the BIP 32 derivation paths for public keys if we know them
+
+Result:
+{
+  "psbt": "value",        (string)  The resulting raw transaction (base64-encoded string)
+  "fee":       n,         (numeric) Fee in BTC the resulting transaction pays
+  "changepos": n          (numeric) The position of the added change output, or -1
+}
+
+Examples:
+
+Create a transaction with no inputs
+> bitcoin-cli walletcreatefundedpsbt "[{\"txid\":\"myid\",\"vout\":0}]" "[{\"data\":\"00010203\"}]"
+
+
+## walletprocesspsbt
+
+* _kdb function definition_
+
+```C++
+
+{[args]
+  requiredArgs:`psbt;
+  optionalArgs:`sign`sighashtype`bip32derivs;
+  input:parseArgs[args;requiredArgs;optionalArgs];
+  if[`error~input;:()];
+  body:.bitcoind.defaultPayload[];
+  body[`method]:"walletprocesspsbt";
+  body[`params]:input;
+  .bitcoind.request[body]
+  }enlist
+
+```
+
+* _bitcoin-cli supplementary info_
+
+walletprocesspsbt "psbt" ( sign "sighashtype" bip32derivs )
+
+Update a PSBT with input information from our wallet and then sign inputs
+that we can sign for.
+
+
+Arguments:
+1. "psbt"                      (string, required) The transaction base64 string
+2. sign                          (boolean, optional, default=true) Also sign the transaction when updating
+3. "sighashtype"            (string, optional, default=ALL) The signature hash type to sign with if not specified by the PSBT. Must be one of
+       "ALL"
+       "NONE"
+       "SINGLE"
+       "ALL|ANYONECANPAY"
+       "NONE|ANYONECANPAY"
+       "SINGLE|ANYONECANPAY"
+4. bip32derivs                    (boolean, optional, default=false) If true, includes the BIP 32 derivation paths for public keys if we know them
+
+Result:
+{
+  "psbt" : "value",          (string) The base64-encoded partially signed transaction
+  "complete" : true|false,   (boolean) If the transaction has a complete set of signatures
+  ]
+}
+
+Examples:
+> bitcoin-cli walletprocesspsbt "psbt"
+
+
+## finalizepsbt
+
+* _kdb function definition_
+
+```C++
+
+{[args]
+  requiredArgs:`psbt;
+  optionalArgs:`extract;
+  input:parseArgs[args;requiredArgs;optionalArgs];
+  if[`error~input;:()];
+  body:.bitcoind.defaultPayload[];
+  body[`method]:"finalizepsbt";
+  body[`params]:input;
+  .bitcoind.request[body]
+  }enlist
+
+```
+
+* _bitcoin-cli supplementary info_
+
+finalizepsbt "psbt" ( extract )
+Finalize the inputs of a PSBT. If the transaction is fully signed, it will produce a
+network serialized transaction which can be broadcast with sendrawtransaction. Otherwise a PSBT will be
+created which has the final_scriptSig and final_scriptWitness fields filled for inputs that are complete.
+Implements the Finalizer and Extractor roles.
+
+Arguments:
+1. "psbt"                 (string) A base64 string of a PSBT
+2. "extract"              (boolean, optional, default=true) If true and the transaction is complete, 
+                             extract and return the complete transaction in normal network serialization instead of the PSBT.
+
+Result:
+{
+  "psbt" : "value",          (string) The base64-encoded partially signed transaction if not extracted
+  "hex" : "value",           (string) The hex-encoded network transaction if extracted
+  "complete" : true|false,   (boolean) If the transaction has a complete set of signatures
+  ]
+}
+
+Examples:
+> bitcoin-cli finalizepsbt "psbt"
+
+
+## combinepsbt
+
+* _kdb function definition_
+
+```C++
+
+{[args]
+  requiredArgs:`txs;
+  optionalArgs:();
+  input:parseArgs[args;requiredArgs;optionalArgs];
+  if[`error~input;:()];
+  body:.bitcoind.defaultPayload[];
+  body[`method]:"combinepsbt";
+  body[`params]:input;
+  .bitcoind.request[body]
+  }enlist
+
+```
+
+* _bitcoin-cli supplementary info_
+
+combinepsbt ["psbt",...]
+
+Combine multiple partially signed Bitcoin transactions into one transaction.
+Implements the Combiner role.
+
+Arguments:
+1. "txs"                   (string) A json array of base64 strings of partially signed transactions
+    [
+      "psbt"             (string) A base64 string of a PSBT
+      ,...
+    ]
+
+Result:
+  "psbt"          (string) The base64-encoded partially signed transaction
+
+Examples:
+> bitcoin-cli combinepsbt ["mybase64_1", "mybase64_2", "mybase64_3"]
+
+
+## decodepsbt
+
+* _kdb function definition_
+
+```C++
+
+{[args]
+  requiredArgs:`psbt;
+  optionalArgs:();
+  input:parseArgs[args;requiredArgs;optionalArgs];
+  if[`error~input;:()];
+  body:.bitcoind.defaultPayload[];
+  body[`method]:"decodepsbt";
+  body[`params]:input;
+  .bitcoind.request[body]
+  }enlist
+
+```
+
+* _bitcoin-cli supplementary info_
+
+decodepsbt "psbt"
+
+Return a JSON object representing the serialized, base64-encoded partially signed Bitcoin transaction.
+
+Arguments:
+1. "psbt"            (string, required) The PSBT base64 string
+
+Result:
+{
+  "tx" : {                   (json object) The decoded network-serialized unsigned transaction.
+    ...                                      The layout is the same as the output of decoderawtransaction.
+  },
+  "unknown" : {                (json object) The unknown global fields
+    "key" : "value"            (key-value pair) An unknown key-value pair
+     ...
+  },
+  "inputs" : [                 (array of json objects)
+    {
+      "non_witness_utxo" : {   (json object, optional) Decoded network transaction for non-witness UTXOs
+        ...
+      },
+      "witness_utxo" : {            (json object, optional) Transaction output for witness UTXOs
+        "amount" : x.xxx,           (numeric) The value in BTC
+        "scriptPubKey" : {          (json object)
+          "asm" : "asm",            (string) The asm
+          "hex" : "hex",            (string) The hex
+          "type" : "pubkeyhash",    (string) The type, eg 'pubkeyhash'
+          "address" : "address"     (string) Bitcoin address if there is one
+        }
+      },
+      "partial_signatures" : {             (json object, optional)
+        "pubkey" : "signature",           (string) The public key and signature that corresponds to it.
+        ,...
+      }
+      "sighash" : "type",                  (string, optional) The sighash type to be used
+      "redeem_script" : {       (json object, optional)
+          "asm" : "asm",            (string) The asm
+          "hex" : "hex",            (string) The hex
+          "type" : "pubkeyhash",    (string) The type, eg 'pubkeyhash'
+        }
+      "witness_script" : {       (json object, optional)
+          "asm" : "asm",            (string) The asm
+          "hex" : "hex",            (string) The hex
+          "type" : "pubkeyhash",    (string) The type, eg 'pubkeyhash'
+        }
+      "bip32_derivs" : {          (json object, optional)
+        "pubkey" : {                     (json object, optional) The public key with the derivation path as the value.
+          "master_fingerprint" : "fingerprint"     (string) The fingerprint of the master key
+          "path" : "path",                         (string) The path
+        }
+        ,...
+      }
+      "final_scriptsig" : {       (json object, optional)
+          "asm" : "asm",            (string) The asm
+          "hex" : "hex",            (string) The hex
+        }
+       "final_scriptwitness": ["hex", ...] (array of string) hex-encoded witness data (if any)
+      "unknown" : {                (json object) The unknown global fields
+        "key" : "value"            (key-value pair) An unknown key-value pair
+         ...
+      },
+    }
+    ,...
+  ]
+  "outputs" : [                 (array of json objects)
+    {
+      "redeem_script" : {       (json object, optional)
+          "asm" : "asm",            (string) The asm
+          "hex" : "hex",            (string) The hex
+          "type" : "pubkeyhash",    (string) The type, eg 'pubkeyhash'
+        }
+      "witness_script" : {       (json object, optional)
+          "asm" : "asm",            (string) The asm
+          "hex" : "hex",            (string) The hex
+          "type" : "pubkeyhash",    (string) The type, eg 'pubkeyhash'
+      }
+      "bip32_derivs" : [          (array of json objects, optional)
+        {
+          "pubkey" : "pubkey",                     (string) The public key this path corresponds to
+          "master_fingerprint" : "fingerprint"     (string) The fingerprint of the master key
+          "path" : "path",                         (string) The path
+          }
+        }
+        ,...
+      ],
+      "unknown" : {                (json object) The unknown global fields
+        "key" : "value"            (key-value pair) An unknown key-value pair
+         ...
+      },
+    }
+    ,...
+  ]
+  "fee" : fee                      (numeric, optional) The transaction fee paid if all UTXOs slots in the PSBT have been filled.
+}
+
+Examples:
+> bitcoin-cli decodepsbt "psbt"
 
 
