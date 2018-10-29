@@ -2,7 +2,7 @@ The ﬁrst step in receiving funds securely is to generate a new valid bitcoin a
 
 ```C++
 // Offline wallet
-q)optionalArgs:`account`address_type!("TestAddr";"bech32")
+q)optionalArgs:`label`address_type!("TestAddr";"bech32")
 q).bitcoind.getnewaddress[optionalArgs]
 result | bc1qkmp5q4v8vzkcke8dxryv2qa2uarytx4t4srrgh
 ```
@@ -19,16 +19,4 @@ q).bitcoind.importaddress[receiveAddress;optionalArgs]
 result|
 error |
 id    | 0
-```
-Conﬁrm that the address has been assigned to the correct account using the **.bitcoind.getaccount** function
-
-```C++
-// Arguments:
-// 1. "address" (string, required) 
-//  The bitcoin address for account lookup.
-
-q).bitcoind.getaccount["bc1qkmp5q4v8vzkcke8dxryv2qa2uarytx4t4srrgh"]
-result| "Watch Only Address"
-error | 0n
-id    | 0f
 ```
